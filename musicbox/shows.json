@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 36,
+  "scraped_at": "2026-11-29",
+  "count": 35,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Amtrac",
-          "apple_music": "https://music.apple.com/us/artist/amtrac/384096444",
-          "spotify": "https://open.spotify.com/artist/3ifxHfYz2pqHku0bwx8H5J",
-          "confidence": 1.0,
-          "matched": "Amtrac",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Boys Don't Disco",
-          "apple_music": "https://music.apple.com/us/artist/boys-dont-disco/1014340623",
-          "spotify": "https://open.spotify.com/artist/4CN6gXWHkkhSst4ct3Z80S",
-          "confidence": 1.0,
-          "matched": "Boys Don't Disco",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Dream Live Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/amtrac-dream-live-music-box-tickets/15032493?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": "https://bellyup.com/calendar/15032493/amtrac-dream-live-tour-w-boys-dont-disco",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1353,26 +1311,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 34,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 54,
-      "found": 45,
-      "exact": 41,
+      "unique_artists": 52,
+      "found": 43,
+      "exact": 39,
       "close": 0,
       "flagged": 4,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 54,
-      "linked": 45,
+      "unique_artists": 52,
+      "linked": 43,
       "venue": 0,
-      "api": 45,
+      "api": 43,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 31
     }
   }
 }

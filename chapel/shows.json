@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 41,
+  "scraped_at": "2026-11-29",
+  "count": 40,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Petty Theft",
-          "apple_music": "https://music.apple.com/us/artist/petty-theft/1806836837",
-          "spotify": "https://open.spotify.com/artist/5tqJZl9tSC3dsHFWKaXcaz",
-          "confidence": 1.0,
-          "matched": "Petty Theft",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/Petty-Theft/705785?afflky=TheChapel",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/Petty-Theft/705785?afflky=TheChapel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1643,26 +1612,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 41,
+      "music": 40,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 51,
-      "exact": 43,
+      "unique_artists": 63,
+      "found": 50,
+      "exact": 42,
       "close": 4,
       "flagged": 4,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 47,
+      "unique_artists": 63,
+      "linked": 46,
       "venue": 0,
-      "api": 47,
+      "api": 46,
       "feed": 0,
-      "shows_with_link": 36
+      "shows_with_link": 35
     }
   }
 }

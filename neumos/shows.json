@@ -36,61 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 60,
+  "scraped_at": "2026-11-29",
+  "count": 59,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Night Owl",
-          "apple_music": "https://music.apple.com/us/artist/night-owl/1681908198",
-          "spotify": "https://open.spotify.com/artist/0itTGZMqg4cxVMPAgpjc2v",
-          "confidence": 1.0,
-          "matched": "night owl",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Basskids",
-          "apple_music": "https://music.apple.com/us/artist/dj-basskids/1385475096",
-          "spotify": "https://open.spotify.com/artist/2fx5V29cln2w8MqFdW3bxB",
-          "confidence": 0.8,
-          "matched": "Dj BassKids",
-          "apple_label": "close match: Dj BassKids",
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Jordan",
-          "apple_music": "https://music.apple.com/us/artist/jordan/1463716340",
-          "spotify": "https://open.spotify.com/artist/77kULmXAQ6vWer7IIHdGzI",
-          "confidence": 1.0,
-          "matched": "Jordan",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "4 Year Anniversary",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": "9:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1696406/night-owl-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/night-owl-tickets-1696406",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2455,26 +2403,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 60,
+      "music": 59,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 111,
-      "found": 101,
-      "exact": 94,
+      "unique_artists": 108,
+      "found": 98,
+      "exact": 92,
       "close": 2,
-      "flagged": 5,
+      "flagged": 4,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 111,
-      "linked": 96,
+      "unique_artists": 108,
+      "linked": 93,
       "venue": 0,
-      "api": 96,
+      "api": 93,
       "feed": 0,
-      "shows_with_link": 55
+      "shows_with_link": 54
     }
   }
 }

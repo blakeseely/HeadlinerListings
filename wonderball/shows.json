@@ -36,52 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 30,
+  "scraped_at": "2026-11-29",
+  "count": 29,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Cure",
-          "apple_music": "https://music.apple.com/us/artist/the-cure/566519",
-          "spotify": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s",
-          "confidence": 1.0,
-          "matched": "The Cure",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Depeche Mode & New Order Tribute Night",
-          "apple_music": "https://music.apple.com/us/artist/depeche-mode/148377",
-          "spotify": "https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX",
-          "confidence": 0.95,
-          "matched": "Depeche Mode",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "J-Fell & Nite Wave"
-      ],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/70048567/jfell-nite-wave-presentthe-curedepeche-mode-new-order-tribute-night-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://wonderballroom.com/event/j-fell-nite-wave-present-the-cure-depeche-mode-new-order-tribute-night/wonder-ballroom/portland-oregon/",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -141,7 +98,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/74357581/new-constellationsit-comes-in-waves-tour-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://wonderballroom.com/event/new-constellations-it-comes-in-waves-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": "all ages",
@@ -1076,26 +1033,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 30,
+      "music": 29,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 34,
-      "found": 28,
-      "exact": 27,
-      "close": 1,
+      "unique_artists": 32,
+      "found": 26,
+      "exact": 26,
+      "close": 0,
       "flagged": 0,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 34,
-      "linked": 29,
+      "unique_artists": 32,
+      "linked": 27,
       "venue": 0,
-      "api": 29,
+      "api": 27,
       "feed": 0,
-      "shows_with_link": 26
+      "shows_with_link": 25
     }
   }
 }

@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 123,
+  "scraped_at": "2026-11-29",
+  "count": 122,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "B",
-          "apple_music": "https://music.apple.com/us/artist/b-o-b/259700865",
-          "spotify": null,
-          "confidence": 0.95,
-          "matched": "B.o.B",
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Bad Bunny @ 20%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Side Players, Elijah Emanuel",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/b-side-players-elijah-emanuel-belly-up-tickets/14219064?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": "https://bellyup.com/calendar/14219064/b-side-players-elijah-emanuel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4599,21 +4568,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 123,
+      "music": 122,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 171,
-      "found": 129,
+      "unique_artists": 170,
+      "found": 128,
       "exact": 111,
-      "close": 5,
+      "close": 4,
       "flagged": 13,
       "not_found": 42
     },
     "spotify": {
-      "unique_artists": 171,
+      "unique_artists": 170,
       "linked": 134,
       "venue": 0,
       "api": 134,

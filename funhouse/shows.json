@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
+  "scraped_at": "2026-11-29",
   "count": 25,
   "shows": [
     {
@@ -56,13 +56,13 @@
       ],
       "support_artists": [
         {
-          "name": "Vulcan Death Grip",
+          "name": "Demansia",
           "apple_music": null,
           "spotify": null,
-          "confidence": 0.0,
+          "confidence": 0.75,
           "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Vulvectomy @ 37%)",
+          "apple_label": "no confident match (closest: Dementia @ 75%)",
+          "spotify_label": "no confident match (closest: demxntia @ 75%)",
           "spotify_source": null
         },
         {
@@ -76,13 +76,13 @@
           "spotify_source": "api"
         },
         {
-          "name": "Demansia",
+          "name": "Vulcan Death Grip",
           "apple_music": null,
           "spotify": null,
-          "confidence": 0.75,
+          "confidence": 0.0,
           "matched": null,
-          "apple_label": "no confident match (closest: Dementia @ 75%)",
-          "spotify_label": "no confident match (closest: demxntia @ 75%)",
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Vulvectomy @ 37%)",
           "spotify_source": null
         }
       ],

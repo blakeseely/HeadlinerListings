@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 50,
+  "scraped_at": "2026-11-29",
+  "count": 52,
   "shows": [
     {
       "event_type": "music",
@@ -1134,6 +1134,37 @@
     },
     {
       "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
+          "name": "Caroline Rose",
+          "apple_music": "https://music.apple.com/us/artist/caroline-rose/436333749",
+          "spotify": "https://open.spotify.com/artist/06W84OT2eFUNVwG85UsxJw",
+          "confidence": 1.0,
+          "matched": "Caroline Rose",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-27",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/caroline-rose-uncle-carols-world-of-san-francisco-california-02-27-2027/event/1C006550EDCAB51C?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": "on sale",
+      "event_page": "https://thecastro.com/events/caroline-rose-270227",
+      "room": null,
+      "age_rating": null,
+      "note": "Another Planet Entertainment & Noise Pop Festival 2027 present Uncle Carol's World of Fun Tour",
+      "description": null
+    },
+    {
+      "event_type": "music",
       "needs_review": false,
       "headline_artists": [
         {
@@ -1786,30 +1817,61 @@
       "age_rating": null,
       "note": "Light Upon The Lake (10th Anniversary Tour)",
       "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Marsh",
+          "apple_music": "https://music.apple.com/us/artist/marsh/2432180",
+          "spotify": "https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp",
+          "confidence": 1.0,
+          "matched": "Marsh",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-07-10",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/marsh-18-san-francisco-california-07-10-2027/event/1C00656F3DF85884?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": "on sale",
+      "event_page": "https://thecastro.com/events/marsh-270710",
+      "room": null,
+      "age_rating": null,
+      "note": "Another Planet Entertainment x All Day All Night present Home Album Tour",
+      "description": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 52,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 62,
-      "found": 58,
-      "exact": 53,
+      "unique_artists": 64,
+      "found": 60,
+      "exact": 55,
       "close": 1,
       "flagged": 4,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 62,
-      "linked": 57,
-      "venue": 47,
+      "unique_artists": 64,
+      "linked": 59,
+      "venue": 49,
       "api": 10,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 47
     }
   }
 }

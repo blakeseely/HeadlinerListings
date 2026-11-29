@@ -36,81 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 34,
+  "scraped_at": "2026-11-29",
+  "count": 33,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Bodysnatcher - Hell Is Here",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Bodysnatcher @ 62%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Hell Is Home Tour",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.4,
-          "matched": null,
-          "apple_label": "no confident match (closest: Ella Mai @ 40%)",
-          "spotify_label": "no confident match (closest: Helluva Boss @ 41%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Gideon",
-          "apple_music": "https://music.apple.com/us/artist/gideon/186561005",
-          "spotify": "https://open.spotify.com/artist/3Zj2B8yAi8gHoR8vpsPatZ",
-          "confidence": 1.0,
-          "matched": "Gideon",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Psycho-Frame",
-          "apple_music": "https://music.apple.com/us/artist/psycho-frame/1679480358",
-          "spotify": "https://open.spotify.com/artist/1eJus7RvYqtaTR82aRSWgR",
-          "confidence": 1.0,
-          "matched": "PSYCHO-FRAME",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Volatile Ways",
-          "apple_music": "https://music.apple.com/us/artist/volatile-ways/1491386186",
-          "spotify": "https://open.spotify.com/artist/5tzKHMv3nxruSxWiLcrVIt",
-          "confidence": 1.0,
-          "matched": "Volatile Ways",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/bodysnatcher-28-nov",
-      "room": null,
-      "age_rating": null,
-      "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1880,26 +1808,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 34,
+      "music": 33,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 100,
-      "found": 87,
-      "exact": 85,
+      "unique_artists": 95,
+      "found": 84,
+      "exact": 82,
       "close": 0,
       "flagged": 2,
-      "not_found": 13
+      "not_found": 11
     },
     "spotify": {
-      "unique_artists": 100,
-      "linked": 85,
+      "unique_artists": 95,
+      "linked": 82,
       "venue": 0,
-      "api": 85,
+      "api": 82,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 28
     }
   }
 }

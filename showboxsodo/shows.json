@@ -36,71 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 33,
+  "scraped_at": "2026-11-29",
+  "count": 32,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "TVBOO",
-          "apple_music": "https://music.apple.com/us/artist/tvboo/1369760253",
-          "spotify": "https://open.spotify.com/artist/3T0BepBNnd3kw2m10rh8yW",
-          "confidence": 1.0,
-          "matched": "TVBOO",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Doctor P",
-          "apple_music": "https://music.apple.com/us/artist/doctor-p/337725870",
-          "spotify": "https://open.spotify.com/artist/0tgjwsn1Lpjj8kKEvWm0KQ",
-          "confidence": 1.0,
-          "matched": "Doctor P",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "TwoPercent",
-          "apple_music": "https://music.apple.com/us/artist/twopercent/1438901471",
-          "spotify": "https://open.spotify.com/artist/4Gm9RrVjqWXfS1ew8UeAT8",
-          "confidence": 1.0,
-          "matched": "Twopercent",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Ozztin",
-          "apple_music": "https://music.apple.com/us/artist/ozztin/1461721127",
-          "spotify": "https://open.spotify.com/artist/4uMf4TM8eBTvipPVpCnybf",
-          "confidence": 1.0,
-          "matched": "Ozztin",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": "9:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.axs.com/events/1541145/tvboo-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1541145",
-      "room": null,
-      "age_rating": "18 & Over",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1418,26 +1356,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 62,
-      "found": 58,
-      "exact": 55,
+      "unique_artists": 58,
+      "found": 54,
+      "exact": 51,
       "close": 0,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 62,
-      "linked": 58,
+      "unique_artists": 58,
+      "linked": 54,
       "venue": 0,
-      "api": 58,
+      "api": 54,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 30
     }
   }
 }

@@ -36,61 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
+  "scraped_at": "2026-11-29",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Mikey Vee",
-          "apple_music": "https://music.apple.com/us/artist/mikey-vee/1542984391",
-          "spotify": "https://open.spotify.com/artist/4fNfvpSebTtMsFeTzTrOVG",
-          "confidence": 1.0,
-          "matched": "Mikey Vee",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Lyka B",
-          "apple_music": "https://music.apple.com/us/artist/lyka-b/1594300221",
-          "spotify": "https://open.spotify.com/artist/6cAUj4bM6QmeooFEzcE8y2",
-          "confidence": 1.0,
-          "matched": "Lyka B",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Solus The Happy Human",
-          "apple_music": "https://music.apple.com/us/artist/solus-the-happy-human/1582368869",
-          "spotify": "https://open.spotify.com/artist/7htNebbiEgIIbvNdzg9kgL",
-          "confidence": 1.0,
-          "matched": "Solus the Happy Human",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/mikey-vee-lyka-b-solus-brick-and-mortar-music-hall-tickets/14361294?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/mikey-vee-lyka-b/",
-      "room": null,
-      "age_rating": "Ages 21 and up",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -772,6 +720,37 @@
       "age_rating": "All Ages",
       "note": null,
       "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Montana 700",
+          "apple_music": "https://music.apple.com/us/artist/montana-700/1619544692",
+          "spotify": "https://open.spotify.com/artist/0KpToBdtK9KP6TZPFK2zbw",
+          "confidence": 1.0,
+          "matched": "Montana 700",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "The Reminiscing Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-04",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/montana-700-the-reminiscing-brick-and-mortar-music-hall-tickets/14451884?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/montana-700-the-reminiscing-tour/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -782,18 +761,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 27,
-      "found": 24,
-      "exact": 23,
+      "unique_artists": 25,
+      "found": 22,
+      "exact": 21,
       "close": 1,
       "flagged": 0,
       "not_found": 3
     },
     "spotify": {
-      "unique_artists": 27,
-      "linked": 24,
-      "venue": 10,
-      "api": 14,
+      "unique_artists": 25,
+      "linked": 22,
+      "venue": 9,
+      "api": 13,
       "feed": 0,
       "shows_with_link": 18
     }

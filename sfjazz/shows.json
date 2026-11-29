@@ -36,71 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-28",
-  "count": 97,
+  "scraped_at": "2026-11-29",
+  "count": 95,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Kazemde George Trio",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/0mjn2eKGdewXxLTXLyYuYj",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "close match: Kazemde George",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": null,
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/kazemde-george-trio/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/kazemde-george-trio/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Edmar Castaneda / Germán López",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Germán Vazquez @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": null,
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/edmar-castaneda-german-lopez/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/edmar-castaneda-german-lopez/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -3049,26 +2987,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 97,
+      "music": 95,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 67,
+      "unique_artists": 65,
       "found": 31,
       "exact": 27,
       "close": 0,
       "flagged": 4,
-      "not_found": 36
+      "not_found": 34
     },
     "spotify": {
-      "unique_artists": 67,
-      "linked": 43,
+      "unique_artists": 65,
+      "linked": 42,
       "venue": 0,
-      "api": 43,
+      "api": 42,
       "feed": 0,
-      "shows_with_link": 70
+      "shows_with_link": 69
     }
   }
 }
