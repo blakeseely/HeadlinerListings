@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-25",
+  "scraped_at": "2026-11-30",
   "count": 34,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Jackie Greene",
-          "apple_music": "https://music.apple.com/us/artist/jackie-greene/19350797",
-          "spotify": "https://open.spotify.com/artist/5idHaEmJbiGTZ2MBmhmGMV",
-          "confidence": 1.0,
-          "matched": "Jackie Greene",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-28",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/jackie-greene-san-francisco-california-11-28-2026/event/1C006519AA671008",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/jackie-greene-san-francisco-california-11-28-2026/event/1C006519AA671008",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1495,6 +1464,37 @@
       "age_rating": null,
       "note": null,
       "description": "Doors 7:00pm / Show 8:00pm"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Daniel Donato's Cosmic Country",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": null,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-12",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-san-francisco-california-03-12-2027/event/1C00654EBCEAE812",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-san-francisco-california-03-12-2027/event/1C00654EBCEAE812",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm"
     }
   ],
   "stats": {
@@ -1506,19 +1506,19 @@
     },
     "apple_music": {
       "unique_artists": 48,
-      "found": 43,
-      "exact": 41,
+      "found": 42,
+      "exact": 40,
       "close": 0,
       "flagged": 2,
-      "not_found": 5
+      "not_found": 6
     },
     "spotify": {
       "unique_artists": 48,
-      "linked": 45,
+      "linked": 44,
       "venue": 0,
-      "api": 45,
+      "api": 44,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 31
     }
   }
 }
