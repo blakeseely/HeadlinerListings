@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-29",
-  "count": 32,
+  "scraped_at": "2026-11-30",
+  "count": 31,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Neurosis",
-          "apple_music": "https://music.apple.com/us/artist/neurosis/18870036",
-          "spotify": "https://open.spotify.com/artist/1KHydwFySZY3YcWyo2q2dF",
-          "confidence": 1.0,
-          "matched": "Neurosis",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Blackwater Holylight and Great Falls",
-          "apple_music": "https://music.apple.com/us/artist/blackwater-holylight/1332149043",
-          "spotify": "https://open.spotify.com/artist/2fqEhs5dZBrDLUqHvWRtBc",
-          "confidence": 0.95,
-          "matched": "Blackwater Holylight",
-          "apple_label": "compound bill — links to Blackwater Holylight only",
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-29",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1599113/neurosis-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1599113",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1356,26 +1314,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 32,
+      "music": 31,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 58,
-      "found": 54,
-      "exact": 51,
+      "unique_artists": 56,
+      "found": 52,
+      "exact": 50,
       "close": 0,
-      "flagged": 3,
+      "flagged": 2,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 58,
-      "linked": 54,
+      "unique_artists": 56,
+      "linked": 52,
       "venue": 0,
-      "api": 54,
+      "api": 52,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 29
     }
   }
 }

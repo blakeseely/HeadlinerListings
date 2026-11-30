@@ -36,71 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-29",
-  "count": 25,
+  "scraped_at": "2026-11-30",
+  "count": 24,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Ancient Entities",
-          "apple_music": "https://music.apple.com/us/artist/ancient-entities/1739851721",
-          "spotify": "https://open.spotify.com/artist/1HIwy7TiUVDXPYYbDCkJER",
-          "confidence": 1.0,
-          "matched": "Ancient Entities",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Demansia",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.75,
-          "matched": null,
-          "apple_label": "no confident match (closest: Dementia @ 75%)",
-          "spotify_label": "no confident match (closest: demxntia @ 75%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Almighty Conman the Third",
-          "apple_music": "https://music.apple.com/us/artist/almighty-conman-the-third/1864059994",
-          "spotify": "https://open.spotify.com/artist/2ZYXqEubQHJHwHINim44XF",
-          "confidence": 1.0,
-          "matched": "Almighty Conman the third",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Vulcan Death Grip",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Vulvectomy @ 37%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Echoes Over America Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-29",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/ancient-entities-echoes-over-america-tour-29-nov",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1129,26 +1067,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 25,
+      "music": 24,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 53,
-      "found": 44,
-      "exact": 44,
+      "unique_artists": 49,
+      "found": 42,
+      "exact": 42,
       "close": 0,
       "flagged": 0,
-      "not_found": 9
+      "not_found": 7
     },
     "spotify": {
-      "unique_artists": 53,
-      "linked": 44,
+      "unique_artists": 49,
+      "linked": 42,
       "venue": 0,
-      "api": 44,
+      "api": 42,
       "feed": 0,
-      "shows_with_link": 20
+      "shows_with_link": 19
     }
   }
 }

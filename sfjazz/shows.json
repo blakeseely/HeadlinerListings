@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-29",
-  "count": 95,
+  "scraped_at": "2026-11-30",
+  "count": 94,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Swing Into The Holidays",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.353,
-          "matched": null,
-          "apple_label": "no confident match (closest: Bing Crosby @ 35%)",
-          "spotify_label": "no confident match (closest: Swingin' Utters @ 58%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-29",
-      "doors": null,
-      "show_time": "3:00 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/swing-into-the-holidays-caity-gyorgy-christian-wiggs/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/swing-into-the-holidays-caity-gyorgy-christian-wiggs/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2987,21 +2956,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 95,
+      "music": 94,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 65,
+      "unique_artists": 64,
       "found": 31,
       "exact": 27,
       "close": 0,
       "flagged": 4,
-      "not_found": 34
+      "not_found": 33
     },
     "spotify": {
-      "unique_artists": 65,
+      "unique_artists": 64,
       "linked": 42,
       "venue": 0,
       "api": 42,

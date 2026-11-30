@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-29",
-  "count": 47,
+  "scraped_at": "2026-11-30",
+  "count": 46,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Chai & Roses: Disco Tea Dance Party for QTBIPOC & Allies",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Christoph Andersson @ 32%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-29",
-      "doors": null,
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/40974314/chai-roses-disco-tea-dance-party-for-qtbipoc-allies-21-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2026-11-29-chai-roses-disco-tea-dance-party-for-qtbipoc-allies",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1696,21 +1665,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 43,
+      "music": 42,
       "comedy": 2,
       "film": 0,
       "other": 2
     },
     "apple_music": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "found": 30,
       "exact": 26,
       "close": 1,
       "flagged": 3,
-      "not_found": 30
+      "not_found": 29
     },
     "spotify": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "linked": 30,
       "venue": 0,
       "api": 30,

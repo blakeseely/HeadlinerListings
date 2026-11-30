@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-29",
-  "count": 46,
+  "scraped_at": "2026-11-30",
+  "count": 45,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Wolf Parade",
-          "apple_music": "https://music.apple.com/us/artist/wolf-parade/73516820",
-          "spotify": "https://open.spotify.com/artist/0XSqX2PB3C5dTMv7SZaxSm",
-          "confidence": 1.0,
-          "matched": "Wolf Parade",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-29",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1425271/wolf-parade-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1425271",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1792,26 +1761,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 46,
+      "music": 45,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 74,
-      "found": 65,
-      "exact": 60,
+      "unique_artists": 73,
+      "found": 64,
+      "exact": 59,
       "close": 1,
       "flagged": 4,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 74,
-      "linked": 66,
+      "unique_artists": 73,
+      "linked": 65,
       "venue": 0,
-      "api": 66,
+      "api": 65,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 41
     }
   }
 }
