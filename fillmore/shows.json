@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
+  "scraped_at": "2026-12-01",
   "count": 34,
   "shows": [
     {
@@ -668,6 +668,16 @@
           "spotify": "https://open.spotify.com/artist/2vtoFRJjKBdGBYQSQMpKBr",
           "confidence": 1.0,
           "matched": "Street Eaters",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Nicole Aimee Schreiber",
+          "apple_music": "https://books.apple.com/us/author/nicole-aimee-schreiber/id975679960",
+          "spotify": "https://open.spotify.com/artist/4aV1LsnYSXp4k7DL3XbYAK",
+          "confidence": 1.0,
+          "matched": "NIcole Aimee Schreiber",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -1473,10 +1483,10 @@
           "name": "Daniel Donato's Cosmic Country",
           "apple_music": null,
           "spotify": null,
-          "confidence": null,
+          "confidence": 0.7,
           "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
+          "apple_label": "no confident match (closest: Daniel Donato @ 70%)",
+          "spotify_label": "no confident match (closest: Daniel Donato @ 70%)",
           "spotify_source": null
         }
       ],
@@ -1505,18 +1515,18 @@
       "other": 1
     },
     "apple_music": {
-      "unique_artists": 48,
-      "found": 42,
-      "exact": 40,
+      "unique_artists": 49,
+      "found": 43,
+      "exact": 41,
       "close": 0,
       "flagged": 2,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 48,
-      "linked": 44,
+      "unique_artists": 49,
+      "linked": 45,
       "venue": 0,
-      "api": 44,
+      "api": 45,
       "feed": 0,
       "shows_with_link": 31
     }

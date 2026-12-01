@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
+  "scraped_at": "2026-12-01",
   "count": 117,
   "shows": [
     {
@@ -1636,14 +1636,14 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "William Shakepeare’s Romeo",
-          "apple_music": "https://music.apple.com/us/author/william-shakespeare/id2765976",
-          "spotify": "https://open.spotify.com/artist/0xZ9fVp0OnYjYPeX9Z3c8x",
-          "confidence": 0.8,
-          "matched": "William Shakespeare",
-          "apple_label": "close match: William Shakespeare",
-          "spotify_label": "close match: William Shakespeare",
-          "spotify_source": "api"
+          "name": "William Shakespeare’s Romeo",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.7,
+          "matched": null,
+          "apple_label": "no confident match (closest: William Shakespeare @ 70%)",
+          "spotify_label": "no confident match (closest: William Shakespeare @ 70%)",
+          "spotify_source": null
         },
         {
           "name": "Juliet in Concert",
@@ -1664,9 +1664,9 @@
       "date": "2027-02-13",
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/william-shakepeares-romeo-juliet-in-concert/",
+      "ticket_link": "https://www.stgpresents.org/events/william-shakespeares-romeo-juliet-in-concert/",
       "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/william-shakepeares-romeo-juliet-in-concert/",
+      "event_page": "https://www.stgpresents.org/events/william-shakespeares-romeo-juliet-in-concert/",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -3793,19 +3793,19 @@
     },
     "apple_music": {
       "unique_artists": 61,
-      "found": 44,
+      "found": 43,
       "exact": 38,
       "close": 1,
-      "flagged": 5,
-      "not_found": 17
+      "flagged": 4,
+      "not_found": 18
     },
     "spotify": {
       "unique_artists": 61,
-      "linked": 46,
+      "linked": 45,
       "venue": 0,
-      "api": 46,
+      "api": 45,
       "feed": 0,
-      "shows_with_link": 96
+      "shows_with_link": 95
     }
   }
 }

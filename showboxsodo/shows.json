@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
-  "count": 31,
+  "scraped_at": "2026-12-01",
+  "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Night Lovell",
-          "apple_music": "https://music.apple.com/us/artist/night-lovell/954917315",
-          "spotify": "https://open.spotify.com/artist/2y246nnP9pQT0E6v3ZMMOO",
-          "confidence": 1.0,
-          "matched": "Night Lovell",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "1nonly",
-          "apple_music": "https://music.apple.com/us/artist/1nonly/1471577556",
-          "spotify": "https://open.spotify.com/artist/3ZHU5AKrUmIPnCFfr82QER",
-          "confidence": 1.0,
-          "matched": "1nonly",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-30",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1632098/night-lovell-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "cancelled",
-      "event_page": "https://www.showboxpresents.com/events/detail/1632098",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1314,26 +1272,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 30,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 56,
-      "found": 52,
-      "exact": 50,
+      "unique_artists": 54,
+      "found": 50,
+      "exact": 48,
       "close": 0,
       "flagged": 2,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 56,
-      "linked": 52,
+      "unique_artists": 54,
+      "linked": 50,
       "venue": 0,
-      "api": 52,
+      "api": 50,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 28
     }
   }
 }

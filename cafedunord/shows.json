@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
-  "count": 39,
+  "scraped_at": "2026-12-01",
+  "count": 40,
   "shows": [
     {
       "event_type": "music",
@@ -1418,6 +1418,50 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "GhostDragon",
+          "apple_music": "https://music.apple.com/us/artist/ghostdragon/1019528519",
+          "spotify": "https://open.spotify.com/artist/2SfDAbVDU8yzrJeHENAM6O",
+          "confidence": 1.0,
+          "matched": "GhostDragon",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Daye",
+          "apple_music": "https://music.apple.com/us/artist/daye/1608726435",
+          "spotify": "https://open.spotify.com/artist/6EkrdH70DuuOifbD8LgolM",
+          "confidence": 1.0,
+          "matched": "Daye",
+          "apple_label": null,
+          "spotify_label": "close match: D-Aye",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "GhostDragon presents"
+      ],
+      "set_format": null,
+      "date": "2027-05-22",
+      "doors": "8:00 pm",
+      "show_time": "8:30 pm",
+      "ticket_link": "https://www.ticketweb.com/event/ghostdragon-couldve-been-cafe-du-nord-tickets/15073353?pl=cdn&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-05-22-ghostdragon",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "GHOSTDRAGON PRESENTS: COULD’VE BEEN US — 5 YEAR ANNIVERSARY LIVE SHOW Five years ago, could’ve been us told a story of love, heartbreak, letting go, and everything in between. To celebrate the fifth anniversary of the album, GhostDragon returns for a special anniversary live show dedicated to the project, the emotions behind it, and the memories it has created over the years. With special guest…"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "GAVN!",
           "apple_music": "https://music.apple.com/us/artist/gavn/1351519782",
           "spotify": "https://open.spotify.com/artist/2pQzh5cuuqpDErGZNaOULd",
@@ -1482,26 +1526,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 39,
+      "music": 40,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 53,
-      "found": 50,
-      "exact": 47,
+      "unique_artists": 55,
+      "found": 52,
+      "exact": 49,
       "close": 1,
       "flagged": 2,
       "not_found": 3
     },
     "spotify": {
-      "unique_artists": 53,
-      "linked": 50,
+      "unique_artists": 55,
+      "linked": 52,
       "venue": 0,
-      "api": 50,
+      "api": 52,
       "feed": 0,
-      "shows_with_link": 37
+      "shows_with_link": 38
     }
   }
 }

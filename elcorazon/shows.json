@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
-  "count": 33,
+  "scraped_at": "2026-12-01",
+  "count": 34,
   "shows": [
     {
       "event_type": "music",
@@ -1499,6 +1499,78 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Escape The Fate",
+          "apple_music": "https://music.apple.com/us/artist/escape-the-fate/145719026",
+          "spotify": "https://open.spotify.com/artist/5ojhEavq6altxW8fWIlLum",
+          "confidence": 1.0,
+          "matched": "Escape the Fate",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "The Word Alive",
+          "apple_music": "https://music.apple.com/us/artist/the-word-alive/320531813",
+          "spotify": "https://open.spotify.com/artist/1CF8aEN939swnuIZGFI7Hk",
+          "confidence": 1.0,
+          "matched": "The Word Alive",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Eyes Set to Kill",
+          "apple_music": "https://music.apple.com/us/artist/eyes-set-to-kill/271973862",
+          "spotify": "https://open.spotify.com/artist/7omnn7IRrrxdMwSwchVxNP",
+          "confidence": 1.0,
+          "matched": "Eyes Set to Kill",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "The Haunt",
+          "apple_music": "https://music.apple.com/us/artist/the-haunt/211040857",
+          "spotify": "https://open.spotify.com/artist/45d8YG3R2DApOMnIZuyK8p",
+          "confidence": 1.0,
+          "matched": "The Haunt",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Renesans",
+          "apple_music": "https://music.apple.com/us/artist/renesans/1550563253",
+          "spotify": "https://open.spotify.com/artist/7KCdElfDqnvhKYAWOyPGSr",
+          "confidence": 1.0,
+          "matched": "Renesans",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "The Last Goodbye Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-15",
+      "doors": "6:00 pm",
+      "show_time": "6:30 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/escape-the-fate-the-last-goodbye-tour-15-mar",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "TYR / Dynazty",
           "apple_music": null,
           "spotify": null,
@@ -1808,26 +1880,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 34,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 95,
-      "found": 84,
-      "exact": 82,
+      "unique_artists": 100,
+      "found": 89,
+      "exact": 87,
       "close": 0,
       "flagged": 2,
       "not_found": 11
     },
     "spotify": {
-      "unique_artists": 95,
-      "linked": 82,
+      "unique_artists": 100,
+      "linked": 87,
       "venue": 0,
-      "api": 82,
+      "api": 87,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 29
     }
   }
 }

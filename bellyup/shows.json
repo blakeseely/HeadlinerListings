@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
+  "scraped_at": "2026-12-01",
   "count": 121,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The James Hunter Six",
-          "apple_music": "https://music.apple.com/us/artist/the-james-hunter-six/1088633797",
-          "spotify": "https://open.spotify.com/artist/0Fn28eidAZsxHQhTzY3gKp",
-          "confidence": 1.0,
-          "matched": "The James Hunter Six",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Dove",
-          "apple_music": "https://music.apple.com/us/artist/dove/1442032103",
-          "spotify": "https://open.spotify.com/artist/2W8yFh0Ga6Yf3jiayVxwkE",
-          "confidence": 1.0,
-          "matched": "Dove",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Off the Fence Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-30",
-      "doors": null,
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-james-hunter-six-belly-up-tickets/14304484?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": "https://bellyup.com/calendar/14304484/the-james-hunter-six-off-the-fence-tour-w-dove",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -443,7 +401,7 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": "Join us for some seasonal JOY at our annual \"A Very Merry Groove-mas\" Dance Party Happy Hour! We'll gift each attendee with a free raffle. Win a FREE AG VIP 2027 Yearly Happy Hour Pass! (New, unwrapped, unused toys only, please). Holiday attire highly encouraged, the more the better... go with some Santa red, some Elf green, some Festivus sparkle, some Hanukkah blue, some candy cane stripes, the best Ugly Xmas Sweater...express your holiday vibe! We'll get you dancing merrily and singing along joyously, and will include some holiday surprises to delight your Groove-mas spirit. We'll feature our festive AG guests: our merry AG Conga Girl Monette, the return of our very jolly rocker vocalist Jeff Haight and our long time Sax-y Elfman Chuck Phillips. Performer Studentz from the CW Fitness/AG Fly Girlz Dance Class will take the stage for a few songs, presenting the gift of their continuous evolution. Atomic Girl Carrie, The AG Fly Santa Girlz and the entire AG band will deliver with their consistently upbeat celebratory experience they always provide at these Happy Hours, no matter the season, for the past 20+ years. Give yourself the gift of dance, no matter your dance level.... Come take an AG Fly Girlz Dance Class, taught by Atomic Girl Carrie of Carrie Weiland Fitness. Held at locally-owned boutique fitness facility MB Fit Studio in Solana Beach. Series #20 still in progress and continues through the beginning of January. Class is held every Tuesday at 630p, Select Saturdays 1230p and Special Edition Thursdays at 630p. All levels welcome, no dance experience needed."
     },
     {
       "event_type": "music",
@@ -1988,6 +1946,48 @@
       "ticket_link": null,
       "ticket_status": null,
       "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Links Chapter of San Diego",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Da Vinci's Notebook @ 37%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Michael Mindingall: A Tribute to Aretha Franklin and Motown",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.2,
+          "matched": null,
+          "apple_label": "no confident match (closest: Marvin Gaye @ 20%)",
+          "spotify_label": "no confident match (closest: Aretha Franklin @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Fundraising Event",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-18",
+      "doors": null,
+      "show_time": "5:30 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-links-chapter-of-san-belly-up-tickets/15080363?REFID=bupwebsite",
+      "ticket_status": "on sale",
+      "event_page": "https://bellyup.com/calendar/15080363/the-links-chapter-of-san-diego-fundraising-event-feat-michael-mindingall-a-tribute-to-aretha-franklin-and-motown",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -4485,7 +4485,7 @@
       "doors": null,
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/john-splithoff-2027-belly-up-tickets/14367924?REFID=bupwebsite",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://bellyup.com/calendar/14367924/john-splithoff-2027-tour",
       "room": null,
       "age_rating": null,
@@ -4533,19 +4533,19 @@
     },
     "apple_music": {
       "unique_artists": 168,
-      "found": 126,
-      "exact": 110,
+      "found": 124,
+      "exact": 108,
       "close": 4,
       "flagged": 12,
-      "not_found": 42
+      "not_found": 44
     },
     "spotify": {
       "unique_artists": 168,
-      "linked": 132,
+      "linked": 130,
       "venue": 0,
-      "api": 132,
+      "api": 130,
       "feed": 0,
-      "shows_with_link": 90
+      "shows_with_link": 89
     }
   }
 }

@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
-  "count": 98,
+  "scraped_at": "2026-12-01",
+  "count": 97,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "UNKLE",
-          "apple_music": "https://music.apple.com/us/artist/unkle/133444",
-          "spotify": "https://open.spotify.com/artist/2nszamLjZFgu3Yx77mKxuC",
-          "confidence": 1.0,
-          "matched": "UNKLE",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "UNKLE SOUNDS North America Tour 2026",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-30",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/unkle-the-independent-tickets/14322434?pl=independentsf&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/unkle/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -942,14 +911,14 @@
       ],
       "support_artists": [
         {
-          "name": "Gloomhead swell foop",
+          "name": "Gloomhead swell foop DJ Seesh",
           "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/5zQi16UXlsQxpqeIOYBu7r",
+          "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "close match: swell foop",
-          "spotify_source": "api"
+          "spotify_label": "no confident match (closest: DJ DIESEL @ 26%)",
+          "spotify_source": null
         }
       ],
       "multi_artist": true,
@@ -2679,7 +2648,7 @@
       "date": "2027-03-15",
       "doors": "7:30 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/sophia-stel-the-independent-tickets/14429494?pl=independentsf&REFID=clientsitewp",
+      "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/sophia-stel-2/",
       "room": null,
@@ -3661,26 +3630,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 98,
+      "music": 97,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 139,
-      "found": 123,
-      "exact": 115,
+      "unique_artists": 138,
+      "found": 122,
+      "exact": 114,
       "close": 2,
       "flagged": 6,
       "not_found": 16
     },
     "spotify": {
-      "unique_artists": 139,
-      "linked": 125,
-      "venue": 92,
-      "api": 33,
+      "unique_artists": 138,
+      "linked": 123,
+      "venue": 91,
+      "api": 32,
       "feed": 0,
-      "shows_with_link": 95
+      "shows_with_link": 93
     }
   }
 }

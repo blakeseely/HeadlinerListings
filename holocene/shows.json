@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
-  "count": 46,
+  "scraped_at": "2026-12-01",
+  "count": 48,
   "shows": [
     {
       "event_type": "music",
@@ -749,6 +749,70 @@
       "ticket_link": "https://www.etix.com/ticket/p/57344181/the-hugs-brites-tradie-21-portland-holocene?partner_id=100",
       "ticket_status": "on sale",
       "event_page": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Party Girl: A Night of Party Girl Anthems",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: PartyGirl @ 36%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Presented by Lights & Music"
+      ],
+      "set_format": null,
+      "date": "2027-01-08",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/60571175/party-girl-a-night-of-party-girl-anthems-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Spend The Night Presents: Portland Loves UK Garage",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Kerri Chandler @ 28%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-09",
+      "doors": null,
+      "show_time": "10:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/68669551/spend-the-night-presents-portland-loves-uk-garage-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-01-09-spend-the-night-presents-portland-loves-uk-garage",
       "room": null,
       "age_rating": "21+",
       "note": null,
@@ -1665,21 +1729,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 42,
+      "music": 44,
       "comedy": 2,
       "film": 0,
       "other": 2
     },
     "apple_music": {
-      "unique_artists": 59,
+      "unique_artists": 61,
       "found": 30,
       "exact": 26,
       "close": 1,
       "flagged": 3,
-      "not_found": 29
+      "not_found": 31
     },
     "spotify": {
-      "unique_artists": 59,
+      "unique_artists": 61,
       "linked": 30,
       "venue": 0,
       "api": 30,

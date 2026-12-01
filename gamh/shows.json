@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
-  "count": 45,
+  "scraped_at": "2026-12-01",
+  "count": 44,
   "shows": [
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "A John Waters Christmas",
-          "apple_music": "https://music.apple.com/us/artist/john-waters/1561860431",
-          "spotify": "https://open.spotify.com/artist/3qeoYI3u0hMmvcmZGvZNcx",
-          "confidence": 0.8,
-          "matched": "John Waters",
-          "apple_label": "close match: John Waters",
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-11-30",
-      "doors": null,
-      "show_time": null,
-      "ticket_link": "https://www.tenderloinmusichall.com/events/a-john-waters-christmas-30-november-2026/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.tenderloinmusichall.com/events/a-john-waters-christmas-30-november-2026/",
-      "room": null,
-      "age_rating": null,
-      "note": "From $109",
-      "description": "NOTORIOUS John Waters is coming to the city to perform his show A John Waters..."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1460,23 +1429,23 @@
       "music": 44,
       "comedy": 0,
       "film": 0,
-      "other": 1
+      "other": 0
     },
     "apple_music": {
-      "unique_artists": 40,
-      "found": 32,
+      "unique_artists": 39,
+      "found": 31,
       "exact": 30,
       "close": 0,
-      "flagged": 2,
+      "flagged": 1,
       "not_found": 8
     },
     "spotify": {
-      "unique_artists": 40,
-      "linked": 32,
+      "unique_artists": 39,
+      "linked": 31,
       "venue": 0,
-      "api": 32,
+      "api": 31,
       "feed": 0,
-      "shows_with_link": 33
+      "shows_with_link": 32
     }
   }
 }

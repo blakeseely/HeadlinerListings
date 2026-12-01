@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
+  "scraped_at": "2026-12-01",
   "count": 24,
   "shows": [
     {
@@ -44,13 +44,13 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Afterbirth Pulp / Running Savage / No Signs of Serenity / Jettizon",
+          "name": "Running Savage / No Signs of Serenity / Jettizon",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Afterbirth @ 26%)",
+          "spotify_label": "no confident match (closest: RUNN @ 15%)",
           "spotify_source": null
         }
       ],
@@ -797,6 +797,16 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Hellslaught",
+          "apple_music": "https://music.apple.com/us/artist/hellslaught/1851418258",
+          "spotify": "https://open.spotify.com/artist/3ApZ88XWG6o9LSLJne6lfU",
+          "confidence": 1.0,
+          "matched": "Hellslaught",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "multi_artist": true,
@@ -1073,18 +1083,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 49,
-      "found": 42,
-      "exact": 42,
+      "unique_artists": 50,
+      "found": 43,
+      "exact": 43,
       "close": 0,
       "flagged": 0,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 49,
-      "linked": 42,
+      "unique_artists": 50,
+      "linked": 43,
       "venue": 0,
-      "api": 42,
+      "api": 43,
       "feed": 0,
       "shows_with_link": 19
     }

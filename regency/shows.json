@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-11-30",
-  "count": 26,
+  "scraped_at": "2026-12-01",
+  "count": 27,
   "shows": [
     {
       "event_type": "music",
@@ -560,6 +560,39 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Mary Droppinz",
+          "apple_music": "https://music.apple.com/us/artist/mary-droppinz/1564507779",
+          "spotify": "https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS",
+          "confidence": 1.0,
+          "matched": "Mary Droppinz",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Goldenvoice Presents"
+      ],
+      "set_format": null,
+      "date": "2027-03-06",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424547308984",
+      "ticket_status": "coming soon",
+      "event_page": "https://theregencyballroom.com/events/detail?event_id=1722466",
+      "room": null,
+      "age_rating": "18 & Over",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Currents",
           "apple_music": "https://music.apple.com/us/artist/currents/165052213",
           "spotify": "https://open.spotify.com/artist/5pqvAI85RMxL9K0xHvSwGu",
@@ -1028,26 +1061,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 26,
+      "music": 27,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 38,
-      "found": 35,
-      "exact": 35,
+      "unique_artists": 39,
+      "found": 36,
+      "exact": 36,
       "close": 0,
       "flagged": 0,
       "not_found": 3
     },
     "spotify": {
-      "unique_artists": 38,
-      "linked": 35,
+      "unique_artists": 39,
+      "linked": 36,
       "venue": 0,
-      "api": 32,
+      "api": 33,
       "feed": 3,
-      "shows_with_link": 23
+      "shows_with_link": 24
     }
   }
 }
