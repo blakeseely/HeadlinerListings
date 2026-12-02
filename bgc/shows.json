@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
+  "scraped_at": "2026-12-02",
   "count": 24,
   "shows": [
     {
@@ -108,14 +108,14 @@
       ],
       "support_artists": [
         {
-          "name": "Tobiahs",
-          "apple_music": "https://music.apple.com/us/artist/tobiahs/1037162476",
-          "spotify": "https://open.spotify.com/artist/4eHzBO6qaL2wt35kENSbTs",
+          "name": "Mindchatter",
+          "apple_music": "https://music.apple.com/us/artist/mindchatter/1448296984",
+          "spotify": "https://open.spotify.com/artist/1He0ZKninbT4FMEV9hUZKn",
           "confidence": 1.0,
-          "matched": "Tobiahs",
+          "matched": "Mindchatter",
           "apple_label": null,
           "spotify_label": null,
-          "spotify_source": "venue"
+          "spotify_source": "api"
         },
         {
           "name": "Close Friends Only",
@@ -1043,8 +1043,8 @@
     "spotify": {
       "unique_artists": 44,
       "linked": 35,
-      "venue": 32,
-      "api": 3,
+      "venue": 31,
+      "api": 4,
       "feed": 0,
       "shows_with_link": 15
     }

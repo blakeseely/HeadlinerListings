@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
+  "scraped_at": "2026-12-02",
   "count": 34,
   "shows": [
     {
@@ -76,6 +76,37 @@
       "ticket_link": "https://www.ticketmaster.com/eloise-the-drama-queen-tour-san-francisco-california-12-02-2026/event/1C0064EA7F41710E",
       "ticket_status": "on sale",
       "event_page": "https://www.ticketmaster.com/eloise-the-drama-queen-tour-san-francisco-california-12-02-2026/event/1C0064EA7F41710E",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Rex Foundation Benefit",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Rex Nelon @ 45%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-05",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/rex-foundation-benefit-san-francisco-california-12-05-2026/event/1C0065738A5C80F4",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketmaster.com/rex-foundation-benefit-san-francisco-california-12-05-2026/event/1C0065738A5C80F4",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1138,6 +1169,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "An Evening with Mike Gordon",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Mike Gordon @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-17",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/an-evening-with-mike-gordon-san-francisco-california-02-17-2027/event/1C006577BB9DD05D",
+      "ticket_status": null,
+      "event_page": "https://www.ticketmaster.com/an-evening-with-mike-gordon-san-francisco-california-02-17-2027/event/1C006577BB9DD05D",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "An Evening With Railroad Earth",
           "apple_music": null,
           "spotify": "https://open.spotify.com/artist/4mvJqW3HQswIu7RmvcAQUy",
@@ -1432,79 +1494,6 @@
       "age_rating": null,
       "note": null,
       "description": "Doors 6:00pm / Show 7:00pm"
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Grace Potter & The Trespassers w/ Langhorne Slim",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/1PJVVIeS5Wu0wbZDhtC0Ht",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Langhorne Slim",
-          "apple_music": "https://music.apple.com/us/artist/langhorne-slim/41896696",
-          "spotify": "https://open.spotify.com/artist/099toTcKJoywTosZr2hHjy",
-          "confidence": 1.0,
-          "matched": "Langhorne Slim",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "The Trespasser Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-03-11",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/grace-potter-the-trespassers-w-langhorne-san-francisco-california-03-11-2027/event/1C006566D65710DE",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/grace-potter-the-trespassers-w-langhorne-san-francisco-california-03-11-2027/event/1C006566D65710DE",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Daniel Donato's Cosmic Country",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Daniel Donato @ 70%)",
-          "spotify_label": "no confident match (closest: Daniel Donato @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-03-12",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-san-francisco-california-03-12-2027/event/1C00654EBCEAE812",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-san-francisco-california-03-12-2027/event/1C00654EBCEAE812",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
     }
   ],
   "stats": {
@@ -1515,20 +1504,20 @@
       "other": 1
     },
     "apple_music": {
-      "unique_artists": 49,
-      "found": 43,
-      "exact": 41,
+      "unique_artists": 48,
+      "found": 42,
+      "exact": 40,
       "close": 0,
       "flagged": 2,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 49,
-      "linked": 45,
+      "unique_artists": 48,
+      "linked": 43,
       "venue": 0,
-      "api": 45,
+      "api": 43,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 30
     }
   }
 }

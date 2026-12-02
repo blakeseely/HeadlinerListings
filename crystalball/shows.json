@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 53,
+  "scraped_at": "2026-12-02",
+  "count": 54,
   "shows": [
     {
       "event_type": "music",
@@ -1958,6 +1958,47 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Joshua Slone",
+          "apple_music": "https://music.apple.com/us/artist/joshua-slone/1633809648",
+          "spotify": "https://open.spotify.com/artist/2rkJFJhJwqL5ZKbPoFwFN9",
+          "confidence": 1.0,
+          "matched": "Joshua Slone",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Long Life Living Tour",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.375,
+          "matched": null,
+          "apple_label": "no confident match (closest: Adam Levine @ 38%)",
+          "spotify_label": "no confident match (closest: Livingston @ 52%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-07-24",
+      "doors": "6:00 pm",
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/83815434/joshua-slonelong-life-living-tour-portland-mcmenamins-crystal-ballroom",
+      "ticket_status": "on sale",
+      "event_page": "https://www.crystalballroompdx.com/events/280606-joshua-slone/",
+      "room": null,
+      "age_rating": "All ages welcome",
+      "note": null,
+      "description": "Saturday, July 24th at Crystal Ballroom in Portland, OR"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "The 27th Annual Portland Erotic Ball",
           "apple_music": null,
           "spotify": null,
@@ -1987,26 +2028,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 53,
+      "music": 54,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 70,
-      "found": 49,
-      "exact": 48,
+      "unique_artists": 72,
+      "found": 50,
+      "exact": 49,
       "close": 1,
       "flagged": 0,
-      "not_found": 21
+      "not_found": 22
     },
     "spotify": {
-      "unique_artists": 70,
-      "linked": 51,
+      "unique_artists": 72,
+      "linked": 52,
       "venue": 0,
-      "api": 51,
+      "api": 52,
       "feed": 0,
-      "shows_with_link": 41
+      "shows_with_link": 42
     }
   }
 }

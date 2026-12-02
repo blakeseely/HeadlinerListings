@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 56,
+  "scraped_at": "2026-12-02",
+  "count": 57,
   "shows": [
     {
       "event_type": "music",
@@ -380,7 +380,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-vandals-bad-cop-bad-pappy-harriets-tickets/14439424?theme=PappyandHarriets",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://www.ticketweb.com/event/the-vandals-bad-cop-bad-pappy-harriets-tickets/14439424?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
@@ -1147,7 +1147,7 @@
       "doors": "8:30 pm",
       "show_time": "9:30 pm",
       "ticket_link": "https://www.ticketweb.com/event/prescott-niles-the-knack-pappy-harriets-tickets/14444774?theme=PappyandHarriets",
-      "ticket_status": "on sale",
+      "ticket_status": null,
       "event_page": "https://www.ticketweb.com/event/prescott-niles-the-knack-pappy-harriets-tickets/14444774?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
@@ -2187,6 +2187,50 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Tribal Seeds The Expendables",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/7jgZFR40bWjwOrRCOZFB02",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "close match: Tribal Seeds",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "The Expendables",
+          "apple_music": "https://music.apple.com/us/artist/the-expendables/77407986",
+          "spotify": "https://open.spotify.com/artist/2OpHxx1SArSMlBrIMM0aV9",
+          "confidence": 1.0,
+          "matched": "The Expendables",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Pappy & Harriet's Presents:"
+      ],
+      "set_format": null,
+      "date": "2027-04-03",
+      "doors": "5:30 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/tribal-seeds-the-expendables-pappy-harriets-tickets/15080253?theme=PappyandHarriets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketweb.com/event/tribal-seeds-the-expendables-pappy-harriets-tickets/15080253?theme=PappyandHarriets",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Earth Tongue",
           "apple_music": "https://music.apple.com/us/artist/earth-tongue/1378996083",
           "spotify": "https://open.spotify.com/artist/1dceZ2BGZBTMuI6BIL4EQ5",
@@ -2327,26 +2371,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 56,
+      "music": 57,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 99,
-      "found": 83,
-      "exact": 77,
+      "unique_artists": 101,
+      "found": 84,
+      "exact": 78,
       "close": 4,
       "flagged": 2,
-      "not_found": 16
+      "not_found": 17
     },
     "spotify": {
-      "unique_artists": 99,
-      "linked": 79,
+      "unique_artists": 101,
+      "linked": 81,
       "venue": 0,
-      "api": 79,
+      "api": 81,
       "feed": 0,
-      "shows_with_link": 51
+      "shows_with_link": 52
     }
   }
 }

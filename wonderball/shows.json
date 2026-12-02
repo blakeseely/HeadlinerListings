@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 28,
+  "scraped_at": "2026-12-02",
+  "count": 30,
   "shows": [
     {
       "event_type": "music",
@@ -289,6 +289,39 @@
       "event_page": "https://wonderballroom.com/event/whitey-morgan-and-the-78s-2/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The 2027 Portland Mardi Gras Ball",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: EA SPORTS College Football Marching Band @ 47%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Mysti Krewe of Nimbus Present"
+      ],
+      "set_format": null,
+      "date": "2027-02-06",
+      "doors": null,
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/51400986/the-2027-portland-mardi-gras-ball-portland-wonder-ballroom?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/",
+      "room": null,
+      "age_rating": "ages 21 +",
       "note": null,
       "description": null
     },
@@ -551,6 +584,39 @@
       "ticket_link": "https://www.etix.com/ticket/p/48278541/sophia-stelthe-greatest-tour-of-all-time-portland-wonder-ballroom?partner_id=100",
       "ticket_status": "on sale",
       "event_page": "https://wonderballroom.com/event/sophia-stel-the-greatest-tour-of-all-time/wonder-ballroom/portland-oregon/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Yoke Lore",
+          "apple_music": "https://music.apple.com/us/artist/yoke-lore/1087079158",
+          "spotify": "https://open.spotify.com/artist/7FU0xCgmSYQEiBeevUqQ4S",
+          "confidence": 1.0,
+          "matched": "Yoke Lore",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Kisses + Fists Tour",
+      "presenters": [
+        "Monqui Presents"
+      ],
+      "set_format": null,
+      "date": "2027-03-23",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/80501574/yoke-lore-kisses-fists-tour-portland-wonder-ballroom?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://wonderballroom.com/event/yoke-lore-kisses-fists-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1000,26 +1066,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 28,
+      "music": 30,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 31,
-      "found": 25,
-      "exact": 25,
+      "unique_artists": 33,
+      "found": 26,
+      "exact": 26,
       "close": 0,
       "flagged": 0,
-      "not_found": 6
+      "not_found": 7
     },
     "spotify": {
-      "unique_artists": 31,
-      "linked": 26,
+      "unique_artists": 33,
+      "linked": 27,
       "venue": 0,
-      "api": 26,
+      "api": 27,
       "feed": 0,
-      "shows_with_link": 24
+      "shows_with_link": 25
     }
   }
 }

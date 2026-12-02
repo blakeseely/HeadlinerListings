@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 29,
+  "scraped_at": "2026-12-02",
+  "count": 31,
   "shows": [
     {
       "event_type": "music",
@@ -1237,6 +1237,103 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "BLANK",
+          "apple_music": "https://music.apple.com/us/artist/blank/1190366447",
+          "spotify": "https://open.spotify.com/artist/6m2NxidYFe9kiulMWeyamm",
+          "confidence": 1.0,
+          "matched": "Blank",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Mammoth NW Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-19",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/88781676/blank-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/blank/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Power Trip",
+          "apple_music": "https://music.apple.com/us/artist/power-trip/58120250",
+          "spotify": "https://open.spotify.com/artist/3TmaQHOfq1olDKHtE38zYT",
+          "confidence": 1.0,
+          "matched": "Power Trip",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Nails",
+          "apple_music": "https://music.apple.com/us/artist/nails/962953545",
+          "spotify": "https://open.spotify.com/artist/69a2GzMCkrrTrN9iVmP8Ys",
+          "confidence": 1.0,
+          "matched": "NAILS",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "200 Stab Wounds",
+          "apple_music": "https://music.apple.com/us/artist/200-stab-wounds/1507819751",
+          "spotify": "https://open.spotify.com/artist/6DH6xC3RoN7L7sGlJ60LKv",
+          "confidence": 1.0,
+          "matched": "200 Stab Wounds",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "& Steel Bearing Hand",
+          "apple_music": "https://music.apple.com/us/artist/steel-bearing-hand/1095879553",
+          "spotify": "https://open.spotify.com/artist/3eXK7avYfpTyiez1QWcfnM",
+          "confidence": 0.9,
+          "matched": "Steel Bearing Hand",
+          "apple_label": "close match: Steel Bearing Hand",
+          "spotify_label": "close match: Steel Bearing Hand",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Mammoth NW Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-19",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/88781676/power-trip-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/power-trip/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "The Warning",
           "apple_music": "https://music.apple.com/us/artist/the-warning/260719953",
           "spotify": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
@@ -1389,26 +1486,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 29,
+      "music": 31,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 59,
-      "found": 52,
-      "exact": 49,
+      "unique_artists": 64,
+      "found": 57,
+      "exact": 53,
       "close": 1,
-      "flagged": 2,
+      "flagged": 3,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 59,
-      "linked": 55,
+      "unique_artists": 64,
+      "linked": 60,
       "venue": 0,
-      "api": 55,
+      "api": 60,
       "feed": 0,
-      "shows_with_link": 27
+      "shows_with_link": 29
     }
   }
 }

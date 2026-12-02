@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 50,
+  "scraped_at": "2026-12-02",
+  "count": 51,
   "shows": [
     {
       "event_type": "music",
@@ -786,6 +786,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Nat & Alex Wolff",
+          "apple_music": "https://music.apple.com/us/artist/nat-alex-wolff/470903139",
+          "spotify": "https://open.spotify.com/artist/32fNbCzrzfsTbMHjznvm4S",
+          "confidence": 1.0,
+          "matched": "Nat & Alex Wolff",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "The Soon Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-29",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/79718693",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "galdive & rum.gold",
           "apple_music": null,
           "spotify": "https://open.spotify.com/artist/0aMrhUHnOzfiPcMc2PGiaT",
@@ -1106,6 +1137,37 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/99773010",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Sparrow Smith and the Resonant Rogues",
+          "apple_music": "https://music.apple.com/us/artist/sparrow-smith/1811733715",
+          "spotify": "https://open.spotify.com/artist/4AKrIyeWlsdwVHSfs1SdEE",
+          "confidence": 0.95,
+          "matched": "Sparrow Smith",
+          "apple_label": "compound bill — links to Sparrow Smith only",
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-07",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/30903177",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1828,53 +1890,11 @@
       "age_rating": null,
       "note": null,
       "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "THE KILANS",
-          "apple_music": "https://music.apple.com/us/artist/the-kilans/1724909321",
-          "spotify": "https://open.spotify.com/artist/4OyAwz3jcZcejoUd3bc5Qt",
-          "confidence": 1.0,
-          "matched": "The Kilans",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Margot Sinclair",
-          "apple_music": "https://music.apple.com/us/artist/margot-sinclair/1698058667",
-          "spotify": "https://open.spotify.com/artist/7gWwQF3iKBH4GH5yAg7SIz",
-          "confidence": 1.0,
-          "matched": "Margot Sinclair",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "COULD YOU KEEP IT DARK? TOUR",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-11-30",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/90086202",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
@@ -1882,9 +1902,9 @@
     "apple_music": {
       "unique_artists": 76,
       "found": 61,
-      "exact": 57,
+      "exact": 56,
       "close": 2,
-      "flagged": 2,
+      "flagged": 3,
       "not_found": 15
     },
     "spotify": {
@@ -1893,7 +1913,7 @@
       "venue": 0,
       "api": 64,
       "feed": 0,
-      "shows_with_link": 43
+      "shows_with_link": 44
     }
   }
 }

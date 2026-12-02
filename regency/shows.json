@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 27,
+  "scraped_at": "2026-12-02",
+  "count": 28,
   "shows": [
     {
       "event_type": "music",
@@ -330,14 +330,14 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Devault",
-          "apple_music": "https://music.apple.com/us/artist/devault/1068294292",
-          "spotify": "https://open.spotify.com/artist/1VBAKMui4zm5MnBWNn3NbL",
-          "confidence": 1.0,
-          "matched": "Devault",
+          "name": "Devault *MOVED TO GREAT NORTHERN*",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
           "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
+          "spotify_label": "no confident match (closest: devlheart @ 38%)",
+          "spotify_source": null
         }
       ],
       "support_artists": [],
@@ -723,6 +723,60 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Starting Line",
+          "apple_music": "https://music.apple.com/us/artist/the-starting-line/14788139",
+          "spotify": "https://open.spotify.com/artist/3E3xrZtBU5ORqcmX78v5YZ",
+          "confidence": 1.0,
+          "matched": "The Starting Line",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Cartel",
+          "apple_music": "https://music.apple.com/us/artist/cartel/19107135",
+          "spotify": "https://open.spotify.com/artist/6wQMF27xWhSyJFnO9L5mQk",
+          "confidence": 1.0,
+          "matched": "Cartel",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Weatherbox",
+          "apple_music": "https://music.apple.com/us/artist/weatherbox/203299564",
+          "spotify": "https://open.spotify.com/artist/39vm4qt0PqnZrJOoA9FXTD",
+          "confidence": 1.0,
+          "matched": "Weatherbox",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Direction Like You Mean It",
+      "presenters": [
+        "Goldenvoice Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-08",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424547334294",
+      "ticket_status": "coming soon",
+      "event_page": "https://theregencyballroom.com/events/detail?event_id=1723555",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "brakence",
           "apple_music": "https://music.apple.com/us/artist/brakence/1345560251",
           "spotify": "https://open.spotify.com/artist/4kqFrZkeqDfOIEqTWqbOOV",
@@ -1061,24 +1115,24 @@
   ],
   "stats": {
     "event_types": {
-      "music": 27,
+      "music": 28,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 39,
-      "found": 36,
-      "exact": 36,
+      "unique_artists": 42,
+      "found": 38,
+      "exact": 38,
       "close": 0,
       "flagged": 0,
-      "not_found": 3
+      "not_found": 4
     },
     "spotify": {
-      "unique_artists": 39,
-      "linked": 36,
+      "unique_artists": 42,
+      "linked": 38,
       "venue": 0,
-      "api": 33,
+      "api": 35,
       "feed": 3,
       "shows_with_link": 24
     }

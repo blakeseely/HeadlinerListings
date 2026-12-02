@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 117,
+  "scraped_at": "2026-12-02",
+  "count": 120,
   "shows": [
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Outsiders",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/5Odrl8RJfCf0km0UaRI4cR",
-          "confidence": null,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-01",
-      "doors": "one hour prior",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.stgpresents.org/events/the-outsiders/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/the-outsiders/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "other",
       "needs_review": false,
@@ -1543,6 +1512,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Mark Lanegan – A Celebration In Seattle",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Mark Lanegan @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-29",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/mark-lanegan-a-celebration-in-seattle/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/mark-lanegan-a-celebration-in-seattle/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Yuridia",
           "apple_music": "https://music.apple.com/us/artist/yuridia/119903555",
           "spotify": "https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2",
@@ -2226,6 +2226,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Castlevania 40",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/1KrBmC89SxrG5CrMPJw2w3",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "close match: Castlevania",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-24",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/castlevania-40/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/castlevania-40/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Starbucks 30th Annual Hot Java Cool Jazz",
           "apple_music": null,
           "spotify": null,
@@ -2485,6 +2516,68 @@
       "ticket_link": "https://www.stgpresents.org/events/meshuggah/",
       "ticket_status": "on sale",
       "event_page": "https://www.stgpresents.org/events/meshuggah/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "President",
+          "apple_music": "https://music.apple.com/us/artist/president/1808681551",
+          "spotify": "https://open.spotify.com/artist/40nPYop0FOD9Syyu5y4dAU",
+          "confidence": 1.0,
+          "matched": "PRESIDENT",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Holding Absence",
+          "apple_music": "https://music.apple.com/us/artist/holding-absence/1148561527",
+          "spotify": "https://open.spotify.com/artist/2tl280wIokrLjabzrSKTgU",
+          "confidence": 1.0,
+          "matched": "Holding Absence",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "sace6",
+          "apple_music": "https://music.apple.com/us/artist/sace6/1546898631",
+          "spotify": "https://open.spotify.com/artist/3II4BTkM0mJbwvFxVJRdeS",
+          "confidence": 1.0,
+          "matched": "sace6",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Ando San",
+          "apple_music": "https://music.apple.com/us/artist/ando-san/1458900364",
+          "spotify": "https://open.spotify.com/artist/77mOlU6tzevO0WDM8zywhH",
+          "confidence": 1.0,
+          "matched": "Ando San",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Live Across North America 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-18",
+      "doors": "5:30 pm",
+      "show_time": "6:30 pm",
+      "ticket_link": "https://www.stgpresents.org/events/president-2027/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/president-2027/",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -3443,6 +3536,37 @@
       "description": null
     },
     {
+      "event_type": "comedy",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Adam Ray and Andrew Santino: STEPDADS",
+          "apple_music": "https://music.apple.com/us/artist/adam-ray/152349611",
+          "spotify": "https://open.spotify.com/artist/1XknLlNl1bBr8Cd2M5eJHu",
+          "confidence": 0.95,
+          "matched": "Adam Ray",
+          "apple_label": "compound bill — links to Adam Ray only",
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-06-19",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/adam-ray-andrew-santino/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/adam-ray-andrew-santino/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
       "event_type": "other",
       "needs_review": false,
       "headline_artists": [
@@ -3786,26 +3910,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 46,
-      "comedy": 2,
+      "music": 49,
+      "comedy": 3,
       "film": 0,
-      "other": 69
+      "other": 68
     },
     "apple_music": {
-      "unique_artists": 61,
-      "found": 43,
-      "exact": 38,
+      "unique_artists": 68,
+      "found": 48,
+      "exact": 42,
       "close": 1,
-      "flagged": 4,
-      "not_found": 18
+      "flagged": 5,
+      "not_found": 20
     },
     "spotify": {
-      "unique_artists": 61,
-      "linked": 45,
+      "unique_artists": 68,
+      "linked": 51,
       "venue": 0,
-      "api": 45,
+      "api": 51,
       "feed": 0,
-      "shows_with_link": 95
+      "shows_with_link": 97
     }
   }
 }

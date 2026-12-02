@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
+  "scraped_at": "2026-12-02",
   "count": 40,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "GAURI B",
-          "apple_music": "https://music.apple.com/us/artist/gauri-amit-b/1465750884",
-          "spotify": null,
-          "confidence": 0.8,
-          "matched": "GAURI AMIT B",
-          "apple_label": "close match: GAURI AMIT B",
-          "spotify_label": "no confident match (closest: Gauri Bapat @ 78%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "YEARS IN THE BREAKING",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-01",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/gauri-b-years-in-the-breaking/700616?afflky=TheChapel",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/gauri-b-years-in-the-breaking/700616?afflky=TheChapel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1262,6 +1231,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Karen y Los Remedios",
+          "apple_music": "https://music.apple.com/us/artist/karen-y-los-remedios/1507459143",
+          "spotify": "https://open.spotify.com/artist/6uSvvhlipeAh7lrqB9VTmv",
+          "confidence": 1.0,
+          "matched": "Karen y Los Remedios",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-26",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/karen-y-los-remedios/712484?afflky=TheChapel",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/karen-y-los-remedios/712484?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Delta Sleep",
           "apple_music": "https://music.apple.com/us/artist/delta-sleep/643617115",
           "spotify": "https://open.spotify.com/artist/05MlomiA9La0OiNIAGqECk",
@@ -1631,18 +1631,18 @@
     "apple_music": {
       "unique_artists": 64,
       "found": 51,
-      "exact": 43,
+      "exact": 44,
       "close": 4,
-      "flagged": 4,
+      "flagged": 3,
       "not_found": 13
     },
     "spotify": {
       "unique_artists": 64,
-      "linked": 47,
+      "linked": 48,
       "venue": 0,
-      "api": 47,
+      "api": 48,
       "feed": 0,
-      "shows_with_link": 35
+      "shows_with_link": 36
     }
   }
 }

@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
+  "scraped_at": "2026-12-02",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Gorilla Glue & Lil Nakur",
-          "apple_music": "https://music.apple.com/us/artist/gorilla-glue/1717603795",
-          "spotify": "https://open.spotify.com/artist/1vk1odXkWc2foJgDJenUdi",
-          "confidence": 0.95,
-          "matched": "GORILLA GLUE",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-01",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/gorilla-glue-lil-nakur-brick-and-mortar-music-hall-tickets/14437764?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/gorilla-glue-lil-nakur/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -663,6 +632,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "NAT & ALEX WOLFF",
+          "apple_music": "https://music.apple.com/us/artist/nat-alex-wolff/470903139",
+          "spotify": "https://open.spotify.com/artist/32fNbCzrzfsTbMHjznvm4S",
+          "confidence": 1.0,
+          "matched": "Nat & Alex Wolff",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-27",
+      "doors": "6:30 pm",
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.ticketweb.com/event/nat-alex-wolff-brick-and-mortar-music-hall-tickets/15082303?theme=bnm&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/nat-alex-wolff/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Baby Jane",
           "apple_music": "https://music.apple.com/us/artist/baby-jane/1462098819",
           "spotify": "https://open.spotify.com/artist/3scHMUcB85BflinC8FclbI",
@@ -762,16 +762,16 @@
     "apple_music": {
       "unique_artists": 25,
       "found": 22,
-      "exact": 21,
-      "close": 1,
+      "exact": 22,
+      "close": 0,
       "flagged": 0,
       "not_found": 3
     },
     "spotify": {
       "unique_artists": 25,
       "linked": 22,
-      "venue": 9,
-      "api": 13,
+      "venue": 10,
+      "api": 12,
       "feed": 0,
       "shows_with_link": 18
     }

@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 58,
+  "scraped_at": "2026-12-02",
+  "count": 63,
   "shows": [
     {
       "event_type": "music",
@@ -96,8 +96,19 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "LilyG",
+          "apple_music": "https://music.apple.com/us/artist/lilyg/1535214320",
+          "spotify": null,
+          "confidence": 1.0,
+          "matched": "LiLyG",
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Lilly Goodman @ 56%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
       "show_title": "Justin Bieber Dance Party!",
       "presenters": [],
       "set_format": null,
@@ -411,11 +422,11 @@
       ],
       "support_artists": [
         {
-          "name": "Love Battery",
-          "apple_music": "https://music.apple.com/us/artist/love-battery/3906292",
-          "spotify": "https://open.spotify.com/artist/43wwctvUaVOoEHEijQ8NpF",
+          "name": "Waves Crashing",
+          "apple_music": "https://music.apple.com/us/artist/waves-crashing/1486433313",
+          "spotify": "https://open.spotify.com/artist/6PeLe26WdRC09gYqPmBpNg",
           "confidence": 1.0,
-          "matched": "Love Battery",
+          "matched": "Waves Crashing",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -1241,6 +1252,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Deerhoof",
+          "apple_music": "https://music.apple.com/us/artist/deerhoof/2894441",
+          "spotify": "https://open.spotify.com/artist/7AZwAitWq1KcFoIJhRWb6V",
+          "confidence": 1.0,
+          "matched": "Deerhoof",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-18",
+      "doors": "7:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1644096/deerhoof-tickets?skin=neumos",
+      "ticket_status": "on sale",
+      "event_page": "https://www.neumos.com/events/detail/deerhoof-tickets-1644096",
+      "room": null,
+      "age_rating": "21 & Over",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "strongboi",
           "apple_music": "https://music.apple.com/us/artist/strongboi/1502458898",
           "spotify": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i",
@@ -1741,6 +1783,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Eartheater",
+          "apple_music": "https://music.apple.com/us/artist/eartheater/578316429",
+          "spotify": "https://open.spotify.com/artist/18ca9d5EU5R1AhVKPR1cm0",
+          "confidence": 1.0,
+          "matched": "Eartheater",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-05",
+      "doors": "7:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1722467/eartheater-tickets?skin=neumos",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.neumos.com/events/detail/eartheater-tickets-1722467",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Jersey",
           "apple_music": "https://music.apple.com/us/artist/jersey/1636705583",
           "spotify": "https://open.spotify.com/artist/7C4JBZtbD3cLEOufhgSHzQ",
@@ -1845,6 +1918,37 @@
       "ticket_link": "https://www.axs.com/events/1714499/stomach-book-tickets?skin=neumos",
       "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/stomach-book-tickets-1714499",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "SZN4",
+          "apple_music": "https://music.apple.com/us/artist/szn4/1824035758",
+          "spotify": "https://open.spotify.com/artist/3aVcen0IJtz6svz8DVlpfc",
+          "confidence": 1.0,
+          "matched": "SZN4",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "I FEAR TOUR",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-12",
+      "doors": "7:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1721115/szn4-tickets?skin=neumos",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.neumos.com/events/detail/szn4-tickets-1721115",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
@@ -2024,6 +2128,37 @@
       "event_page": "https://www.neumos.com/events/detail/alex-sampson-tickets-1662620",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "DJ_Dave",
+          "apple_music": "https://music.apple.com/us/artist/dj-dave/328525915",
+          "spotify": "https://open.spotify.com/artist/78ZgfyDjF59qBIWrGHRdme",
+          "confidence": 1.0,
+          "matched": "DJ_Dave",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-24",
+      "doors": "8:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1723914/dj-dave-tickets?skin=neumos",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.neumos.com/events/detail/dj-dave-tickets-1723914",
+      "room": null,
+      "age_rating": "21 & Over",
       "note": null,
       "description": null
     },
@@ -2312,6 +2447,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Natanya",
+          "apple_music": "https://music.apple.com/us/artist/natanya/1559940828",
+          "spotify": "https://open.spotify.com/artist/4QlEFh3gBGqmboPVc7AwUp",
+          "confidence": 1.0,
+          "matched": "Natanya",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "More Attitude Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-06-25",
+      "doors": "8:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1722430/natanya-tickets?skin=neumos",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.neumos.com/events/detail/natanya-tickets-1722430",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Osees",
           "apple_music": "https://music.apple.com/us/artist/osees/1794438020",
           "spotify": "https://open.spotify.com/artist/0Ynh5WKqwbdYqJUpVpfEGS",
@@ -2372,26 +2538,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 58,
+      "music": 63,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 107,
-      "found": 97,
-      "exact": 91,
+      "unique_artists": 113,
+      "found": 103,
+      "exact": 97,
       "close": 2,
       "flagged": 4,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 107,
-      "linked": 92,
+      "unique_artists": 113,
+      "linked": 97,
       "venue": 0,
-      "api": 92,
+      "api": 97,
       "feed": 0,
-      "shows_with_link": 53
+      "shows_with_link": 58
     }
   }
 }

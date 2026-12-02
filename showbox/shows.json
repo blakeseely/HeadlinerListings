@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 45,
+  "scraped_at": "2026-12-02",
+  "count": 47,
   "shows": [
     {
       "event_type": "music",
@@ -377,8 +377,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "OUTOFNOWHERE",
+          "apple_music": "https://music.apple.com/us/artist/out-of-nowhere/1458554667",
+          "spotify": "https://open.spotify.com/artist/12KQR3jkc8CiN317yJCMVW",
+          "confidence": 0.95,
+          "matched": "Out Of Nowhere",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "THE TRUE NORTH TOUR",
       "presenters": [],
       "set_format": null,
@@ -804,6 +815,37 @@
       "ticket_link": "https://www.axs.com/events/1600934/la-roux-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
       "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1600934",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Mike Gordon",
+          "apple_music": "https://music.apple.com/us/artist/mike-gordon/2406757",
+          "spotify": "https://open.spotify.com/artist/2Onb70uN9rRM3VMerSpA37",
+          "confidence": 1.0,
+          "matched": "Mike Gordon",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-19",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.axs.com/events/1721114/mike-gordon-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1721114",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
@@ -1460,6 +1502,68 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Power Trip",
+          "apple_music": "https://music.apple.com/us/artist/power-trip/58120250",
+          "spotify": "https://open.spotify.com/artist/3TmaQHOfq1olDKHtE38zYT",
+          "confidence": 1.0,
+          "matched": "Power Trip",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "NAILS",
+          "apple_music": "https://music.apple.com/us/artist/nails/962953545",
+          "spotify": "https://open.spotify.com/artist/69a2GzMCkrrTrN9iVmP8Ys",
+          "confidence": 1.0,
+          "matched": "NAILS",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "200 Stab Wounds",
+          "apple_music": "https://music.apple.com/us/artist/200-stab-wounds/1507819751",
+          "spotify": "https://open.spotify.com/artist/6DH6xC3RoN7L7sGlJ60LKv",
+          "confidence": 1.0,
+          "matched": "200 Stab Wounds",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "and Steel Bearing Hand",
+          "apple_music": "https://music.apple.com/us/artist/steel-bearing-hand/1095879553",
+          "spotify": null,
+          "confidence": 0.9,
+          "matched": "Steel Bearing Hand",
+          "apple_label": "close match: Steel Bearing Hand",
+          "spotify_label": "no confident match (closest: Steel Beans @ 61%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-20",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.axs.com/events/1704203/power-trip-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1704203",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "TWRP",
           "apple_music": "https://music.apple.com/us/artist/twrp/410071172",
           "spotify": "https://open.spotify.com/artist/6N3egqZ7OtcYYXyU6PBdNr",
@@ -1761,26 +1865,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 45,
+      "music": 47,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 73,
-      "found": 64,
-      "exact": 59,
-      "close": 1,
-      "flagged": 4,
+      "unique_artists": 79,
+      "found": 70,
+      "exact": 63,
+      "close": 2,
+      "flagged": 5,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 73,
-      "linked": 65,
+      "unique_artists": 79,
+      "linked": 70,
       "venue": 0,
-      "api": 65,
+      "api": 70,
       "feed": 0,
-      "shows_with_link": 41
+      "shows_with_link": 43
     }
   }
 }

@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-01",
-  "count": 97,
+  "scraped_at": "2026-12-02",
+  "count": 101,
   "shows": [
     {
       "event_type": "music",
@@ -827,6 +827,37 @@
       "ticket_link": "https://www.ticketweb.com/event/ray-and-paul-the-independent-tickets/14380014?pl=independentsf&REFID=clientsitewp",
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/ray-and-paul-2/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Thievery Corporation",
+          "apple_music": "https://music.apple.com/us/artist/thievery-corporation/2726532",
+          "spotify": "https://open.spotify.com/artist/25KNo5GDS6ZpLkjasaecA3",
+          "confidence": 1.0,
+          "matched": "Thievery Corporation",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-30",
+      "doors": "8:30 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/thievery-corporation-the-independent-tickets/15082963?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1795,7 +1826,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Three Nights",
+      "show_title": "Two-Day Pass",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1803,7 +1834,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1826,7 +1857,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Two-Day Pass",
+      "show_title": "Three Nights",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1834,7 +1865,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -2263,6 +2294,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Laila!",
+          "apple_music": "https://music.apple.com/us/artist/laila/1675181193",
+          "spotify": "https://open.spotify.com/artist/7tHTnyrdTNM152slc8aQ3t",
+          "confidence": 1.0,
+          "matched": "Laila!",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "We'll Never Be This Young Again Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-28",
+      "doors": "7:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/laila-the-independent-tickets/15071673?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/laila/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Valley",
           "apple_music": "https://music.apple.com/us/artist/valley/1004752984",
           "spotify": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc",
@@ -2451,39 +2513,6 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Temper City",
-          "apple_music": "https://music.apple.com/us/artist/temper-city/1872869285",
-          "spotify": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz",
-          "confidence": 1.0,
-          "matched": "Temper City",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "- Self Aware Tour",
-      "presenters": [
-        "Live 105 Presents - Self Aware Tour"
-      ],
-      "set_format": null,
-      "date": "2027-03-09",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/temper-city-the-independent-tickets/15054343?pl=independentsf&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/temper-city/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
           "name": "strongboi",
           "apple_music": "https://music.apple.com/us/artist/strongboi/1502458898",
           "spotify": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i",
@@ -2519,6 +2548,39 @@
       "room": null,
       "age_rating": null,
       "note": "MOVED TO CASTRO THEATRE",
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Temper City",
+          "apple_music": "https://music.apple.com/us/artist/temper-city/1872869285",
+          "spotify": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz",
+          "confidence": 1.0,
+          "matched": "Temper City",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "- Self Aware Tour",
+      "presenters": [
+        "Live 105 Presents - Self Aware Tour"
+      ],
+      "set_format": null,
+      "date": "2027-03-09",
+      "doors": "7:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/temper-city-the-independent-tickets/15054343?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/temper-city/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
       "description": null
     },
     {
@@ -2682,6 +2744,37 @@
       "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/sophia-stel/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Electric Feels",
+          "apple_music": "https://music.apple.com/us/artist/electric-feel/201457236",
+          "spotify": "https://open.spotify.com/artist/2omcmiReN5NE9JTiqigJ6f",
+          "confidence": 0.963,
+          "matched": "Electric Feel",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-20",
+      "doors": "8:30 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/electric-feels-the-independent-tickets/15080803?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/electric-feels-5/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -3559,6 +3652,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Natanya",
+          "apple_music": "https://music.apple.com/us/artist/natanya/1559940828",
+          "spotify": "https://open.spotify.com/artist/4QlEFh3gBGqmboPVc7AwUp",
+          "confidence": 1.0,
+          "matched": "Natanya",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "MORE ATTITUDE TOUR",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-06-17",
+      "doors": "7:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/natanya-the-independent-tickets/15070873?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/natanya/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "EVAN GIIA",
           "apple_music": "https://music.apple.com/us/artist/evan-giia/1234698800",
           "spotify": "https://open.spotify.com/artist/0D6BtvIkN3P9GHTa8KR24t",
@@ -3630,26 +3754,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 97,
+      "music": 101,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 138,
-      "found": 122,
-      "exact": 114,
-      "close": 2,
+      "unique_artists": 141,
+      "found": 125,
+      "exact": 116,
+      "close": 3,
       "flagged": 6,
       "not_found": 16
     },
     "spotify": {
-      "unique_artists": 138,
-      "linked": 123,
-      "venue": 91,
-      "api": 32,
+      "unique_artists": 141,
+      "linked": 126,
+      "venue": 92,
+      "api": 34,
       "feed": 0,
-      "shows_with_link": 93
+      "shows_with_link": 97
     }
   }
 }
