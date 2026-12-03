@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 125,
+  "scraped_at": "2026-12-03",
+  "count": 127,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Squirrel Nut Zippers",
-          "apple_music": "https://music.apple.com/us/artist/squirrel-nut-zippers/2410022",
-          "spotify": "https://open.spotify.com/artist/0LIll5i3kwo5A3IDpipgkS",
-          "confidence": 1.0,
-          "matched": "Squirrel Nut Zippers",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Christmas Caravan 2026",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-02",
-      "doors": null,
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/squirrel-nut-zippers-belly-up-tickets/14203904?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": "https://bellyup.com/calendar/14203904/squirrel-nut-zippers-christmas-caravan-2026",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1070,7 +1039,7 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382744?REFID=bupwebsite",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://bellyup.com/calendar/14382744/steel-pulse-reggae-against-racism-tour",
       "room": null,
       "age_rating": null,
@@ -4267,6 +4236,68 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "THE CALIFORNIA HONEYDROPS",
+          "apple_music": "https://music.apple.com/us/artist/the-california-honeydrops/299946363",
+          "spotify": "https://open.spotify.com/artist/21t0aavYGSGFkYYFhu6urk",
+          "confidence": 1.0,
+          "matched": "The California Honeydrops",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "DOWN HOME TOUR 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-08",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-california-honeydrops-belly-up-tickets/14451134?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": "https://bellyup.com/calendar/14451134/the-california-honeydrops-down-home-tour-2027",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "THE CALIFORNIA HONEYDROPS",
+          "apple_music": "https://music.apple.com/us/artist/the-california-honeydrops/299946363",
+          "spotify": "https://open.spotify.com/artist/21t0aavYGSGFkYYFhu6urk",
+          "confidence": 1.0,
+          "matched": "The California Honeydrops",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "DOWN HOME TOUR 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-09",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-california-honeydrops-belly-up-tickets/14451144?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": "https://bellyup.com/calendar/14451144/the-california-honeydrops-down-home-tour-2027",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Jerry's Middle Finger",
           "apple_music": "https://music.apple.com/us/artist/jerrys-middle-finger/1743215808",
           "spotify": "https://open.spotify.com/artist/2Sh3PmnY9d2kMExq2UHjtL",
@@ -4646,30 +4677,72 @@
       "age_rating": null,
       "note": null,
       "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Windhand",
+          "apple_music": "https://music.apple.com/us/artist/windhand/529673181",
+          "spotify": "https://open.spotify.com/artist/6wE3e84Zg41JF04Z39i5wv",
+          "confidence": 1.0,
+          "matched": "Windhand",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Early Moods",
+          "apple_music": "https://music.apple.com/us/artist/early-moods/1494277066",
+          "spotify": "https://open.spotify.com/artist/4x8y8i7a2jC5QVtNGTRn9i",
+          "confidence": 1.0,
+          "matched": "Early Moods",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "USA 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-09-09",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/windhand-usa-2027-belly-up-tickets/15070563?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": "https://bellyup.com/calendar/15070563/windhand-usa-2027-w-early-moods",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 125,
+      "music": 127,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 172,
-      "found": 128,
-      "exact": 112,
+      "unique_artists": 174,
+      "found": 130,
+      "exact": 114,
       "close": 4,
       "flagged": 12,
       "not_found": 44
     },
     "spotify": {
-      "unique_artists": 172,
-      "linked": 134,
+      "unique_artists": 174,
+      "linked": 136,
       "venue": 0,
-      "api": 134,
+      "api": 136,
       "feed": 0,
-      "shows_with_link": 93
+      "shows_with_link": 95
     }
   }
 }

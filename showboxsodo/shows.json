@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 32,
+  "scraped_at": "2026-12-03",
+  "count": 34,
   "shows": [
     {
       "event_type": "music",
@@ -909,6 +909,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Space Laces",
+          "apple_music": "https://music.apple.com/us/artist/space-laces/430754799",
+          "spotify": "https://open.spotify.com/artist/37PZXblQTqpEWGdjctNcGP",
+          "confidence": 1.0,
+          "matched": "Space Laces",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-16",
+      "doors": "9:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.axs.com/events/1726758/space-laces-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1726758",
+      "room": null,
+      "age_rating": "18 & Over",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "brakence",
           "apple_music": "https://music.apple.com/us/artist/brakence/1345560251",
           "spotify": "https://open.spotify.com/artist/4kqFrZkeqDfOIEqTWqbOOV",
@@ -1320,30 +1351,72 @@
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
       "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Joshua Slone",
+          "apple_music": "https://music.apple.com/us/artist/joshua-slone/1633809648",
+          "spotify": "https://open.spotify.com/artist/2rkJFJhJwqL5ZKbPoFwFN9",
+          "confidence": 1.0,
+          "matched": "Joshua Slone",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "verygently",
+          "apple_music": "https://music.apple.com/us/artist/verygently/1735065005",
+          "spotify": "https://open.spotify.com/artist/6G76uCD9fXivb3G4OnnVG8",
+          "confidence": 1.0,
+          "matched": "verygently",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Long Life Living Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-07-23",
+      "doors": "6:30 pm",
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.axs.com/events/1721116/joshua-slone-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1721116",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 32,
+      "music": 34,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 55,
-      "found": 50,
-      "exact": 47,
+      "unique_artists": 58,
+      "found": 53,
+      "exact": 50,
       "close": 0,
       "flagged": 3,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 55,
-      "linked": 50,
+      "unique_artists": 58,
+      "linked": 53,
       "venue": 0,
-      "api": 50,
+      "api": 53,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 31
     }
   }
 }

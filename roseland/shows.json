@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 31,
+  "scraped_at": "2026-12-03",
+  "count": 32,
   "shows": [
     {
       "event_type": "music",
@@ -1378,6 +1378,70 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Shadow of Intent",
+          "apple_music": "https://music.apple.com/us/artist/shadow-of-intent/897993639",
+          "spotify": "https://open.spotify.com/artist/76xrrejizyQpKukBIhnf3D",
+          "confidence": 1.0,
+          "matched": "Shadow of Intent",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Archspire",
+          "apple_music": "https://music.apple.com/us/artist/archspire/429852013",
+          "spotify": "https://open.spotify.com/artist/7F9ZL4TJNr8AoU0UUQX8ih",
+          "confidence": 1.0,
+          "matched": "Archspire",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Disembodied Tyrant",
+          "apple_music": "https://music.apple.com/us/artist/disembodied-tyrant/1549770060",
+          "spotify": "https://open.spotify.com/artist/6Mik5bw5uqwmpwjvc5PGYk",
+          "confidence": 1.0,
+          "matched": "Disembodied Tyrant",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "& Enterprise Earth",
+          "apple_music": "https://music.apple.com/us/artist/enterprise-earth/923642844",
+          "spotify": "https://open.spotify.com/artist/1l3cAmALCtGbjWGVtRwhoh",
+          "confidence": 0.9,
+          "matched": "Enterprise Earth",
+          "apple_label": "close match: Enterprise Earth",
+          "spotify_label": "close match: Enterprise Earth",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Reclaimer 10th Anniversary North American Tour",
+      "presenters": [
+        "Mammoth NW Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-26",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/55957609/shadowofintent-reclaimer-10th-anniversary-north-american-tour-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/shadow-of-intent-reclaimer-10th-anniversary-north-american-tour/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "FAUN",
           "apple_music": "https://music.apple.com/us/artist/faun/61412380",
           "spotify": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE",
@@ -1486,26 +1550,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 57,
-      "exact": 53,
+      "unique_artists": 68,
+      "found": 61,
+      "exact": 56,
       "close": 1,
-      "flagged": 3,
+      "flagged": 4,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 60,
+      "unique_artists": 68,
+      "linked": 64,
       "venue": 0,
-      "api": 60,
+      "api": 64,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 30
     }
   }
 }

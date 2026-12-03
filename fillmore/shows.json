@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
+  "scraped_at": "2026-12-03",
   "count": 34,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Eloise",
-          "apple_music": "https://music.apple.com/us/artist/eloise/1436202671",
-          "spotify": "https://open.spotify.com/artist/7LlIWfvgWlDBXfxCvCFbuC",
-          "confidence": 1.0,
-          "matched": "Eloise",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Ebony Loren",
-          "apple_music": "https://music.apple.com/us/artist/ebony-loren/1139164634",
-          "spotify": "https://open.spotify.com/artist/17DzgGdVKwrEdKxc4sPMnY",
-          "confidence": 1.0,
-          "matched": "Ebony Loren",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "The Drama Queen Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-02",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/eloise-the-drama-queen-tour-san-francisco-california-12-02-2026/event/1C0064EA7F41710E",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/eloise-the-drama-queen-tour-san-francisco-california-12-02-2026/event/1C0064EA7F41710E",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1494,6 +1452,48 @@
       "age_rating": null,
       "note": null,
       "description": "Doors 6:00pm / Show 7:00pm"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Grace Potter & The Trespassers w/ Langhorne Slim",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/1PJVVIeS5Wu0wbZDhtC0Ht",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Langhorne Slim",
+          "apple_music": "https://music.apple.com/us/artist/langhorne-slim/41896696",
+          "spotify": "https://open.spotify.com/artist/099toTcKJoywTosZr2hHjy",
+          "confidence": 1.0,
+          "matched": "Langhorne Slim",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "The Trespasser Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-11",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/grace-potter-the-trespassers-w-langhorne-san-francisco-california-03-11-2027/event/1C006566D65710DE",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketmaster.com/grace-potter-the-trespassers-w-langhorne-san-francisco-california-03-11-2027/event/1C006566D65710DE",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm"
     }
   ],
   "stats": {
@@ -1505,11 +1505,11 @@
     },
     "apple_music": {
       "unique_artists": 48,
-      "found": 42,
-      "exact": 40,
+      "found": 41,
+      "exact": 39,
       "close": 0,
       "flagged": 2,
-      "not_found": 6
+      "not_found": 7
     },
     "spotify": {
       "unique_artists": 48,

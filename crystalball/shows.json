@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 54,
+  "scraped_at": "2026-12-03",
+  "count": 55,
   "shows": [
     {
       "event_type": "music",
@@ -1175,6 +1175,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Stomptown",
+          "apple_music": "https://music.apple.com/us/artist/stomptown-revival/563263845",
+          "spotify": "https://open.spotify.com/artist/47dV2hVmB2LS0HCR8o5UeH",
+          "confidence": 0.95,
+          "matched": "Stomptown Revival",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-27",
+      "doors": "6:30 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/76776413/line-em-up-queer-line-dancing-portland-mcmenamins-crystal-ballroom",
+      "ticket_status": "on sale",
+      "event_page": "https://www.crystalballroompdx.com/events/280683-stomptown/",
+      "room": null,
+      "age_rating": "All ages welcome",
+      "note": null,
+      "description": "Join Stomptown, Portland’s LGBTQ+ Country Western dance hub, foran exhilarating night of non-stop line dancing. Multiple lessons throughout thenight! All dance levels are welcome. Website: https://www.stomptown.org/"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Alan Walker",
           "apple_music": "https://music.apple.com/us/artist/alan-walker/1062085272",
           "spotify": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN",
@@ -1992,7 +2023,7 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Saturday, July 24th at Crystal Ballroom in Portland, OR"
+      "description": "Joshua Slone, from Paintsville, KY."
     },
     {
       "event_type": "music",
@@ -2028,26 +2059,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 54,
+      "music": 55,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 72,
-      "found": 50,
+      "unique_artists": 73,
+      "found": 51,
       "exact": 49,
-      "close": 1,
+      "close": 2,
       "flagged": 0,
       "not_found": 22
     },
     "spotify": {
-      "unique_artists": 72,
-      "linked": 52,
+      "unique_artists": 73,
+      "linked": 53,
       "venue": 0,
-      "api": 52,
+      "api": 53,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 43
     }
   }
 }

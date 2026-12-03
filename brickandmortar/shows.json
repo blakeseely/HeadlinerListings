@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
+  "scraped_at": "2026-12-03",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Kilans",
-          "apple_music": "https://music.apple.com/us/artist/the-kilans/1724909321",
-          "spotify": "https://open.spotify.com/artist/4OyAwz3jcZcejoUd3bc5Qt",
-          "confidence": 1.0,
-          "matched": "The Kilans",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Could You Keep It Dark Tour?",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-02",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-kilans-could-you-brick-and-mortar-music-hall-tickets/15040833?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/the-kilans-could-you-keep-it-dark-tour/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -146,7 +115,7 @@
       "doors": "8:00 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/tommy-fleece-reserv-brick-and-mortar-music-hall-tickets/14307074?theme=bnm&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/tommy-fleece-reserv/",
       "room": null,
       "age_rating": "All Ages",
@@ -199,15 +168,26 @@
           "spotify_source": "venue"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Begging Dog",
+          "apple_music": "https://music.apple.com/us/artist/begging-dog/1829984165",
+          "spotify": "https://open.spotify.com/artist/6wZYf0DtHwmttQsc2t9JBJ",
+          "confidence": 1.0,
+          "matched": "Begging Dog",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2026-12-08",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/kumo-99-brick-and-mortar-music-hall-tickets/14341324?theme=bnm&REFID=clientsitewp",
+      "ticket_link": "https://www.ticketweb.com/event/kumo-99-begging-dog-brick-and-mortar-music-hall-tickets/14341324?theme=bnm&REFID=clientsitewp",
       "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/kumo-99/",
       "room": null,
@@ -750,6 +730,37 @@
       "age_rating": "All Ages",
       "note": null,
       "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "PRATT & MOODY",
+          "apple_music": "https://music.apple.com/us/artist/pratt-moody/1197434397",
+          "spotify": "https://open.spotify.com/artist/1gz7rv5Nn1PgNg755QP2G6",
+          "confidence": 1.0,
+          "matched": "Pratt & Moody",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-06",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/pratt-moody-brick-and-mortar-music-hall-tickets/14353064?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/pratt-moody/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -760,18 +771,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 25,
-      "found": 22,
-      "exact": 22,
+      "unique_artists": 26,
+      "found": 23,
+      "exact": 23,
       "close": 0,
       "flagged": 0,
       "not_found": 3
     },
     "spotify": {
-      "unique_artists": 25,
-      "linked": 22,
+      "unique_artists": 26,
+      "linked": 23,
       "venue": 10,
-      "api": 12,
+      "api": 13,
       "feed": 0,
       "shows_with_link": 18
     }

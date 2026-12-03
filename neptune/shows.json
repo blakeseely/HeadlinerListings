@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 99,
+  "scraped_at": "2026-12-03",
+  "count": 98,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "A John Waters Christmas",
-          "apple_music": "https://music.apple.com/us/artist/john-waters/1561860431",
-          "spotify": "https://open.spotify.com/artist/3qeoYI3u0hMmvcmZGvZNcx",
-          "confidence": 0.8,
-          "matched": "John Waters",
-          "apple_label": "close match: John Waters",
-          "spotify_label": "close match: John Waters",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-02",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/a-john-waters-christmas/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/a-john-waters-christmas/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "comedy",
       "needs_review": false,
@@ -3296,26 +3265,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 72,
+      "music": 71,
       "comedy": 20,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 92,
-      "found": 79,
+      "unique_artists": 91,
+      "found": 78,
       "exact": 67,
       "close": 3,
-      "flagged": 9,
+      "flagged": 8,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 92,
-      "linked": 75,
+      "unique_artists": 91,
+      "linked": 74,
       "venue": 0,
-      "api": 75,
+      "api": 74,
       "feed": 0,
-      "shows_with_link": 75
+      "shows_with_link": 74
     }
   }
 }

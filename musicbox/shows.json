@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 39,
+  "scraped_at": "2026-12-03",
+  "count": 38,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Avello",
-          "apple_music": "https://music.apple.com/us/artist/avello/476861072",
-          "spotify": "https://open.spotify.com/artist/1ZR5GnPw0Jkb5M4hnBwzuZ",
-          "confidence": 1.0,
-          "matched": "AVELLO",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-02",
-      "doors": null,
-      "show_time": "8:15 pm",
-      "ticket_link": "https://www.ticketweb.com/event/avello-music-box-tickets/14381114?REFID=bupwebsite",
-      "ticket_status": "sold out",
-      "event_page": "https://bellyup.com/calendar/14381114/avello",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "For years, Monster Energy Up & Up Festival has brought 18+ electronic music events to San Diego, building a dedicated dance music community and producing sold-out shows across the city. Now, Up & Up brings AVELLO to Music Box for another unforgettable night of bass music and high-energy sets."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -773,7 +742,7 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/mike-gordon-music-box-tickets/15063553?REFID=bupwebsite",
-      "ticket_status": "on sale soon",
+      "ticket_status": "on sale",
       "event_page": "https://bellyup.com/calendar/15063553/mike-gordon",
       "room": null,
       "age_rating": null,
@@ -1435,26 +1404,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 38,
+      "music": 37,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 56,
-      "found": 47,
-      "exact": 42,
+      "unique_artists": 55,
+      "found": 46,
+      "exact": 41,
       "close": 0,
       "flagged": 5,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 56,
-      "linked": 47,
+      "unique_artists": 55,
+      "linked": 46,
       "venue": 0,
-      "api": 47,
+      "api": 46,
       "feed": 0,
-      "shows_with_link": 35
+      "shows_with_link": 34
     }
   }
 }

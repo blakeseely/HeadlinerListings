@@ -36,61 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 24,
+  "scraped_at": "2026-12-03",
+  "count": 23,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Neighbourhood",
-          "apple_music": "https://music.apple.com/us/artist/the-neighbourhood/219350813",
-          "spotify": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh",
-          "confidence": 1.0,
-          "matched": "The Neighbourhood",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Nessa Barrett",
-          "apple_music": "https://music.apple.com/us/artist/nessa-barrett/1525607372",
-          "spotify": "https://open.spotify.com/artist/7pwufEBGfggjoI8twqlsmQ",
-          "confidence": 1.0,
-          "matched": "Nessa Barrett",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        },
-        {
-          "name": "Noise Dept",
-          "apple_music": "https://music.apple.com/us/artist/noise-dept/1823802029",
-          "spotify": "https://open.spotify.com/artist/46Un4FFfMc6YURdDdWdYh8",
-          "confidence": 0.9,
-          "matched": "noise dept.",
-          "apple_label": "close match: noise dept.",
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-02",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": null,
-      "ticket_status": "sold out",
-      "event_page": "https://billgrahamcivic.com/events/the-neighbourhood-261202",
-      "room": null,
-      "age_rating": "All ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1027,26 +975,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 24,
+      "music": 23,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 44,
-      "found": 34,
-      "exact": 32,
+      "unique_artists": 41,
+      "found": 31,
+      "exact": 30,
       "close": 0,
-      "flagged": 2,
+      "flagged": 1,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 44,
-      "linked": 35,
-      "venue": 31,
+      "unique_artists": 41,
+      "linked": 32,
+      "venue": 28,
       "api": 4,
       "feed": 0,
-      "shows_with_link": 15
+      "shows_with_link": 14
     }
   }
 }

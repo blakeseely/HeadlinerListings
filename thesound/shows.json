@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 24,
+  "scraped_at": "2026-12-03",
+  "count": 25,
   "shows": [
     {
       "event_type": "music",
@@ -535,6 +535,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Abbie Gamboa",
+          "apple_music": "https://music.apple.com/us/artist/abbie-gamboa/1479895581",
+          "spotify": "https://open.spotify.com/artist/4TJVQinD20ZEoJXSuV6IU5",
+          "confidence": 1.0,
+          "matched": "Abbie Gamboa",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Have You Ever Looked Around Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-22",
+      "doors": null,
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/abbie-gamboa-have-you-ever-the-sound-tickets/15080693?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": "https://bellyup.com/calendar/15080693/abbie-gamboa-have-you-ever-looked-around-tour",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "\"Abbie Gamboa is taking her new album, Have You Ever Looked Around And Realized Everything You Ever Wanted Is Right In Front Of Your Eyes, on the road. The 15-song record is a reckoning with gratitude. It asks what happens when you stop reaching for the next thing and see what God has already put in front of you. She's bringing new songs like \"\"Lean In,\"\" \"\"Everything You Ever Wanted,\"\" \"\"Ten Toes Down\"\" and \"\"Ways Of God\"\" alongside the songs that made pure a 80M-stream worship staple. Expect the raw, unrestrained voice listeners know her for, in a room built for honesty, tenderness and wholehearted worship. VIP doors open at 5:15PM (must arrive no later than 5:45 to receive VIP perks)"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Top of the World",
           "apple_music": null,
           "spotify": null,
@@ -949,26 +980,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 24,
+      "music": 25,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 37,
-      "found": 33,
-      "exact": 30,
+      "unique_artists": 38,
+      "found": 34,
+      "exact": 31,
       "close": 2,
       "flagged": 1,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 37,
-      "linked": 34,
+      "unique_artists": 38,
+      "linked": 35,
       "venue": 0,
-      "api": 34,
+      "api": 35,
       "feed": 0,
-      "shows_with_link": 23
+      "shows_with_link": 24
     }
   }
 }

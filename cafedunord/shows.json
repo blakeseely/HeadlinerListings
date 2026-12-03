@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
+  "scraped_at": "2026-12-03",
   "count": 44,
   "shows": [
     {
@@ -1275,6 +1275,39 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Meldrop",
+          "apple_music": "https://music.apple.com/us/artist/meldrop/1719163386",
+          "spotify": "https://open.spotify.com/artist/5LF6dG14gN6is7tby6bqRR",
+          "confidence": 1.0,
+          "matched": "Meldrop",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Cafe du Nord presents"
+      ],
+      "set_format": null,
+      "date": "2027-03-30",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/meldrop-swedish-american-hall-tickets/15079653?pl=cdn&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-03-30-meldrop",
+      "room": "Swedish American Hall (upstairs)",
+      "age_rating": "All ages",
+      "note": null,
+      "description": "Meldrop at Swedish American Hall, San Francisco."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Will Linley",
           "apple_music": "https://music.apple.com/us/artist/will-linley/1591950331",
           "spotify": "https://open.spotify.com/artist/3xnCBQeZDec3FFo8vUSt4N",
@@ -1610,39 +1643,6 @@
       "age_rating": null,
       "note": null,
       "description": "GHOSTDRAGON PRESENTS: COULD’VE BEEN US — 5 YEAR ANNIVERSARY LIVE SHOW Five years ago, could’ve been us told a story of love, heartbreak, letting go, and everything in between. To celebrate the fifth anniversary of the album, GhostDragon returns for a special anniversary live show dedicated to the project, the emotions behind it, and the memories it has created over the years. With special guest…"
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "GAVN!",
-          "apple_music": "https://music.apple.com/us/artist/gavn/1351519782",
-          "spotify": "https://open.spotify.com/artist/2pQzh5cuuqpDErGZNaOULd",
-          "confidence": 1.0,
-          "matched": "gavn!",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "Live Nation presents"
-      ],
-      "set_format": null,
-      "date": "2027-05-23",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/gavn-new-date-cafe-du-nord-tickets/14206234?pl=cafedunord&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://cafedunord.com/shows/2027-05-23-gavn",
-      "room": null,
-      "age_rating": "All ages",
-      "note": null,
-      "description": "GAVN! at Cafe du Nord, San Francisco."
     },
     {
       "event_type": "music",

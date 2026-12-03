@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 30,
+  "scraped_at": "2026-12-03",
+  "count": 31,
   "shows": [
     {
       "event_type": "music",
@@ -135,6 +135,39 @@
       "event_page": "https://wonderballroom.com/event/tiny-habits-the-keepers-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": "all ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Spike and the Gimme Gimmes",
+          "apple_music": "https://music.apple.com/us/artist/spike-and-the-gimme-gimmes/1851589000",
+          "spotify": "https://open.spotify.com/artist/3aNYAdtAmRjvpNpIA9f3hx",
+          "confidence": 1.0,
+          "matched": "Spike and the Gimme Gimmes",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Monqui Presents"
+      ],
+      "set_format": null,
+      "date": "2026-12-09",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/89912179/spike-and-the-gimme-gimmes-portland-wonder-ballroom?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+      "room": null,
+      "age_rating": null,
       "note": null,
       "description": null
     },
@@ -1066,26 +1099,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 30,
+      "music": 31,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 33,
-      "found": 26,
-      "exact": 26,
+      "unique_artists": 34,
+      "found": 27,
+      "exact": 27,
       "close": 0,
       "flagged": 0,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 33,
-      "linked": 27,
+      "unique_artists": 34,
+      "linked": 28,
       "venue": 0,
-      "api": 27,
+      "api": 28,
       "feed": 0,
-      "shows_with_link": 25
+      "shows_with_link": 26
     }
   }
 }

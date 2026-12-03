@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
-  "count": 28,
+  "scraped_at": "2026-12-03",
+  "count": 31,
   "shows": [
     {
       "event_type": "music",
@@ -473,6 +473,39 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Abbie Gamboa",
+          "apple_music": "https://music.apple.com/us/artist/abbie-gamboa/1479895581",
+          "spotify": "https://open.spotify.com/artist/4TJVQinD20ZEoJXSuV6IU5",
+          "confidence": 1.0,
+          "matched": "Abbie Gamboa",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "feed"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Have You Ever Looked Around Tour",
+      "presenters": [
+        "Goldenvoice & TPR. Present"
+      ],
+      "set_format": null,
+      "date": "2027-02-15",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424547304614",
+      "ticket_status": "coming soon",
+      "event_page": "https://theregencyballroom.com/events/detail?event_id=1722455",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Blue October",
           "apple_music": "https://music.apple.com/us/artist/blue-october/559128",
           "spotify": "https://open.spotify.com/artist/1TJbmc7jTpw78GKCiMpvDh",
@@ -810,6 +843,50 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Getdown Services",
+          "apple_music": "https://music.apple.com/us/artist/getdown-services/1547195934",
+          "spotify": "https://open.spotify.com/artist/4OTD2AbOu5iBqSWk3NfwG5",
+          "confidence": 1.0,
+          "matched": "Getdown Services",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Antony Szmierek",
+          "apple_music": "https://music.apple.com/us/artist/antony-szmierek/1526061771",
+          "spotify": "https://open.spotify.com/artist/1odn2oz1bEsGWugQ8W3zhn",
+          "confidence": 1.0,
+          "matched": "Antony Szmierek",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Goldenvoice Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-23",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424547347619",
+      "ticket_status": "on sale",
+      "event_page": "https://theregencyballroom.com/events/detail?event_id=1729168",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "MASS OF THE FERMENTING DREGS",
           "apple_music": "https://music.apple.com/us/artist/mass-of-the-fermenting-dregs/270350271",
           "spotify": "https://open.spotify.com/artist/14d5KCX9nprUcxnKIShrr1",
@@ -887,6 +964,70 @@
       "ticket_link": "https://shop.axs.com/?c=axs&e=30567424546810116",
       "ticket_status": "on sale",
       "event_page": "https://theregencyballroom.com/events/detail?event_id=1607316",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Shadow of Intent",
+          "apple_music": "https://music.apple.com/us/artist/shadow-of-intent/897993639",
+          "spotify": "https://open.spotify.com/artist/76xrrejizyQpKukBIhnf3D",
+          "confidence": 1.0,
+          "matched": "Shadow of Intent",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Archspire",
+          "apple_music": "https://music.apple.com/us/artist/archspire/429852013",
+          "spotify": "https://open.spotify.com/artist/7F9ZL4TJNr8AoU0UUQX8ih",
+          "confidence": 1.0,
+          "matched": "Archspire",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Disembodied Tyrant",
+          "apple_music": "https://music.apple.com/us/artist/disembodied-tyrant/1549770060",
+          "spotify": "https://open.spotify.com/artist/6Mik5bw5uqwmpwjvc5PGYk",
+          "confidence": 1.0,
+          "matched": "Disembodied Tyrant",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Enterprise Earth",
+          "apple_music": "https://music.apple.com/us/artist/enterprise-earth/923642844",
+          "spotify": "https://open.spotify.com/artist/1l3cAmALCtGbjWGVtRwhoh",
+          "confidence": 1.0,
+          "matched": "Enterprise Earth",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Reclaimer 10th Anniversary North American Tour",
+      "presenters": [
+        "Goldenvoice Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-30",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424547343415",
+      "ticket_status": "coming soon",
+      "event_page": "https://theregencyballroom.com/events/detail?event_id=1723557",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -1115,26 +1256,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 28,
+      "music": 31,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 42,
-      "found": 38,
-      "exact": 38,
+      "unique_artists": 49,
+      "found": 45,
+      "exact": 45,
       "close": 0,
       "flagged": 0,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 42,
-      "linked": 38,
+      "unique_artists": 49,
+      "linked": 45,
       "venue": 0,
-      "api": 35,
-      "feed": 3,
-      "shows_with_link": 24
+      "api": 41,
+      "feed": 4,
+      "shows_with_link": 27
     }
   }
 }

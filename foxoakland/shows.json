@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
+  "scraped_at": "2026-12-03",
   "count": 32,
   "shows": [
     {
@@ -242,21 +242,21 @@
           "spotify_source": "venue"
         },
         {
-          "name": "B-Legit",
-          "apple_music": "https://music.apple.com/us/artist/b-legit/1650438",
-          "spotify": "https://open.spotify.com/artist/6nltEpEZtqZD1v4YJLlaZI",
+          "name": "Keak Da Sneak",
+          "apple_music": "https://music.apple.com/us/artist/keak-da-sneak/7176431",
+          "spotify": "https://open.spotify.com/artist/1sPpJhevOYz54gNgeh2LaV",
           "confidence": 1.0,
-          "matched": "B-Legit",
+          "matched": "Keak da Sneak",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
         },
         {
-          "name": "3x Krazy",
-          "apple_music": "https://music.apple.com/us/artist/3x-krazy/73385342",
-          "spotify": "https://open.spotify.com/artist/7jVdnobjK8xR3M5OeFGbAF",
+          "name": "B-Legit",
+          "apple_music": "https://music.apple.com/us/artist/b-legit/1650438",
+          "spotify": "https://open.spotify.com/artist/6nltEpEZtqZD1v4YJLlaZI",
           "confidence": 1.0,
-          "matched": "3X Krazy",
+          "matched": "B-Legit",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -279,6 +279,16 @@
           "matched": "The Conscious Daughters",
           "apple_label": null,
           "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "J- Stalin",
+          "apple_music": "https://music.apple.com/us/artist/j-stalin/251797846",
+          "spotify": "https://open.spotify.com/artist/276kc3wR6o0EgYCSMiHBqz",
+          "confidence": 0.9,
+          "matched": "J. Stalin",
+          "apple_label": "close match: J. Stalin",
+          "spotify_label": "close match: J. Stalin",
           "spotify_source": "api"
         },
         {
@@ -1281,18 +1291,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 46,
-      "found": 41,
+      "unique_artists": 47,
+      "found": 42,
       "exact": 36,
       "close": 2,
-      "flagged": 3,
+      "flagged": 4,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 46,
-      "linked": 41,
+      "unique_artists": 47,
+      "linked": 42,
       "venue": 32,
-      "api": 9,
+      "api": 10,
       "feed": 0,
       "shows_with_link": 31
     }

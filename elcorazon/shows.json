@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-02",
+  "scraped_at": "2026-12-03",
   "count": 35,
   "shows": [
     {
@@ -1469,6 +1469,16 @@
       ],
       "support_artists": [
         {
+          "name": "Slackjaw",
+          "apple_music": "https://music.apple.com/us/artist/slackjaw/1494330331",
+          "spotify": "https://open.spotify.com/artist/1Y4F23k7mxcA9Jxm9kpYlw",
+          "confidence": 1.0,
+          "matched": "Slackjaw",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
           "name": "Syn Absence",
           "apple_music": "https://music.apple.com/us/artist/syn-absence/1491625976",
           "spotify": "https://open.spotify.com/artist/5ffztm2TEi4H4TYM32H6uW",
@@ -1928,18 +1938,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 102,
-      "found": 90,
-      "exact": 88,
+      "unique_artists": 103,
+      "found": 91,
+      "exact": 89,
       "close": 0,
       "flagged": 2,
       "not_found": 12
     },
     "spotify": {
-      "unique_artists": 102,
-      "linked": 88,
+      "unique_artists": 103,
+      "linked": 89,
       "venue": 0,
-      "api": 88,
+      "api": 89,
       "feed": 0,
       "shows_with_link": 30
     }
