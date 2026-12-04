@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
+  "scraped_at": "2026-12-04",
   "count": 67,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "feeble little horse",
-          "apple_music": "https://music.apple.com/us/artist/feeble-little-horse/1564273208",
-          "spotify": "https://open.spotify.com/artist/2GJa7lPCjAB1rKXptXrfy8",
-          "confidence": 1.0,
-          "matched": "feeble little horse",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "MOP",
-          "apple_music": "https://music.apple.com/us/artist/mop/1664329629",
-          "spotify": "https://open.spotify.com/artist/4pgjEpAP1k4epnwZWmbHTf",
-          "confidence": 1.0,
-          "matched": "Mop",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "bitknot tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "7:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1459430/feeble-little-horse-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/feeble-little-horse-tickets-1459430",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -544,8 +502,50 @@
       "doors": "10:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1683774/crankma-playing-slayyyter-adela-tinashe-and-more-tickets?skin=neumos",
-      "ticket_status": "on sale",
+      "ticket_status": "cancelled",
       "event_page": "https://www.neumos.com/events/detail/crankma-playing-slayyyter-adela-tinashe-and-more-tickets-1683774",
+      "room": null,
+      "age_rating": "21 & Over",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "ZULAN",
+          "apple_music": "https://music.apple.com/us/artist/zulan/1807249833",
+          "spotify": "https://open.spotify.com/artist/2Yz9F5lQVc0p6SDxkw2BvF",
+          "confidence": 1.0,
+          "matched": "ZULAN",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Sophie Gray",
+          "apple_music": "https://music.apple.com/us/artist/sophie-gray/1781074158",
+          "spotify": "https://open.spotify.com/artist/7rWhuhHP5WNIhzek4JVVfS",
+          "confidence": 1.0,
+          "matched": "Sophie Gray",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-19",
+      "doors": "7:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1731040/zulan-tickets?skin=neumos",
+      "ticket_status": "on sale",
+      "event_page": "https://www.neumos.com/events/detail/zulan-tickets-1731040",
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
@@ -1324,8 +1324,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Earthball",
+          "apple_music": "https://music.apple.com/us/artist/earth-ball/1547106662",
+          "spotify": "https://open.spotify.com/artist/3k0IXWX8xnrjkS266AEWkJ",
+          "confidence": 0.95,
+          "matched": "Earth Ball",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -1936,7 +1947,7 @@
       "doors": "7:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1722467/eartheater-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/eartheater-tickets-1722467",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -2678,18 +2689,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 118,
-      "found": 108,
+      "unique_artists": 119,
+      "found": 109,
       "exact": 100,
-      "close": 2,
+      "close": 3,
       "flagged": 6,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 118,
-      "linked": 101,
+      "unique_artists": 119,
+      "linked": 102,
       "venue": 0,
-      "api": 101,
+      "api": 102,
       "feed": 0,
       "shows_with_link": 61
     }

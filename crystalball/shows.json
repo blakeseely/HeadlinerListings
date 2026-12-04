@@ -36,62 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
+  "scraped_at": "2026-12-04",
   "count": 55,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Dirty Heads",
-          "apple_music": "https://music.apple.com/us/artist/dirty-heads/287941061",
-          "spotify": "https://open.spotify.com/artist/6GkJh85o22LfD2vgL9DP6f",
-          "confidence": 1.0,
-          "matched": "Dirty Heads",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Family Mystic",
-          "apple_music": "https://music.apple.com/us/artist/family-mystic/1565332767",
-          "spotify": "https://open.spotify.com/artist/0RvrErOqQIJsa0z6sJF0nM",
-          "confidence": 1.0,
-          "matched": "Family Mystic",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "\"December to Remember\"",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: A Day to Remember @ 70%)",
-          "spotify_label": "no confident match (closest: December Joy @ 59%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "94/7FM KNRK presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/75351986/december-to-rememberdirty-heads-portland-mcmenamins-crystal-ballroom",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/279125-dirty-heads/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "Dirty Heads is SOLD OUT, be sure to get your tickets to the other December To Remember shows in advance!"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -600,7 +547,9 @@
       "support_artists": [],
       "multi_artist": true,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "Showbox Presents"
+      ],
       "set_format": null,
       "date": "2027-01-05",
       "doors": "6:30 pm",
@@ -1556,6 +1505,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Portland Record Show",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: The Portland State University Chamber Choir @ 54%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-17",
+      "doors": null,
+      "show_time": "12:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/73847823/the-portland-record-show-portland-mcmenamins-crystal-ballroom",
+      "ticket_status": "on sale",
+      "event_page": "https://www.crystalballroompdx.com/events/280776-the-portland-record-show/",
+      "room": null,
+      "age_rating": "All ages welcome",
+      "note": null,
+      "description": "Saturday, April 17th at Crystal Ballroom in Portland, OR"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "brakence",
           "apple_music": "https://music.apple.com/us/artist/brakence/1345560251",
           "spotify": "https://open.spotify.com/artist/4kqFrZkeqDfOIEqTWqbOOV",
@@ -2065,20 +2045,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 73,
-      "found": 51,
-      "exact": 49,
+      "unique_artists": 72,
+      "found": 49,
+      "exact": 47,
       "close": 2,
       "flagged": 0,
-      "not_found": 22
+      "not_found": 23
     },
     "spotify": {
-      "unique_artists": 73,
-      "linked": 53,
+      "unique_artists": 72,
+      "linked": 51,
       "venue": 0,
-      "api": 53,
+      "api": 51,
       "feed": 0,
-      "shows_with_link": 43
+      "shows_with_link": 42
     }
   }
 }

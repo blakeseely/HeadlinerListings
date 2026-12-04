@@ -36,63 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 49,
+  "scraped_at": "2026-12-04",
+  "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Emancipator",
-          "apple_music": "https://music.apple.com/us/artist/emancipator/209711341",
-          "spotify": "https://open.spotify.com/artist/6HCnsY0Rxi3cg53xreoAIm",
-          "confidence": 1.0,
-          "matched": "Emancipator",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Shrimpnose",
-          "apple_music": "https://music.apple.com/us/artist/shrimpnose/1188898120",
-          "spotify": "https://open.spotify.com/artist/6My0aHQrZyz0vqqcf06s1D",
-          "confidence": 1.0,
-          "matched": "Shrimpnose",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Lapa",
-          "apple_music": "https://music.apple.com/us/artist/lapa/294901798",
-          "spotify": "https://open.spotify.com/artist/37axC8jHW1iHp48uK8fKpu",
-          "confidence": 1.0,
-          "matched": "Lapa",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Popscene + DJ Dials Co-Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://wl.eventim.us/event/emancipator/700476",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.eventim.us/event/emancipator/700476",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -514,7 +460,7 @@
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/emo-nite-at-rickshaw-stop-san-francisco-ca/712119",
       "room": null,
-      "age_rating": null,
+      "age_rating": "21+",
       "note": null,
       "description": null
     },
@@ -760,6 +706,47 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Mount Saint Elias",
+          "apple_music": "https://music.apple.com/us/artist/mount-saint-elias/829814829",
+          "spotify": "https://open.spotify.com/artist/4XAxnuIZdQe58J5Q94t4f2",
+          "confidence": 1.0,
+          "matched": "Mount Saint Elias",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Magilo",
+          "apple_music": "https://music.apple.com/us/artist/magilo/580231400",
+          "spotify": "https://open.spotify.com/artist/5RTl9pdinQ6f3aik16vkC2",
+          "confidence": 1.0,
+          "matched": "Magilo",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-22",
+      "doors": "8:00 pm",
+      "show_time": "8:30 pm",
+      "ticket_link": "https://wl.seetickets.us/event/mount-saint-elias-magilo/713250",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/mount-saint-elias-magilo/713250",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "FIFTEEN",
           "apple_music": null,
           "spotify": "https://open.spotify.com/artist/2JHIHcBfwz8RPsfA2MoZR0",
@@ -812,6 +799,37 @@
       "ticket_link": "https://wl.seetickets.us/event/fifteen-2nd-show-added/710597",
       "ticket_status": "sold out",
       "event_page": "https://wl.seetickets.us/event/fifteen-2nd-show-added/710597",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "THE TRL PARTY: The Ultimate 2000's Throwback Party",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: THE-DREAM @ 20%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-30",
+      "doors": "8:00 pm",
+      "show_time": "8:30 pm",
+      "ticket_link": "https://wl.seetickets.us/event/the-trl-party-the-ultimate-2000s-throwback-party/713246",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/the-trl-party-the-ultimate-2000s-throwback-party/713246",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1750,24 +1768,24 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 50,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
       "unique_artists": 64,
-      "found": 53,
-      "exact": 51,
+      "found": 52,
+      "exact": 50,
       "close": 0,
       "flagged": 2,
-      "not_found": 11
+      "not_found": 12
     },
     "spotify": {
       "unique_artists": 64,
-      "linked": 54,
+      "linked": 53,
       "venue": 0,
-      "api": 54,
+      "api": 53,
       "feed": 0,
       "shows_with_link": 41
     }

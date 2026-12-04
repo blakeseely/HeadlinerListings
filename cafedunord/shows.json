@@ -36,53 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 44,
+  "scraped_at": "2026-12-04",
+  "count": 43,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Elijah Fox",
-          "apple_music": "https://music.apple.com/us/artist/elijah-fox/1238413208",
-          "spotify": "https://open.spotify.com/artist/4Rus30xX4FOv2cyeFI79Qh",
-          "confidence": 1.0,
-          "matched": "Elijah Fox",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Garrett Barley",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/1NtAmEHje9q29YDEceSqca",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "close match: Garrett Barefoot",
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Live Nation presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/elijah-fox-trio-tour-ft-swedish-american-hall-tickets/14314314?pl=cafedunord&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://cafedunord.com/shows/2026-12-03-elijah-fox",
-      "room": "Swedish American Hall (upstairs)",
-      "age_rating": null,
-      "note": null,
-      "description": "Fox studied piano at Oberlin Conservatory with Sullivan Fortner, Billy Hart, and Dan Wall and graduated in 2017 before moving to New York City. His piano composition “East Village” was sampled by Drake and 21 Savage on “Major Distribution” reaching number 3 on the Billboard…"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -263,8 +219,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Slow Coast",
+          "apple_music": "https://music.apple.com/us/artist/slow-coast/556662373",
+          "spotify": "https://open.spotify.com/artist/4JYHydNdaIIPlWoJREu0bp",
+          "confidence": 1.0,
+          "matched": "Slow Coast",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Live Nation presents"
@@ -1142,7 +1109,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/surfing-for-daisy-cafe-du-nord-tickets/15059703?pl=cafedunord&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale soon",
       "event_page": "https://cafedunord.com/shows/2027-03-27-surfing-for-daisy",
       "room": null,
       "age_rating": "All ages",
@@ -1296,7 +1263,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/meldrop-swedish-american-hall-tickets/15079653?pl=cdn&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale soon",
       "event_page": "https://cafedunord.com/shows/2027-03-30-meldrop",
       "room": "Swedish American Hall (upstairs)",
       "age_rating": "All ages",
@@ -1680,26 +1647,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 44,
+      "music": 43,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 61,
+      "unique_artists": 60,
       "found": 58,
       "exact": 55,
       "close": 1,
       "flagged": 2,
-      "not_found": 3
+      "not_found": 2
     },
     "spotify": {
-      "unique_artists": 61,
-      "linked": 58,
+      "unique_artists": 60,
+      "linked": 57,
       "venue": 0,
-      "api": 58,
+      "api": 57,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 41
     }
   }
 }

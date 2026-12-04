@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 127,
+  "scraped_at": "2026-12-04",
+  "count": 126,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Glen Phillips (of Toad the Wet Sprocket)",
-          "apple_music": "https://music.apple.com/us/artist/glen-phillips/462560",
-          "spotify": "https://open.spotify.com/artist/7pbZAYKypiqCp97hiE8YmN",
-          "confidence": 1.0,
-          "matched": "Glen Phillips",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Matt the Electrician",
-          "apple_music": "https://music.apple.com/us/artist/matt-the-electrician/152540382",
-          "spotify": "https://open.spotify.com/artist/4OqDaxbU5qV78AIr6HneTn",
-          "confidence": 1.0,
-          "matched": "Matt the Electrician",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/glen-phillips-of-toad-the-belly-up-tickets/14300114?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": "https://bellyup.com/calendar/14300114/glen-phillips-of-toad-the-wet-sprocket-with-special-guest-matt-the-electrician",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4723,26 +4681,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 127,
+      "music": 126,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 174,
-      "found": 130,
-      "exact": 114,
+      "unique_artists": 172,
+      "found": 128,
+      "exact": 112,
       "close": 4,
       "flagged": 12,
       "not_found": 44
     },
     "spotify": {
-      "unique_artists": 174,
-      "linked": 136,
+      "unique_artists": 172,
+      "linked": 134,
       "venue": 0,
-      "api": 136,
+      "api": 134,
       "feed": 0,
-      "shows_with_link": 95
+      "shows_with_link": 94
     }
   }
 }

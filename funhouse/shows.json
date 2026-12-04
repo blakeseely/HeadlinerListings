@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 23,
+  "scraped_at": "2026-12-04",
+  "count": 24,
   "shows": [
     {
       "event_type": "music",
@@ -662,13 +662,13 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Red Sky Riot / Drop Sea / No More Enemies",
+          "name": "Red Sky Riot / Machete Picnic / No More Enemies",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Riot Ten @ 29%)",
+          "spotify_label": "no confident match (closest: No More Heroes @ 70%)",
           "spotify_source": null
         }
       ],
@@ -775,6 +775,58 @@
       "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.elcorazonseattle.com/shows/stevie-stone-goat-talk-tour-24-nov",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Girl of Glass - Some Tours Were Never Enough – Act Two",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Girl Of Glass @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Azshara",
+          "apple_music": "https://music.apple.com/us/artist/azshara/1713086141",
+          "spotify": "https://open.spotify.com/artist/1ntDn3k9ydbY02Ownpobt4",
+          "confidence": 1.0,
+          "matched": "Azshara",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Surfaced",
+          "apple_music": "https://music.apple.com/us/artist/surfaced/1673853896",
+          "spotify": "https://open.spotify.com/artist/1gg2q0OU3yyCcHkszJxcGe",
+          "confidence": 1.0,
+          "matched": "Surfaced",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-27",
+      "doors": "6:00 pm",
+      "show_time": "6:30 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/girl-of-glass-some-tours-were-never-enough-act-two-27-jan",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1178,26 +1230,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 23,
+      "music": 24,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 62,
-      "found": 55,
-      "exact": 53,
+      "unique_artists": 65,
+      "found": 57,
+      "exact": 55,
       "close": 0,
       "flagged": 2,
-      "not_found": 7
+      "not_found": 8
     },
     "spotify": {
-      "unique_artists": 62,
-      "linked": 54,
+      "unique_artists": 65,
+      "linked": 56,
       "venue": 0,
-      "api": 54,
+      "api": 56,
       "feed": 0,
-      "shows_with_link": 20
+      "shows_with_link": 21
     }
   }
 }

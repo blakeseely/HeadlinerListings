@@ -36,42 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 31,
+  "scraped_at": "2026-12-04",
+  "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "ROA",
-          "apple_music": "https://music.apple.com/us/artist/roa/1617105458",
-          "spotify": "https://open.spotify.com/artist/4cYbf45YbZptNISnhay0xH",
-          "confidence": 1.0,
-          "matched": "ROA",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "USA TOUR",
-      "presenters": [
-        "Zamora Live Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424546696046",
-      "ticket_status": "Get Tickets",
-      "event_page": "https://theregencyballroom.com/events/detail?event_id=1573659",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Puerto Rican trap-soul sensation ROA brings his genre-blending sound to The Regency Ballroom for an unforgettable night. Known for solo hits like \"Fantasía,\" \"Me Gustas CC,\" and \"Tate Quieta,\" and his acclaimed Private Suite series, ROA fuses reggaeton, R B, and raw, emotionally driven lyrics into a live show that's as intimate as it is electric. Fresh off winning Male Breakout Artist of the Year at Premio Lo Nuestro 2026, don't miss your chance to see one of Latin urban music's fastest-rising stars live. General Admission. All Ages"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1256,26 +1223,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 30,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 49,
-      "found": 45,
-      "exact": 45,
+      "unique_artists": 48,
+      "found": 44,
+      "exact": 44,
       "close": 0,
       "flagged": 0,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 49,
-      "linked": 45,
+      "unique_artists": 48,
+      "linked": 44,
       "venue": 0,
-      "api": 41,
+      "api": 40,
       "feed": 4,
-      "shows_with_link": 27
+      "shows_with_link": 26
     }
   }
 }

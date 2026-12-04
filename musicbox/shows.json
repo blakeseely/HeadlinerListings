@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 38,
+  "scraped_at": "2026-12-04",
+  "count": 37,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Ripe",
-          "apple_music": "https://music.apple.com/us/artist/ripe/650012595",
-          "spotify": "https://open.spotify.com/artist/19lQ2rJLlP71FOKESiMNJT",
-          "confidence": 1.0,
-          "matched": "Ripe",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Porcelain",
-          "apple_music": "https://music.apple.com/us/artist/porcelain/1690226944",
-          "spotify": "https://open.spotify.com/artist/4PUPdR1u1N18esUCWLGYxW",
-          "confidence": 1.0,
-          "matched": "Porcelain",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Play the Game Fall Tour 2026",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/ripe-play-the-music-box-tickets/14283964?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": "https://bellyup.com/calendar/14283964/ripe-play-the-game-fall-tour-2026-w-porcelain",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -223,7 +181,7 @@
         }
       ],
       "multi_artist": true,
-      "show_title": "pres by Alt 94.9's December to Remember",
+      "show_title": "pres by Alt 94.9's December 2 Remember",
       "presenters": [],
       "set_format": null,
       "date": "2026-12-13",
@@ -231,7 +189,7 @@
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-linda-lindas-music-box-tickets/15053543?REFID=bupwebsite",
       "ticket_status": "on sale",
-      "event_page": "https://bellyup.com/calendar/15053543/the-linda-lindas-pres-by-alt-94-9s-december-to-remember-w-kid-sistr",
+      "event_page": "https://bellyup.com/calendar/15053543/the-linda-lindas-pres-by-alt-94-9s-december-2-remember-w-kid-sistr",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1404,26 +1362,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 37,
+      "music": 36,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 55,
-      "found": 46,
-      "exact": 41,
+      "unique_artists": 53,
+      "found": 44,
+      "exact": 39,
       "close": 0,
       "flagged": 5,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 55,
-      "linked": 46,
+      "unique_artists": 53,
+      "linked": 44,
       "venue": 0,
-      "api": 46,
+      "api": 44,
       "feed": 0,
-      "shows_with_link": 34
+      "shows_with_link": 33
     }
   }
 }

@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 31,
+  "scraped_at": "2026-12-04",
+  "count": 30,
   "shows": [
     {
       "event_type": "music",
@@ -98,7 +98,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/71615863/feeble-little-horse-bitknot-tour-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": "all ages",
@@ -135,39 +135,6 @@
       "event_page": "https://wonderballroom.com/event/tiny-habits-the-keepers-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": "all ages",
-      "note": null,
-      "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Spike and the Gimme Gimmes",
-          "apple_music": "https://music.apple.com/us/artist/spike-and-the-gimme-gimmes/1851589000",
-          "spotify": "https://open.spotify.com/artist/3aNYAdtAmRjvpNpIA9f3hx",
-          "confidence": 1.0,
-          "matched": "Spike and the Gimme Gimmes",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "Monqui Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/89912179/spike-and-the-gimme-gimmes-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
-      "room": null,
-      "age_rating": null,
       "note": null,
       "description": null
     },
@@ -307,8 +274,19 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Ronnie and The Redwoods",
+          "apple_music": "https://music.apple.com/us/artist/ronnie-and-the-redwoods/1542755327",
+          "spotify": "https://open.spotify.com/artist/2kq7p43YKXuz0WxEIVU2Uu",
+          "confidence": 1.0,
+          "matched": "Ronnie and The Redwoods",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Monqui Presents"
@@ -648,7 +626,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/80501574/yoke-lore-kisses-fists-tour-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://wonderballroom.com/event/yoke-lore-kisses-fists-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
@@ -1022,7 +1000,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/96188290/hazlett-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://wonderballroom.com/event/hazlett/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": "all ages",
@@ -1099,7 +1077,7 @@
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 30,
       "comedy": 0,
       "film": 0,
       "other": 0

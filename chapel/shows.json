@@ -36,9 +36,40 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 40,
+  "scraped_at": "2026-12-04",
+  "count": 43,
   "shows": [
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "GUAPI",
+          "apple_music": "https://music.apple.com/us/artist/guapi/1753959845",
+          "spotify": "https://open.spotify.com/artist/0xHH9OcPvpi2pcsFCLd6wg",
+          "confidence": 1.0,
+          "matched": "Guapi",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-05",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/guapi/713487?afflky=TheChapel",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/guapi/713487?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1034,6 +1065,68 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "SUN RA ARKESTRA",
+          "apple_music": "https://music.apple.com/us/artist/sun-ra-arkestra/1140806439",
+          "spotify": "https://open.spotify.com/artist/5V5vvh5MgM7vDuPp4lJYkh",
+          "confidence": 1.0,
+          "matched": "Sun Ra Arkestra",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-19",
+      "doors": "7:30 pm",
+      "show_time": "8:30 pm",
+      "ticket_link": "https://wl.seetickets.us/event/sun-ra-arkestra/713260?afflky=TheChapel",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/sun-ra-arkestra/713260?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "SUN RA ARKESTRA",
+          "apple_music": "https://music.apple.com/us/artist/sun-ra-arkestra/1140806439",
+          "spotify": "https://open.spotify.com/artist/5V5vvh5MgM7vDuPp4lJYkh",
+          "confidence": 1.0,
+          "matched": "Sun Ra Arkestra",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-20",
+      "doors": "7:30 pm",
+      "show_time": "8:30 pm",
+      "ticket_link": "https://wl.seetickets.us/event/sun-ra-arkestra/713261?afflky=TheChapel",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/sun-ra-arkestra/713261?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Sylvie",
           "apple_music": "https://music.apple.com/us/artist/sylvie/1577984863",
           "spotify": "https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ",
@@ -1582,7 +1675,7 @@
       "doors": "7:30 pm",
       "show_time": "8:30 pm",
       "ticket_link": "https://wl.seetickets.us/event/OSEES/709829?afflky=TheChapel",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://wl.seetickets.us/event/OSEES/709829?afflky=TheChapel",
       "room": null,
       "age_rating": null,
@@ -1623,26 +1716,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 40,
+      "music": 43,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 51,
-      "exact": 44,
+      "unique_artists": 66,
+      "found": 53,
+      "exact": 46,
       "close": 4,
       "flagged": 3,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 48,
+      "unique_artists": 66,
+      "linked": 50,
       "venue": 0,
-      "api": 48,
+      "api": 50,
       "feed": 0,
-      "shows_with_link": 36
+      "shows_with_link": 39
     }
   }
 }

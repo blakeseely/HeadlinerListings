@@ -36,61 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
+  "scraped_at": "2026-12-04",
   "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Fat",
-          "apple_music": "https://music.apple.com/us/artist/fat-nwigwe/1567243656",
-          "spotify": "https://open.spotify.com/artist/6bemHySK6oqDAPZZzt61ov",
-          "confidence": 0.95,
-          "matched": "Fat Nwigwe",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Evil Children",
-          "apple_music": "https://music.apple.com/us/artist/fat-evil-children/1716164786",
-          "spotify": "https://open.spotify.com/artist/6m207mDPCrde3IiOjJpuJg",
-          "confidence": 0.8,
-          "matched": "Fat, Evil Children",
-          "apple_label": "close match: Fat, Evil Children",
-          "spotify_label": "close match: Fat, Evil Children",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Blaize Jenkins",
-          "apple_music": "https://music.apple.com/us/artist/blaize-jenkins/1463439016",
-          "spotify": "https://open.spotify.com/artist/7FCM7W3EeI7rNfLGKYFrAn",
-          "confidence": 1.0,
-          "matched": "Blaize Jenkins",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/61233706",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -774,6 +722,37 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/49234574",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Generación Suicida",
+          "apple_music": "https://music.apple.com/us/artist/generacion-suicida/1435450803",
+          "spotify": "https://open.spotify.com/artist/4mviM2J8Dy8kE2RgEGqu6l",
+          "confidence": 1.0,
+          "matched": "Generacion Suicida",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-13",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/41286494",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1838,18 +1817,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 72,
-      "found": 57,
+      "unique_artists": 70,
+      "found": 55,
       "exact": 52,
-      "close": 2,
-      "flagged": 3,
+      "close": 1,
+      "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 72,
-      "linked": 60,
+      "unique_artists": 70,
+      "linked": 58,
       "venue": 0,
-      "api": 60,
+      "api": 58,
       "feed": 0,
       "shows_with_link": 43
     }

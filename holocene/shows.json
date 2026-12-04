@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
+  "scraped_at": "2026-12-04",
   "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Una Noche De Bienestar ft. Barrio Mestizo",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Barreto El Show @ 32%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/52044054/una-noche-de-bienestar-ft-barrio-mestizo-21-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2026-12-03-una-noche-de-bienestar-ft-barrio-mestizo",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "other",
       "needs_review": false,
@@ -630,6 +599,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "SNAP! '90s Dance Party!: Ugly Sweater Party",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Salt-N-Pepa @ 22%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-26",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/74579624/snap-90s-dance-party-ugly-sweater-party-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "NEW YEAR, NEW DIVA: NYE DISCO SPA",
           "apple_music": null,
           "spotify": null,
@@ -1068,8 +1068,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Chicano Mosh",
+          "apple_music": "https://music.apple.com/us/artist/chicano-mosh/1719745868",
+          "spotify": "https://open.spotify.com/artist/4RIImSRCx5YFw0pjGoZdhw",
+          "confidence": 1.0,
+          "matched": "Chicano Mosh",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Holocene Presents"
@@ -1078,9 +1089,9 @@
       "date": "2027-02-02",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/47171298/tony-jupiter-21-portland-holocene?partner_id=100",
+      "ticket_link": "https://www.etix.com/ticket/p/47171298/tony-jupiter-w-chicano-mosh-21-portland-holocene?partner_id=100",
       "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2027-02-02-tony-jupiter",
+      "event_page": "https://www.holocene.org/events/2027-02-02-tony-jupiter-w-chicano-mosh",
       "room": null,
       "age_rating": "21+",
       "note": null,
@@ -1800,18 +1811,18 @@
       "other": 2
     },
     "apple_music": {
-      "unique_artists": 62,
-      "found": 30,
-      "exact": 26,
+      "unique_artists": 63,
+      "found": 31,
+      "exact": 27,
       "close": 1,
       "flagged": 3,
       "not_found": 32
     },
     "spotify": {
-      "unique_artists": 62,
-      "linked": 30,
+      "unique_artists": 63,
+      "linked": 31,
       "venue": 0,
-      "api": 30,
+      "api": 31,
       "feed": 0,
       "shows_with_link": 23
     }

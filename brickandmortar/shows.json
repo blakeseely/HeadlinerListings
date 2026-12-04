@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
+  "scraped_at": "2026-12-04",
   "count": 21,
   "shows": [
     {
@@ -684,8 +684,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Chicano Mosh",
+          "apple_music": "https://music.apple.com/us/artist/chicano-mosh/1719745868",
+          "spotify": "https://open.spotify.com/artist/4RIImSRCx5YFw0pjGoZdhw",
+          "confidence": 1.0,
+          "matched": "Chicano Mosh",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -771,18 +782,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 26,
-      "found": 23,
-      "exact": 23,
+      "unique_artists": 27,
+      "found": 24,
+      "exact": 24,
       "close": 0,
       "flagged": 0,
       "not_found": 3
     },
     "spotify": {
-      "unique_artists": 26,
-      "linked": 23,
+      "unique_artists": 27,
+      "linked": 24,
       "venue": 10,
-      "api": 13,
+      "api": 14,
       "feed": 0,
       "shows_with_link": 18
     }

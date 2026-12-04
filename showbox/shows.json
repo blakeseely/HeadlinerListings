@@ -36,61 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-03",
-  "count": 50,
+  "scraped_at": "2026-12-04",
+  "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Kamasi Washington",
-          "apple_music": "https://music.apple.com/us/artist/kamasi-washington/154076564",
-          "spotify": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU",
-          "confidence": 1.0,
-          "matched": "Kamasi Washington",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Bartees Strange",
-          "apple_music": "https://music.apple.com/us/artist/bartees-strange/1450776625",
-          "spotify": "https://open.spotify.com/artist/6Gl4Q3ePw6HKMfIOix5QpG",
-          "confidence": 1.0,
-          "matched": "Bartees Strange",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "mega cat",
-          "apple_music": "https://music.apple.com/us/artist/mega-cat/1712210496",
-          "spotify": "https://open.spotify.com/artist/6MqD2dmJGZNlkmlXE9xvkp",
-          "confidence": 1.0,
-          "matched": "mega cat",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "The Yule Benefit Tour 2026",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-03",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1593448/kamasi-washington-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1593448",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1990,7 +1938,7 @@
       "doors": "7:30 pm",
       "show_time": "8:30 pm",
       "ticket_link": "https://www.axs.com/events/1722456/windhand-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
+      "ticket_status": "coming soon",
       "event_page": "https://www.showboxpresents.com/events/detail/1722456",
       "room": null,
       "age_rating": "21 & Over",
@@ -2000,26 +1948,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 49,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 86,
-      "found": 77,
-      "exact": 69,
+      "unique_artists": 83,
+      "found": 74,
+      "exact": 66,
       "close": 2,
       "flagged": 6,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 86,
-      "linked": 76,
+      "unique_artists": 83,
+      "linked": 73,
       "venue": 0,
-      "api": 76,
+      "api": 73,
       "feed": 0,
-      "shows_with_link": 46
+      "shows_with_link": 45
     }
   }
 }
