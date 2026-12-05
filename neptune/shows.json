@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 97,
+  "scraped_at": "2026-12-05",
+  "count": 98,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Jayhawks",
-          "apple_music": "https://music.apple.com/us/artist/the-jayhawks/1587874",
-          "spotify": "https://open.spotify.com/artist/2UDplVRprMbazU74Hq8OLl",
-          "confidence": 1.0,
-          "matched": "The Jayhawks",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Mary Gauthier",
-          "apple_music": "https://music.apple.com/us/artist/mary-gauthier/4288624",
-          "spotify": "https://open.spotify.com/artist/4SK1IgkcWWc5HC1TOBq1VS",
-          "confidence": 1.0,
-          "matched": "Mary Gauthier",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Sanctuary Park Tour: Celebrating 40 Years",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/the-jayhawks/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/the-jayhawks/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "comedy",
       "needs_review": false,
@@ -1039,6 +997,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "POD MEETS WORLD",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.69,
+          "matched": null,
+          "apple_label": "no confident match (closest: Boy Meets Girl @ 69%)",
+          "spotify_label": "no confident match (closest: P.O.D. @ 29%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "DOC MEETS WORLD",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-17",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/pod-meets-world/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/pod-meets-world/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "TesseracT",
           "apple_music": "https://music.apple.com/us/artist/tesseract/279204661",
           "spotify": "https://open.spotify.com/artist/23ytwhG1pzX6DIVWRWvW1r",
@@ -1663,6 +1652,37 @@
       "ticket_link": "https://www.stgpresents.org/events/nordic-pop/",
       "ticket_status": "on sale",
       "event_page": "https://www.stgpresents.org/events/nordic-pop/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Lennon Stella",
+          "apple_music": "https://music.apple.com/us/artist/lennon-stella/360635055",
+          "spotify": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot",
+          "confidence": 1.0,
+          "matched": "Lennon Stella",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-24",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/lennon-stella/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/lennon-stella/",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -3234,24 +3254,24 @@
   ],
   "stats": {
     "event_types": {
-      "music": 71,
+      "music": 72,
       "comedy": 19,
       "film": 0,
       "other": 7
     },
     "apple_music": {
       "unique_artists": 90,
-      "found": 77,
-      "exact": 66,
+      "found": 76,
+      "exact": 65,
       "close": 3,
       "flagged": 8,
-      "not_found": 13
+      "not_found": 14
     },
     "spotify": {
       "unique_artists": 90,
-      "linked": 73,
+      "linked": 72,
       "venue": 0,
-      "api": 73,
+      "api": 72,
       "feed": 0,
       "shows_with_link": 73
     }

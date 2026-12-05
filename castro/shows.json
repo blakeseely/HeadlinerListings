@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 50,
+  "scraped_at": "2026-12-05",
+  "count": 51,
   "shows": [
     {
       "event_type": "music",
@@ -542,8 +542,8 @@
       "date": "2026-12-24",
       "doors": "7:30 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/sf-gay-mens-chorus-holiday-spectacular-san-francisco-california-12-24-2026/event/1C006514EC4FB03C?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
+      "ticket_link": null,
+      "ticket_status": "sold out",
       "event_page": "https://thecastro.com/events/san-francisco-gay-mens-chorus-3",
       "room": null,
       "age_rating": "all ages",
@@ -1038,6 +1038,37 @@
       "age_rating": "all ages",
       "note": "The Old Flames Tour",
       "description": "She’s the Grammy-winning producer, songwriter, and performer who has worked with Tyler, The Creator, CASISDEAD, Skream and Skrillex and sold millions of records across the globe. Yet, judging by her new work, the best is yet to come forLa Roux who returns with a fiercely redemptive fourth record. “Old Flames” is a brilliant, imaginative, cinematic record whose references include David Lynch and Donnie Darko, All Saints and Mariah Carey alongside her jeep and summertime rain. Composed, written, produced, and arranged by La Roux, “Cabin Fever” is a triumphant return from a multi-award-winning composer who sold over two million albums in the US alone. She’s worked with some of the world’s most influential musicians; DnB frontrunner Zinc reworked Bulletproof, while dubstep pioneer Skream and Grammy winner Skrillex both remixed In For The Kill; she later worked with Skream on his second album, 2010’s Outside The Box. In 2019, she featured alongside guests including Solange and Lil Uzi Vert on Tyler, The Creator’s boundarybreaking album Igor. The following year, Tyler remixed La Roux’s “Automatic Driver” from her third album, Supervision. In 2021, she worked with reclusive rapper Casisde"
+    },
+    {
+      "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
+          "name": "Lennon Stella",
+          "apple_music": "https://music.apple.com/us/artist/lennon-stella/360635055",
+          "spotify": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot",
+          "confidence": 1.0,
+          "matched": "Lennon Stella",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-21",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/lennon-stella-san-francisco-california-02-21-2027/event/1C006581EE4A0FE1?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": null,
+      "event_page": "https://thecastro.com/events/lennon-stella-270221",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
     },
     {
       "event_type": "music",
@@ -1801,26 +1832,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 63,
-      "found": 59,
-      "exact": 54,
+      "unique_artists": 64,
+      "found": 60,
+      "exact": 55,
       "close": 1,
       "flagged": 4,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 63,
-      "linked": 58,
-      "venue": 48,
+      "unique_artists": 64,
+      "linked": 59,
+      "venue": 49,
       "api": 10,
       "feed": 0,
-      "shows_with_link": 46
+      "shows_with_link": 47
     }
   }
 }

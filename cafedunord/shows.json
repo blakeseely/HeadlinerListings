@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 43,
+  "scraped_at": "2026-12-05",
+  "count": 45,
   "shows": [
     {
       "event_type": "music",
@@ -247,6 +247,72 @@
       "age_rating": "All ages",
       "note": null,
       "description": "Trestles is a surf/psych outfit from Santa Cruz, California. Formed in 2021, the band is centered in 1960’s west coast garage rock tradition. With their own take on a psychedelic surf/garage revival sound, Trestles’ cultural influence is the byproduct of shared time studying…"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Atsuko Okatsuka",
+          "apple_music": "https://itunes.apple.com/us/artist/atsuko-okatsuka/898936292",
+          "spotify": "https://open.spotify.com/artist/2thvyY15zQf1lqmXo2DeBx",
+          "confidence": 1.0,
+          "matched": "Atsuko Okatsuka",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "SF Sketchfest 2027 presents"
+      ],
+      "set_format": null,
+      "date": "2027-01-22",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/atsuko-okatsuka-atsuko-runs-her-swedish-american-hall-tickets/15080303?pl=cdn&REFID=clientsitewp",
+      "ticket_status": "sold out",
+      "event_page": "https://cafedunord.com/shows/2027-01-22-atsuko-okatsuka",
+      "room": "Swedish American Hall (upstairs)",
+      "age_rating": null,
+      "note": null,
+      "description": "first come first served open seating Atsuko Okatsuka is an award-winning comedian, actor, and writer. She performs to sold-out shows worldwide and will tape her third stand-up special for Netflix in January 2027. Her first two specials have won many accolades, with HBO’s \"\"The Intruder\"\" (2022) winning a Gracie Award for Best Comedy Special and being named the Best Debut Special of 2022 by The…"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Atsuko Okatsuka",
+          "apple_music": "https://itunes.apple.com/us/artist/atsuko-okatsuka/898936292",
+          "spotify": "https://open.spotify.com/artist/2thvyY15zQf1lqmXo2DeBx",
+          "confidence": 1.0,
+          "matched": "Atsuko Okatsuka",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "SF Sketchfest 2027 presents"
+      ],
+      "set_format": null,
+      "date": "2027-01-23",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/atsuko-okatsuka-atsuko-runs-her-swedish-american-hall-tickets/15080353?pl=cdn&REFID=clientsitewp",
+      "ticket_status": "sold out",
+      "event_page": "https://cafedunord.com/shows/2027-01-23-atsuko-okatsuka-sah",
+      "room": "Swedish American Hall (upstairs)",
+      "age_rating": null,
+      "note": null,
+      "description": "first come first served open seating Atsuko Okatsuka is an award-winning comedian, actor, and writer. She performs to sold-out shows worldwide and will tape her third stand-up special for Netflix in January 2027. Her first two specials have won many accolades, with HBO’s \"\"The Intruder\"\" (2022) winning a Gracie Award for Best Comedy Special and being named the Best Debut Special of 2022 by The…"
     },
     {
       "event_type": "music",
@@ -1109,7 +1175,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/surfing-for-daisy-cafe-du-nord-tickets/15059703?pl=cafedunord&REFID=clientsitewp",
-      "ticket_status": "on sale soon",
+      "ticket_status": null,
       "event_page": "https://cafedunord.com/shows/2027-03-27-surfing-for-daisy",
       "room": null,
       "age_rating": "All ages",
@@ -1263,7 +1329,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/meldrop-swedish-american-hall-tickets/15079653?pl=cdn&REFID=clientsitewp",
-      "ticket_status": "on sale soon",
+      "ticket_status": null,
       "event_page": "https://cafedunord.com/shows/2027-03-30-meldrop",
       "room": "Swedish American Hall (upstairs)",
       "age_rating": "All ages",
@@ -1647,26 +1713,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 43,
+      "music": 45,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 60,
-      "found": 58,
-      "exact": 55,
+      "unique_artists": 61,
+      "found": 59,
+      "exact": 56,
       "close": 1,
       "flagged": 2,
       "not_found": 2
     },
     "spotify": {
-      "unique_artists": 60,
-      "linked": 57,
+      "unique_artists": 61,
+      "linked": 58,
       "venue": 0,
-      "api": 57,
+      "api": 58,
       "feed": 0,
-      "shows_with_link": 41
+      "shows_with_link": 43
     }
   }
 }

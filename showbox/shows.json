@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 49,
+  "scraped_at": "2026-12-05",
+  "count": 48,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "BOLO THE DJ",
-          "apple_music": "https://music.apple.com/us/artist/bolo-the-dj/1618572991",
-          "spotify": "https://open.spotify.com/artist/4qaAcBXIagTIWYkJRlxYZ7",
-          "confidence": 1.0,
-          "matched": "BOLO THE DJ",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Leah York and Desejo B2B Kusco",
-          "apple_music": "https://music.apple.com/us/artist/leah-york/1843269615",
-          "spotify": null,
-          "confidence": 0.95,
-          "matched": "Leah York",
-          "apple_label": "compound bill — links to Leah York only",
-          "spotify_label": "no confident match (closest: LeoRD Produciendo @ 34%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "9:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.axs.com/events/1569821/bolo-the-dj-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1569821",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -792,7 +750,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.axs.com/events/1721114/mike-gordon-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1721114",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1500,7 +1458,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.axs.com/events/1704203/power-trip-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1704203",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1573,7 +1531,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.axs.com/events/1722436/the-california-honeydrops-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1722436",
       "room": null,
       "age_rating": "21 & Over",
@@ -1666,7 +1624,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.axs.com/events/1726517/shadow-of-intent-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1726517",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1938,7 +1896,7 @@
       "doors": "7:30 pm",
       "show_time": "8:30 pm",
       "ticket_link": "https://www.axs.com/events/1722456/windhand-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1722456",
       "room": null,
       "age_rating": "21 & Over",
@@ -1948,26 +1906,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 48,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 83,
-      "found": 74,
-      "exact": 66,
+      "unique_artists": 81,
+      "found": 72,
+      "exact": 65,
       "close": 2,
-      "flagged": 6,
+      "flagged": 5,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 83,
-      "linked": 73,
+      "unique_artists": 81,
+      "linked": 72,
       "venue": 0,
-      "api": 73,
+      "api": 72,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 44
     }
   }
 }

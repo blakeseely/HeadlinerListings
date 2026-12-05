@@ -36,42 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "New Constellations",
-          "apple_music": "https://music.apple.com/us/artist/new-constellations/1543078051",
-          "spotify": "https://open.spotify.com/artist/5WF5jtgP0H31QTl5g4WxW9",
-          "confidence": 1.0,
-          "matched": "New Constellations",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "It Comes In Waves Tour",
-      "presenters": [
-        "Monqui Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/74357581/new-constellationsit-comes-in-waves-tour-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "sold out",
-      "event_page": "https://wonderballroom.com/event/new-constellations-it-comes-in-waves-tour/wonder-ballroom/portland-oregon/",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -135,6 +102,39 @@
       "event_page": "https://wonderballroom.com/event/tiny-habits-the-keepers-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": "all ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Spike and the Gimme Gimmes",
+          "apple_music": "https://music.apple.com/us/artist/spike-and-the-gimme-gimmes/1851589000",
+          "spotify": "https://open.spotify.com/artist/3aNYAdtAmRjvpNpIA9f3hx",
+          "confidence": 1.0,
+          "matched": "Spike and the Gimme Gimmes",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Monqui Presents"
+      ],
+      "set_format": null,
+      "date": "2026-12-09",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/89912179/spike-and-the-gimme-gimmes-portland-wonder-ballroom?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+      "room": null,
+      "age_rating": null,
       "note": null,
       "description": null
     },
@@ -714,8 +714,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Buddy Winkoop",
+          "apple_music": "https://music.apple.com/us/artist/buddy-wynkoop/1513689940",
+          "spotify": "https://open.spotify.com/artist/56Y4IMRJDQcagdjb8J47Ns",
+          "confidence": 0.923,
+          "matched": "Buddy Wynkoop",
+          "apple_label": "close match: Buddy Wynkoop",
+          "spotify_label": "close match: Buddy Wynkoop",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Monqui Presents"
@@ -1083,18 +1094,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 34,
-      "found": 27,
+      "unique_artists": 35,
+      "found": 28,
       "exact": 27,
       "close": 0,
-      "flagged": 0,
+      "flagged": 1,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 34,
-      "linked": 28,
+      "unique_artists": 35,
+      "linked": 29,
       "venue": 0,
-      "api": 28,
+      "api": 29,
       "feed": 0,
       "shows_with_link": 26
     }

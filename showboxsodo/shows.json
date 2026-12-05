@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 33,
+  "scraped_at": "2026-12-05",
+  "count": 32,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Frost Children",
-          "apple_music": "https://music.apple.com/us/artist/frost-children/1505504789",
-          "spotify": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag",
-          "confidence": 1.0,
-          "matched": "Frost Children",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kuru",
-          "apple_music": "https://music.apple.com/us/artist/kuru/1548508786",
-          "spotify": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu",
-          "confidence": 1.0,
-          "matched": "kuru",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1587773/frost-children-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1587773",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -855,7 +813,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.axs.com/events/1722458/the-starting-line-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1722458",
       "room": null,
       "age_rating": "21 & Over",
@@ -886,7 +844,7 @@
       "doors": "9:00 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://www.axs.com/events/1726758/space-laces-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1726758",
       "room": null,
       "age_rating": "18 & Over",
@@ -1146,7 +1104,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.axs.com/events/1721145/elbow-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1721145",
       "room": null,
       "age_rating": "21 & Over",
@@ -1345,7 +1303,7 @@
       "doors": "6:30 pm",
       "show_time": "7:30 pm",
       "ticket_link": "https://www.axs.com/events/1721116/joshua-slone-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1721116",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1355,26 +1313,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 56,
-      "found": 51,
-      "exact": 48,
+      "unique_artists": 54,
+      "found": 49,
+      "exact": 46,
       "close": 0,
       "flagged": 3,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 56,
-      "linked": 51,
+      "unique_artists": 54,
+      "linked": 49,
       "venue": 0,
-      "api": 51,
+      "api": 49,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 29
     }
   }
 }

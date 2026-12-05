@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 35,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Gibby Haynes",
-          "apple_music": "https://books.apple.com/us/artist/gibby-haynes/31734166",
-          "spotify": "https://open.spotify.com/artist/53zHmd1TV9gYuZW6iiI4gE",
-          "confidence": 1.0,
-          "matched": "Gibby Haynes",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Zookraught",
-          "apple_music": "https://music.apple.com/us/artist/zookraught/1619716820",
-          "spotify": "https://open.spotify.com/artist/5lL3ndBEhlTm6TtjldQ3s1",
-          "confidence": 1.0,
-          "matched": "Zookraught",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Butthole Surfers Mania",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/gibby-haynes-butthole-surfers-mania-04-dec",
-      "room": null,
-      "age_rating": null,
-      "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1799,6 +1757,58 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Point North",
+          "apple_music": "https://music.apple.com/us/artist/point-north/1192501281",
+          "spotify": "https://open.spotify.com/artist/5Vp7LqcfAtx2U1RfIX8i7r",
+          "confidence": 1.0,
+          "matched": "Point North",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "NOT ENOUGH SPACE",
+          "apple_music": "https://music.apple.com/us/artist/not-enough-space/1505935731",
+          "spotify": "https://open.spotify.com/artist/4juvzVAyR0hOSQ7YfVMijK",
+          "confidence": 1.0,
+          "matched": "Not Enough Space",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Royale Lynn",
+          "apple_music": "https://music.apple.com/us/artist/royale-lynn/1268661035",
+          "spotify": "https://open.spotify.com/artist/7dvWKl1x7kPPPiDDBibQaK",
+          "confidence": 1.0,
+          "matched": "Royale Lynn",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "The Monument World Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-28",
+      "doors": "6:30 pm",
+      "show_time": "7:30 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/point-north-the-monument-world-tour-28-apr",
+      "room": null,
+      "age_rating": null,
+      "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Haiden Henderson",
           "apple_music": "https://music.apple.com/us/artist/haiden-henderson/1553587317",
           "spotify": "https://open.spotify.com/artist/79xvSUqngetd6CbJ1bgb4p",
@@ -1938,18 +1948,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 103,
-      "found": 91,
-      "exact": 89,
+      "unique_artists": 104,
+      "found": 92,
+      "exact": 90,
       "close": 0,
       "flagged": 2,
       "not_found": 12
     },
     "spotify": {
-      "unique_artists": 103,
-      "linked": 89,
+      "unique_artists": 104,
+      "linked": 90,
       "venue": 0,
-      "api": 89,
+      "api": 90,
       "feed": 0,
       "shows_with_link": 30
     }

@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 53,
+  "scraped_at": "2026-12-05",
+  "count": 52,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Fab Four",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/0hKKZ3XZ2uQD5j1EIrFFf7",
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: The Fab Four Fan Club @ 70%)",
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "6:30 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.stgpresents.org/events/the-fab-four/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/the-fab-four/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1173,7 +1142,7 @@
       "ticket_status": "on sale",
       "event_page": "https://www.stgpresents.org/events/brian-hensons-puppet-up/",
       "room": null,
-      "age_rating": "All Ages",
+      "age_rating": "16+",
       "note": null,
       "description": null
     },
@@ -1791,26 +1760,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 30,
+      "music": 29,
       "comedy": 11,
       "film": 0,
       "other": 12
     },
     "apple_music": {
-      "unique_artists": 52,
+      "unique_artists": 51,
       "found": 39,
       "exact": 33,
       "close": 1,
       "flagged": 5,
-      "not_found": 13
+      "not_found": 12
     },
     "spotify": {
-      "unique_artists": 52,
-      "linked": 38,
+      "unique_artists": 51,
+      "linked": 37,
       "venue": 0,
-      "api": 38,
+      "api": 37,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 30
     }
   }
 }

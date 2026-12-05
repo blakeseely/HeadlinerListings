@@ -36,53 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Niko Rubio",
-          "apple_music": "https://music.apple.com/us/artist/niko-rubio/1301992136",
-          "spotify": "https://open.spotify.com/artist/6XdCL1kwMFNqPim2JwXjKa",
-          "confidence": 1.0,
-          "matched": "Niko Rubio",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Olivia C Dacal",
-          "apple_music": "https://music.apple.com/us/artist/olivia-c-dacal/1578051452",
-          "spotify": "https://open.spotify.com/artist/5UQMb52W2mfhkLJSJUzRAa",
-          "confidence": 0.9,
-          "matched": "Olivia C. Dacal",
-          "apple_label": "close match: Olivia C. Dacal",
-          "spotify_label": "close match: Olivia C. Dacal",
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Popscene + Rickshaw Stop co-present"
-      ],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://wl.eventim.us/event/niko-rubio/705835",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.eventim.us/event/niko-rubio/705835",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -459,6 +415,39 @@
       "ticket_link": "https://wl.seetickets.us/event/emo-nite-at-rickshaw-stop-san-francisco-ca/712119",
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/emo-nite-at-rickshaw-stop-san-francisco-ca/712119",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "NEW YEAR'S EVE BALL",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: New Years Day @ 69%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Klub Nocturno presents"
+      ],
+      "set_format": null,
+      "date": "2026-12-31",
+      "doors": "9:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/new-years-eve-ball/713518",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/new-years-eve-ball/713518",
       "room": null,
       "age_rating": "21+",
       "note": null,
@@ -1774,20 +1763,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 52,
-      "exact": 50,
+      "unique_artists": 63,
+      "found": 50,
+      "exact": 49,
       "close": 0,
-      "flagged": 2,
-      "not_found": 12
+      "flagged": 1,
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 53,
+      "unique_artists": 63,
+      "linked": 51,
       "venue": 0,
-      "api": 53,
+      "api": 51,
       "feed": 0,
-      "shows_with_link": 41
+      "shows_with_link": 40
     }
   }
 }

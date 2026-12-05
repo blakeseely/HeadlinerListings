@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 67,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Under The Mistletoe",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Meet Me Under The Mistletoe @ 70%)",
-          "spotify_label": "no confident match (closest: Under The Flood @ 71%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "LilyG",
-          "apple_music": "https://music.apple.com/us/artist/lilyg/1535214320",
-          "spotify": null,
-          "confidence": 1.0,
-          "matched": "LiLyG",
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Lilly Goodman @ 56%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Justin Bieber Dance Party!",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "10:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1682546/under-the-mistletoe-justin-bieber-dance-party-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/under-the-mistletoe-justin-bieber-dance-party-tickets-1682546",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1690,6 +1648,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Victor Jones",
+          "apple_music": "https://music.apple.com/us/artist/victor-jones/1499313808",
+          "spotify": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD",
+          "confidence": 1.0,
+          "matched": "Victor Jones",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Broken Brain Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-23",
+      "doors": "7:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1729164/victor-jones-tickets?skin=neumos",
+      "ticket_status": "on sale",
+      "event_page": "https://www.neumos.com/events/detail/victor-jones-tickets-1729164",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Dan & Peggy Reeder",
           "apple_music": "https://music.apple.com/us/artist/dan-and-peggy-reeder/1572607258",
           "spotify": "https://open.spotify.com/artist/3zLx5rKWbYFoPhQVCerGQD",
@@ -1823,7 +1812,7 @@
       "doors": "7:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1726778/mandy-indiana-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/mandy-indiana-tickets-1726778",
       "room": null,
       "age_rating": "21 & Over",
@@ -1916,7 +1905,7 @@
       "doors": "8:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1726779/fat-dog-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/fat-dog-tickets-1726779",
       "room": null,
       "age_rating": "21 & Over",
@@ -2092,7 +2081,7 @@
       "doors": "7:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1721115/szn4-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/szn4-tickets-1721115",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -2300,7 +2289,7 @@
       "doors": "8:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1723914/dj-dave-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/dj-dave-tickets-1723914",
       "room": null,
       "age_rating": "21 & Over",
@@ -2611,7 +2600,7 @@
       "doors": "8:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1722430/natanya-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/natanya-tickets-1722430",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -2689,20 +2678,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 119,
+      "unique_artists": 118,
       "found": 109,
       "exact": 100,
       "close": 3,
       "flagged": 6,
-      "not_found": 10
+      "not_found": 9
     },
     "spotify": {
-      "unique_artists": 119,
-      "linked": 102,
+      "unique_artists": 118,
+      "linked": 103,
       "venue": 0,
-      "api": 102,
+      "api": 103,
       "feed": 0,
-      "shows_with_link": 61
+      "shows_with_link": 62
     }
   }
 }

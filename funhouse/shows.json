@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 24,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Deep Fat Fried Podcast",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Fat Nwigwe @ 38%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "GoatVsFish",
-          "apple_music": "https://music.apple.com/us/artist/goatvsfish/1768231892",
-          "spotify": "https://open.spotify.com/artist/6OwgxL7VoqJbapZ2wvKOWs",
-          "confidence": 1.0,
-          "matched": "GoatVsFish",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Prattle in Seattle",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/deep-fat-fried-podcast-prattle-in-seattle-04-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1201,6 +1159,58 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Meteors",
+          "apple_music": "https://music.apple.com/us/artist/the-meteors/29731098",
+          "spotify": "https://open.spotify.com/artist/7a2sloQlmdKSmj3fwMMpg9",
+          "confidence": 1.0,
+          "matched": "The Meteors",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "MuerteMen",
+          "apple_music": "https://music.apple.com/us/artist/muertemen/1747051491",
+          "spotify": "https://open.spotify.com/artist/4qIJ8ZvbwRJey7xgdcfK5M",
+          "confidence": 1.0,
+          "matched": "MuerteMen",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Yotes",
+          "apple_music": "https://music.apple.com/us/artist/yotes/1619552819",
+          "spotify": "https://open.spotify.com/artist/7ulVQQYhFg1rD6kSawU329",
+          "confidence": 1.0,
+          "matched": "Yotes",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-21",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/the-meteors-02-dec",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Uncle Strut",
           "apple_music": "https://music.apple.com/us/artist/uncle-strut/1574215120",
           "spotify": "https://open.spotify.com/artist/6laNc8Rd1uBO9Coxv0EZez",
@@ -1236,18 +1246,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 65,
-      "found": 57,
-      "exact": 55,
+      "unique_artists": 66,
+      "found": 59,
+      "exact": 57,
       "close": 0,
       "flagged": 2,
-      "not_found": 8
+      "not_found": 7
     },
     "spotify": {
-      "unique_artists": 65,
-      "linked": 56,
+      "unique_artists": 66,
+      "linked": 58,
       "venue": 0,
-      "api": 56,
+      "api": 58,
       "feed": 0,
       "shows_with_link": 21
     }

@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "HARBOUR",
-          "apple_music": "https://music.apple.com/us/artist/harbour/274378426",
-          "spotify": "https://open.spotify.com/artist/58bPSgeKpyyFlJ9LatULIO",
-          "confidence": 1.0,
-          "matched": "HARBOUR",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "The Silkies",
-          "apple_music": "https://music.apple.com/us/artist/the-silkies/534639733",
-          "spotify": "https://open.spotify.com/artist/1aombEPpQvi0zy5h7etuac",
-          "confidence": 1.0,
-          "matched": "The Silkies",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/47408418",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1066,6 +1024,58 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Knoll",
+          "apple_music": "https://music.apple.com/us/artist/knoll/1456334942",
+          "spotify": "https://open.spotify.com/artist/5HGVfYG0uRucsGExfOpEie",
+          "confidence": 1.0,
+          "matched": "Knoll",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Ragana",
+          "apple_music": "https://music.apple.com/us/artist/ragana/303957074",
+          "spotify": "https://open.spotify.com/artist/3SwRHVTRoAEOkggZnCSFzt",
+          "confidence": 1.0,
+          "matched": "Ragana",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Old Machines",
+          "apple_music": "https://music.apple.com/us/artist/old-machines/1820644695",
+          "spotify": "https://open.spotify.com/artist/6Y0d0Q2HRpGDvMPpk8inZY",
+          "confidence": 1.0,
+          "matched": "Old Machines",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-06",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/43647584",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Sparrow Smith and the Resonant Rogues",
           "apple_music": "https://music.apple.com/us/artist/sparrow-smith/1811733715",
           "spotify": "https://open.spotify.com/artist/4AKrIyeWlsdwVHSfs1SdEE",
@@ -1817,18 +1827,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 70,
-      "found": 55,
-      "exact": 52,
+      "unique_artists": 71,
+      "found": 56,
+      "exact": 53,
       "close": 1,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 70,
-      "linked": 58,
+      "unique_artists": 71,
+      "linked": 59,
       "venue": 0,
-      "api": 58,
+      "api": 59,
       "feed": 0,
       "shows_with_link": 43
     }

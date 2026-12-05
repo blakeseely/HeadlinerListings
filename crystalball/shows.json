@@ -36,53 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 55,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Yule Benefit Tour 2026",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: YULEE @ 37%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kamasi Washington Bartees Strange",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Kamasi Washington @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "KEXP and Intrepid Travel Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/60104913/yule-benefit-tour-2026-with-kamasi-washingtonand-bartees-strange-portland-mcmenamins-crystal-ballroom",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/278582-yule-benefit-tour-2026/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "KEXP is taking Yule Benefit on the road, with three shows in three cities, headlined by Kamasi Washington with support from Bartees Strange. December 3rd at Showbox Seattle, December 4th at the Crystal Ballroom in Portland, and December 5th at the UC Theatre in Berkeley. Local openers join the show at each stop, with mega cat in Seattle, Stas THEE Boss in Portland, and Hannah Lew in Berkeley."
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -255,13 +211,13 @@
       "date": "2026-12-09",
       "doors": "6:30 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/52004419/spike-and-the-gimme-gimmes-portland-mcmenamins-crystal-ballroom",
+      "ticket_link": "https://www.etix.com/ticket/p/89912179/spike-and-the-gimme-gimmes-portland-wonder-ballroom",
       "ticket_status": "on sale",
       "event_page": "https://www.crystalballroompdx.com/events/278878-spike-and-the-gimme-gimmes/",
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Wednesday, December 9th at Crystal Ballroom in Portland, OR"
+      "description": "This performance has been Moved to the Wonder Ballroom – 128 NE Russell Street, Portland, OR 97212. All previously purchased Spike and the Gimme Gimmes tickets purchased at the Crystal Ballroom will remain valid at the new location. If you purchased a 21+ Reserved Seat Balcony ticket , please be patient as we work to reassign your new seats at Wonder Ballroom. Expect to receive an email from Etix with your new seat assignment within the next few days. We look forward to seeing you at the show! Questions about your tickets? Head HERE"
     },
     {
       "event_type": "music",
@@ -577,10 +533,23 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "(in order of appearance)",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": null,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "McMenamins Presents"
+      ],
       "set_format": null,
       "date": "2027-01-08",
       "doors": "6:00 pm",
@@ -1529,7 +1498,7 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Saturday, April 17th at Crystal Ballroom in Portland, OR"
+      "description": "Calling all vinyl lovers, music fans, collectors, and crate diggers! Get ready for a day celebrating everything music at the Portland Record Show! Explore thousands of records spanning every genre and generation, from classic rock, jazz, soul, funk, hip-hop, punk, and metal to rare finds, vintage gems, and modern releases. Whether you’re hunting for that long-lost record, adding to your collection, or just discovering the magic of vinyl, there’s something for everyone. Shop incredible selections from local and regional record dealers, dig through crates, connect with fellow collectors, and discover your next favorite album. And we’re making a party out of it! Enjoy live DJ sets spinning great tunes throughout the event while grabbing a drink from the bar. Good music, cold drinks, great records, and even better company. Whether you’re a lifelong collector, a casual listener, or just looking for a fun day out, come experience Portland’s vibrant music community. Vinyl, DJs, drinks, and good vibes. What more could you ask for? Bring your friends, bring your love for music, and we’ll see you at the Portland Record Show!"
     },
     {
       "event_type": "music",
@@ -1814,6 +1783,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Hellp",
+          "apple_music": "https://music.apple.com/us/artist/the-hellp/1143680187",
+          "spotify": "https://open.spotify.com/artist/5DslL3PUa3BcRlCCEP64A4",
+          "confidence": 1.0,
+          "matched": "The Hellp",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-18",
+      "doors": "6:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/75367453/the-hellp-portland-mcmenamins-crystal-ballroom",
+      "ticket_status": "on sale",
+      "event_page": "https://www.crystalballroompdx.com/events/280787-the-hellp/",
+      "room": null,
+      "age_rating": "All ages welcome",
+      "note": null,
+      "description": "Tuesday, May 18th at Crystal Ballroom in Portland, OR"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Haute & Freddy",
           "apple_music": "https://music.apple.com/us/artist/haute-freddy/1751891683",
           "spotify": "https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR",
@@ -2046,19 +2046,19 @@
     },
     "apple_music": {
       "unique_artists": 72,
-      "found": 49,
-      "exact": 47,
+      "found": 50,
+      "exact": 48,
       "close": 2,
       "flagged": 0,
-      "not_found": 23
+      "not_found": 22
     },
     "spotify": {
       "unique_artists": 72,
-      "linked": 51,
+      "linked": 52,
       "venue": 0,
-      "api": 51,
+      "api": 52,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 43
     }
   }
 }

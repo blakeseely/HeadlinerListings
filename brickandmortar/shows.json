@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Nightmare of You",
-          "apple_music": "https://music.apple.com/us/artist/nightmare-of-you/79565565",
-          "spotify": "https://open.spotify.com/artist/6k0ji2eoZH49ysnY3IgLWc",
-          "confidence": 1.0,
-          "matched": "Nightmare of You",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Anthony Family",
-          "apple_music": "https://music.apple.com/us/artist/anthony-family/1762452718",
-          "spotify": "https://open.spotify.com/artist/2w86aLz7eq1W3i54r11Q6H",
-          "confidence": 1.0,
-          "matched": "Anthony Family",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/nightmare-of-you-anthony-family-brick-and-mortar-music-hall-tickets/14284994?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/nightmare-of-you-anthony-family/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -519,6 +477,58 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "C Breezy Quartet",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Ryder Quartet @ 69%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Taco Mosh",
+          "apple_music": "https://music.apple.com/us/artist/taco-mosh/1770828200",
+          "spotify": "https://open.spotify.com/artist/42yVSBBX3SW9U0y2oScEYq",
+          "confidence": 1.0,
+          "matched": "Taco Mosh",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "PVJR",
+          "apple_music": "https://music.apple.com/us/artist/pvjr/1842437177",
+          "spotify": "https://open.spotify.com/artist/3Br0wOlQ4isEi2BX5rn5rY",
+          "confidence": 1.0,
+          "matched": "PVJR",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-27",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/-c-breezy-quartet-taco-brick-and-mortar-music-hall-tickets/15090473?theme=bnm&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/c-breezy-quartet-taco-mosh-pvjr/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Full Circle Boys",
           "apple_music": "https://music.apple.com/us/artist/full-circle-boys/1757545644",
           "spotify": "https://open.spotify.com/artist/0YfeVLbLdLI28s03XYXfnJ",
@@ -631,7 +641,7 @@
       "doors": "6:30 pm",
       "show_time": "7:30 pm",
       "ticket_link": "https://www.ticketweb.com/event/nat-alex-wolff-brick-and-mortar-music-hall-tickets/15082303?theme=bnm&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/nat-alex-wolff/",
       "room": null,
       "age_rating": "All Ages",
@@ -782,15 +792,15 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 27,
+      "unique_artists": 28,
       "found": 24,
       "exact": 24,
       "close": 0,
       "flagged": 0,
-      "not_found": 3
+      "not_found": 4
     },
     "spotify": {
-      "unique_artists": 27,
+      "unique_artists": 28,
       "linked": 24,
       "venue": 10,
       "api": 14,

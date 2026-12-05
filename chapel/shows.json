@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 43,
+  "scraped_at": "2026-12-05",
+  "count": 45,
   "shows": [
     {
       "event_type": "music",
@@ -1343,8 +1343,39 @@
       "doors": "8:00 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://wl.seetickets.us/event/karen-y-los-remedios/712484?afflky=TheChapel",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/karen-y-los-remedios/712484?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Victor Jones",
+          "apple_music": "https://music.apple.com/us/artist/victor-jones/1499313808",
+          "spotify": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD",
+          "confidence": 1.0,
+          "matched": "Victor Jones",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-27",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/victor-jones/713004?afflky=TheChapel",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/victor-jones/713004?afflky=TheChapel",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1594,6 +1625,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Felice Brothers",
+          "apple_music": "https://music.apple.com/us/artist/the-felice-brothers/208118879",
+          "spotify": "https://open.spotify.com/artist/4Ajgo7nAsTzjSFymIfBjZ1",
+          "confidence": 1.0,
+          "matched": "The Felice Brothers",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-16",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/the-felice-brothers/712216?afflky=TheChapel",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/the-felice-brothers/712216?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "OSEES",
           "apple_music": "https://music.apple.com/us/artist/osees/1794438020",
           "spotify": "https://open.spotify.com/artist/0Ynh5WKqwbdYqJUpVpfEGS",
@@ -1674,9 +1736,9 @@
       "date": "2027-08-29",
       "doors": "7:30 pm",
       "show_time": "8:30 pm",
-      "ticket_link": "https://wl.seetickets.us/event/OSEES/709829?afflky=TheChapel",
+      "ticket_link": "https://wl.seetickets.us/event/osees/709829?afflky=TheChapel",
       "ticket_status": "sold out",
-      "event_page": "https://wl.seetickets.us/event/OSEES/709829?afflky=TheChapel",
+      "event_page": "https://wl.seetickets.us/event/osees/709829?afflky=TheChapel",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1716,26 +1778,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 43,
+      "music": 45,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 66,
-      "found": 53,
-      "exact": 46,
+      "unique_artists": 68,
+      "found": 55,
+      "exact": 48,
       "close": 4,
       "flagged": 3,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 66,
-      "linked": 50,
+      "unique_artists": 68,
+      "linked": 52,
       "venue": 0,
-      "api": 50,
+      "api": 52,
       "feed": 0,
-      "shows_with_link": 39
+      "shows_with_link": 41
     }
   }
 }

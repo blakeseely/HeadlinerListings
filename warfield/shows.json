@@ -36,42 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-04",
-  "count": 24,
+  "scraped_at": "2026-12-05",
+  "count": 23,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Berner's Cookies",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Dane Cook @ 56%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Christmas 2026",
-      "presenters": [
-        "Goldenvoice Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-04",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1640656/berners-cookies-christmas-2026-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
-      "ticket_status": "cancelled",
-      "event_page": "https://www.thewarfieldtheatre.com/events/detail/1640656",
-      "room": null,
-      "age_rating": "6+",
-      "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -864,7 +831,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.axs.com/events/1716606/elbow-asleep-in-the-back-25th-anniversary-tour-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.thewarfieldtheatre.com/events/detail/1716606",
       "room": null,
       "age_rating": "6+",
@@ -930,7 +897,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.axs.com/events/1723556/haute-freddy-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.thewarfieldtheatre.com/events/detail/1723556",
       "room": null,
       "age_rating": "6+",
@@ -1068,21 +1035,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 24,
+      "music": 23,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 42,
+      "unique_artists": 41,
       "found": 35,
       "exact": 33,
       "close": 1,
       "flagged": 1,
-      "not_found": 7
+      "not_found": 6
     },
     "spotify": {
-      "unique_artists": 42,
+      "unique_artists": 41,
       "linked": 37,
       "venue": 0,
       "api": 37,
