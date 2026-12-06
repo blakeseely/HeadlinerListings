@@ -36,42 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 30,
+  "scraped_at": "2026-12-06",
+  "count": 29,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "feeble little horse",
-          "apple_music": "https://music.apple.com/us/artist/feeble-little-horse/1564273208",
-          "spotify": "https://open.spotify.com/artist/2GJa7lPCjAB1rKXptXrfy8",
-          "confidence": 1.0,
-          "matched": "feeble little horse",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "bitknot tour",
-      "presenters": [
-        "Monqui Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/71615863/feeble-little-horse-bitknot-tour-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "sold out",
-      "event_page": "https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -692,7 +659,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/46356512/boy-throbs-real-tour-portland-wonder-ballroom?partner_id=100",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://wonderballroom.com/event/boy-throbs-real-tour/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
@@ -1088,26 +1055,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 30,
+      "music": 29,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 35,
-      "found": 28,
-      "exact": 27,
+      "unique_artists": 34,
+      "found": 27,
+      "exact": 26,
       "close": 0,
       "flagged": 1,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 35,
-      "linked": 29,
+      "unique_artists": 34,
+      "linked": 28,
       "venue": 0,
-      "api": 29,
+      "api": 28,
       "feed": 0,
-      "shows_with_link": 26
+      "shows_with_link": 25
     }
   }
 }

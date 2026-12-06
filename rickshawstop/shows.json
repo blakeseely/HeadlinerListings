@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 50,
+  "scraped_at": "2026-12-06",
+  "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "ALISON'S HALO",
-          "apple_music": "https://music.apple.com/us/artist/alisons-halo/261000869",
-          "spotify": "https://open.spotify.com/artist/1xD4rzgPGOwrc7RHZywzKg",
-          "confidence": 1.0,
-          "matched": "Alison's Halo",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Cathedral Bells",
-          "apple_music": "https://music.apple.com/us/artist/cathedral-bells/1421689365",
-          "spotify": "https://open.spotify.com/artist/0a7RruzBySceAPGfmFZtQ2",
-          "confidence": 1.0,
-          "matched": "Cathedral Bells",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/alisons-halo/704948",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/alisons-halo/704948",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -481,7 +439,9 @@
       "support_artists": [],
       "multi_artist": true,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "WHAT THE DANCE PRESENTS"
+      ],
       "set_format": null,
       "date": "2027-01-02",
       "doors": "9:00 pm",
@@ -1757,26 +1717,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 49,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 63,
-      "found": 50,
-      "exact": 49,
+      "unique_artists": 61,
+      "found": 48,
+      "exact": 47,
       "close": 0,
       "flagged": 1,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 63,
-      "linked": 51,
+      "unique_artists": 61,
+      "linked": 49,
       "venue": 0,
-      "api": 51,
+      "api": 49,
       "feed": 0,
-      "shows_with_link": 40
+      "shows_with_link": 39
     }
   }
 }

@@ -36,50 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
+  "scraped_at": "2026-12-06",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Tommy Fleece",
-          "apple_music": "https://music.apple.com/us/artist/tommy-fleece/1481290154",
-          "spotify": "https://open.spotify.com/artist/4vv1Y8dwByLcOJ8Wdsxrfg",
-          "confidence": 1.0,
-          "matched": "Tommy Fleece",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        },
-        {
-          "name": "Reserv",
-          "apple_music": "https://music.apple.com/us/artist/reserv/1522172777",
-          "spotify": "https://open.spotify.com/artist/2TirMwFqYsNDTIOURZb9LS",
-          "confidence": 1.0,
-          "matched": "Reserv",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/tommy-fleece-reserv-brick-and-mortar-music-hall-tickets/14307074?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/tommy-fleece-reserv/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -782,6 +741,37 @@
       "age_rating": "All Ages",
       "note": null,
       "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "3l3d3p",
+          "apple_music": "https://music.apple.com/us/artist/3l3d3p/1502492019",
+          "spotify": "https://open.spotify.com/artist/1Q2WlUWRQZVxpBBO4UHRV5",
+          "confidence": 1.0,
+          "matched": "3l3d3p",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-10",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/3l3d3p-brick-and-mortar-music-hall-tickets/14411614?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/3l3d3p/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": "Now a key member of the Vada Vada collective alongside The Garden, Cowgirl Clue, and more, 3L3D3P has built her reputation with a steady stream of singles and hyper-chaotic, batshit live performances. Fresh off a world tour with stops in Tokyo, Berlin, Paris, London, and NY, she capped it off in LA by opening for The Garden to a sold-out Shrine Auditorium."
     }
   ],
   "stats": {
@@ -792,18 +782,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 28,
-      "found": 24,
-      "exact": 24,
+      "unique_artists": 27,
+      "found": 23,
+      "exact": 23,
       "close": 0,
       "flagged": 0,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 28,
-      "linked": 24,
+      "unique_artists": 27,
+      "linked": 23,
       "venue": 10,
-      "api": 14,
+      "api": 13,
       "feed": 0,
       "shows_with_link": 18
     }

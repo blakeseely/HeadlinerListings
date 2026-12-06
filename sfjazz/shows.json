@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 91,
+  "scraped_at": "2026-12-06",
+  "count": 90,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Jake Shimabukuro",
-          "apple_music": "https://music.apple.com/us/artist/jake-shimabukuro/11936963",
-          "spotify": "https://open.spotify.com/artist/69NjH5MsRLr0CX0zSlGmN3",
-          "confidence": 1.0,
-          "matched": "Jake Shimabukuro",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": null,
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/jake-shimabukuro/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/jake-shimabukuro/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2863,7 +2832,7 @@
   ],
   "stats": {
     "event_types": {
-      "music": 91,
+      "music": 90,
       "comedy": 0,
       "film": 0,
       "other": 0
@@ -2882,7 +2851,7 @@
       "venue": 0,
       "api": 41,
       "feed": 0,
-      "shows_with_link": 66
+      "shows_with_link": 65
     }
   }
 }

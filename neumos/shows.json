@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 67,
+  "scraped_at": "2026-12-06",
+  "count": 66,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "New Constellations",
-          "apple_music": "https://music.apple.com/us/artist/new-constellations/1543078051",
-          "spotify": "https://open.spotify.com/artist/5WF5jtgP0H31QTl5g4WxW9",
-          "confidence": 1.0,
-          "matched": "New Constellations",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Vox Rea",
-          "apple_music": "https://music.apple.com/us/artist/vox-rea/1523887517",
-          "spotify": "https://open.spotify.com/artist/4SRrbYd7KBkGdOCAekSnY1",
-          "confidence": 1.0,
-          "matched": "Vox Rea",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "It Comes in Waves Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "7:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1505913/new-constellations-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/new-constellations-tickets-1505913",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2672,26 +2630,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 67,
+      "music": 66,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 118,
-      "found": 109,
-      "exact": 100,
+      "unique_artists": 116,
+      "found": 107,
+      "exact": 98,
       "close": 3,
       "flagged": 6,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 118,
-      "linked": 103,
+      "unique_artists": 116,
+      "linked": 101,
       "venue": 0,
-      "api": 103,
+      "api": 101,
       "feed": 0,
-      "shows_with_link": 62
+      "shows_with_link": 61
     }
   }
 }

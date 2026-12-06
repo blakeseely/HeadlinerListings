@@ -36,73 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 32,
+  "scraped_at": "2026-12-06",
+  "count": 31,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Frankie and the Witch Fingers",
-          "apple_music": "https://music.apple.com/us/artist/frankie-and-the-witch-fingers/1780921421",
-          "spotify": "https://open.spotify.com/artist/5UdQDFQ3wgUPuL5kiL7KqU",
-          "confidence": 1.0,
-          "matched": "Frankie and the Witch Fingers",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Gibby Haynes",
-          "apple_music": "https://books.apple.com/us/artist/gibby-haynes/31734166",
-          "spotify": "https://open.spotify.com/artist/53zHmd1TV9gYuZW6iiI4gE",
-          "confidence": 1.0,
-          "matched": "Gibby Haynes",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Spoon Benders",
-          "apple_music": "https://music.apple.com/us/artist/spoon-benders/1507405816",
-          "spotify": "https://open.spotify.com/artist/0xMp6RS1udvg0N3LQFsrN9",
-          "confidence": 1.0,
-          "matched": "Spoon Benders",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Jonny's Day Out",
-          "apple_music": "https://music.apple.com/us/artist/jonnys-day-out/1669125599",
-          "spotify": "https://open.spotify.com/artist/0xY8XemCP3i1SaSciB5YbK",
-          "confidence": 1.0,
-          "matched": "Jonny's Day Out",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Butthole Surfer Mania",
-      "presenters": [
-        "Desert Daze & Mammoth NW Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/66168666/frankie-and-the-witch-fingers-gibby-haynesbutthole-surfer-mania-portland-roseland-theater?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://roselandpdx.com/event/frankie-and-the-witch-fingers-gibby-haynes-butthole-surfer-mania/roseland-theater/portland-oregon/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1550,26 +1486,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 32,
+      "music": 31,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 68,
-      "found": 61,
-      "exact": 56,
+      "unique_artists": 64,
+      "found": 57,
+      "exact": 52,
       "close": 1,
       "flagged": 4,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 68,
-      "linked": 64,
+      "unique_artists": 64,
+      "linked": 60,
       "venue": 0,
-      "api": 64,
+      "api": 60,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 29
     }
   }
 }

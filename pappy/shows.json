@@ -36,52 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 61,
+  "scraped_at": "2026-12-06",
+  "count": 60,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Dengue Fever",
-          "apple_music": "https://music.apple.com/us/artist/dengue-fever/2952250",
-          "spotify": "https://open.spotify.com/artist/3wFHDAXLsjvclEtifEV7F5",
-          "confidence": 1.0,
-          "matched": "Dengue Fever",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "DJ Lee Joseph",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.632,
-          "matched": null,
-          "apple_label": "no confident match (closest: JOSEPH @ 63%)",
-          "spotify_label": "no confident match (closest: DJ TONYA LEE @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Pappy & Harriet's Presents:"
-      ],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "8:30 pm",
-      "show_time": "9:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/dengue-fever-dj-lee-joseph-pappy-harriets-tickets/14439084?theme=PappyandHarriets",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketweb.com/event/dengue-fever-dj-lee-joseph-pappy-harriets-tickets/14439084?theme=PappyandHarriets",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2552,26 +2509,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 61,
+      "music": 60,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 110,
-      "found": 94,
-      "exact": 86,
+      "unique_artists": 108,
+      "found": 93,
+      "exact": 85,
       "close": 4,
       "flagged": 4,
-      "not_found": 16
+      "not_found": 15
     },
     "spotify": {
-      "unique_artists": 110,
-      "linked": 91,
+      "unique_artists": 108,
+      "linked": 90,
       "venue": 0,
-      "api": 91,
+      "api": 90,
       "feed": 0,
-      "shows_with_link": 56
+      "shows_with_link": 55
     }
   }
 }

@@ -36,71 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 32,
+  "scraped_at": "2026-12-06",
+  "count": 31,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Whitechapel",
-          "apple_music": "https://music.apple.com/us/artist/whitechapel/127084107",
-          "spotify": "https://open.spotify.com/artist/5274obTQJjzjyycRyJlfml",
-          "confidence": 1.0,
-          "matched": "Whitechapel",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Netherwalker",
-          "apple_music": "https://music.apple.com/us/artist/netherwalker/1615481690",
-          "spotify": "https://open.spotify.com/artist/0wOwVOP7Ce98ZKtQ1CrJ68",
-          "confidence": 1.0,
-          "matched": "Netherwalker",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "The Acacia Strain",
-          "apple_music": "https://music.apple.com/us/artist/the-acacia-strain/253042890",
-          "spotify": "https://open.spotify.com/artist/4tDkeVxH0CSkNiLVrsYmQs",
-          "confidence": 1.0,
-          "matched": "The Acacia Strain",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Chelsea Grin",
-          "apple_music": "https://music.apple.com/us/artist/chelsea-grin/286570387",
-          "spotify": "https://open.spotify.com/artist/4UgQ3EFa8fEeaIEg54uV5b",
-          "confidence": 1.0,
-          "matched": "Chelsea Grin",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "20TH ANNIVERSARY TOUR",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.axs.com/events/1479294/whitechapel-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1479294",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1313,26 +1251,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 32,
+      "music": 31,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 54,
-      "found": 49,
-      "exact": 46,
+      "unique_artists": 50,
+      "found": 45,
+      "exact": 42,
       "close": 0,
       "flagged": 3,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 54,
-      "linked": 49,
+      "unique_artists": 50,
+      "linked": 45,
       "venue": 0,
-      "api": 49,
+      "api": 45,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 28
     }
   }
 }

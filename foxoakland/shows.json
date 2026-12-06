@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 31,
+  "scraped_at": "2026-12-06",
+  "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The String Cheese Incident",
-          "apple_music": "https://music.apple.com/us/artist/the-string-cheese-incident/4071404",
-          "spotify": "https://open.spotify.com/artist/7N3JfLDzzjXdPbsyco7X0l",
-          "confidence": 1.0,
-          "matched": "The String Cheese Incident",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Just Keep Spinning Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/the-string-cheese-incident-just-keep-oakland-california-12-05-2026/event/1C0064F8D36C89C9?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://thefoxoakland.com/events/the-string-cheese-incident-261205",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": "The past three decades have written a story packed full of surreal experiences, epic moments, groundbreaking involvement and huge accomplishments. The String Cheese Incident has been recognized for their commitment to musical creativity and integrity, for their community spirit, philanthropic endeavors, and for their innovative approach to the business of music. When The String Cheese Incident’s growth first started gaining momentum in the 1990s, as the Internet was just beginning to take hold and the major-label business model was failing, the band decided to make music on their own terms. Since then, The String Cheese Incident has gone on to carve out a completely unique approach to the business of music; they are truly pioneers of a new way of “making a band.” With the Internet as their tool, SCI was among the first artists to disseminate information online, such as tour dates, release information, and other news, to their growing fan base. Rather than doing business on such terms a"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1275,26 +1244,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 27,
+      "music": 26,
       "comedy": 4,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 49,
-      "found": 44,
-      "exact": 38,
+      "unique_artists": 48,
+      "found": 43,
+      "exact": 37,
       "close": 2,
       "flagged": 4,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 49,
-      "linked": 44,
-      "venue": 32,
+      "unique_artists": 48,
+      "linked": 43,
+      "venue": 31,
       "api": 12,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 29
     }
   }
 }

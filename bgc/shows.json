@@ -36,61 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 23,
+  "scraped_at": "2026-12-06",
+  "count": 22,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "it’s murph",
-          "apple_music": "https://music.apple.com/us/artist/its-murph/1650216419",
-          "spotify": "https://open.spotify.com/artist/3zW0xazqnHoq9QV9zBROVC",
-          "confidence": 1.0,
-          "matched": "it's murph",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Mindchatter",
-          "apple_music": "https://music.apple.com/us/artist/mindchatter/1448296984",
-          "spotify": "https://open.spotify.com/artist/1He0ZKninbT4FMEV9hUZKn",
-          "confidence": 1.0,
-          "matched": "Mindchatter",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Close Friends Only",
-          "apple_music": "https://music.apple.com/us/artist/close-friends-only/1783526861",
-          "spotify": "https://open.spotify.com/artist/12TskTYVyjY7GU8v6niFoz",
-          "confidence": 1.0,
-          "matched": "Close Friends Only",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": "sold out",
-      "event_page": "https://billgrahamcivic.com/events/its-murph-261205",
-      "room": null,
-      "age_rating": "18+",
-      "note": null,
-      "description": "it’s murph is a Nashville-based electronic producer crafting dance music that’s meant to be felt as much as it’s heard. Rooted in emotion but built for movement, his sound lives at the intersection of euphoric melody, gritty low-end, and expansive atmosphere — pulling listeners into moments that feel both intimate and anthemic. Driven by the belief that music is a multi-sensory experience, it’s murph creates records designed to unlock something deeper: a memory, a feeling, a shared release on the dancefloor. His productions balance warmth and edge, pairing melodic progressions with driving grooves that keep crowds locked in while leaving space to breathe. Blending influences from tech house, bass-forward dance, and melodic electronic music, his sound draws inspiration from artists like Fred again.., Cloonee, and Chris Lake, while remaining distinctly his own. Whether in headphones or under strobe lights, it’s murph’s music invites listeners to step outside themselves and fully immerse in the moment. As his catalog continues to grow, it’s murph is carving out a lane defined by emotional energy, forward-thinking production, and a deep connection to the people on the other side of the speakers."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -975,26 +923,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 23,
+      "music": 22,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 41,
-      "found": 31,
-      "exact": 30,
+      "unique_artists": 38,
+      "found": 28,
+      "exact": 27,
       "close": 0,
       "flagged": 1,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 41,
-      "linked": 32,
-      "venue": 28,
-      "api": 4,
+      "unique_artists": 38,
+      "linked": 29,
+      "venue": 26,
+      "api": 3,
       "feed": 0,
-      "shows_with_link": 14
+      "shows_with_link": 13
     }
   }
 }

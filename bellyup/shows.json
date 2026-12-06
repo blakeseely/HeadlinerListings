@@ -36,81 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 125,
+  "scraped_at": "2026-12-06",
+  "count": 123,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Poncho Sanchez",
-          "apple_music": "https://music.apple.com/us/artist/poncho-sanchez/3191047",
-          "spotify": "https://open.spotify.com/artist/7wIvJyLDNfkgdKFVxJl5tL",
-          "confidence": 1.0,
-          "matched": "Poncho Sanchez",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "The Sleepwalkers",
-          "apple_music": "https://music.apple.com/us/artist/the-sleepwalkers/1568471274",
-          "spotify": "https://open.spotify.com/artist/3sI53AShTJrL5flzmKEieJ",
-          "confidence": 1.0,
-          "matched": "The Sleepwalkers",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/poncho-sanchez-the-sleepwalkers-belly-up-tickets/14993023?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": null,
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Sleepwalkers",
-          "apple_music": "https://music.apple.com/us/artist/the-sleepwalkers/1568471274",
-          "spotify": "https://open.spotify.com/artist/3sI53AShTJrL5flzmKEieJ",
-          "confidence": 1.0,
-          "matched": "The Sleepwalkers",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-sleepwalkers-belly-up-tickets/15091833?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4639,26 +4567,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 125,
+      "music": 123,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 171,
-      "found": 127,
-      "exact": 111,
+      "unique_artists": 169,
+      "found": 125,
+      "exact": 109,
       "close": 4,
       "flagged": 12,
       "not_found": 44
     },
     "spotify": {
-      "unique_artists": 171,
-      "linked": 133,
+      "unique_artists": 169,
+      "linked": 131,
       "venue": 0,
-      "api": 133,
+      "api": 131,
       "feed": 0,
-      "shows_with_link": 94
+      "shows_with_link": 92
     }
   }
 }

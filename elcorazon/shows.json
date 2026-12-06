@@ -36,71 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-05",
-  "count": 35,
+  "scraped_at": "2026-12-06",
+  "count": 34,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Guilt Trip",
-          "apple_music": "https://music.apple.com/us/artist/guilt-trip/1463581100",
-          "spotify": "https://open.spotify.com/artist/07mhRucOGu6NJvRNVzqoxU",
-          "confidence": 1.0,
-          "matched": "Guilt Trip",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Gates to Hell",
-          "apple_music": "https://music.apple.com/us/artist/gates-to-hell/1474307662",
-          "spotify": "https://open.spotify.com/artist/5LcybrMKewCzWmVWvWAauw",
-          "confidence": 1.0,
-          "matched": "Gates to Hell",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Mauled",
-          "apple_music": "https://music.apple.com/us/artist/mauled/1691523331",
-          "spotify": "https://open.spotify.com/artist/6UcO509nWHNHlMhDYbuel2",
-          "confidence": 1.0,
-          "matched": "Mauled",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Wicked Game",
-          "apple_music": "https://music.apple.com/us/artist/wicked-game/1631646368",
-          "spotify": "https://open.spotify.com/artist/0um8HuZTS0vGw0zJh5AV3L",
-          "confidence": 1.0,
-          "matched": "Wicked Game",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-05",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/mammoth-nw-presents-guilt-trip-05-dec",
-      "room": null,
-      "age_rating": null,
-      "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1942,26 +1880,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 34,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 104,
-      "found": 92,
-      "exact": 90,
+      "unique_artists": 100,
+      "found": 88,
+      "exact": 86,
       "close": 0,
       "flagged": 2,
       "not_found": 12
     },
     "spotify": {
-      "unique_artists": 104,
-      "linked": 90,
+      "unique_artists": 100,
+      "linked": 86,
       "venue": 0,
-      "api": 90,
+      "api": 86,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 29
     }
   }
 }
