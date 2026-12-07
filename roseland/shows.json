@@ -36,53 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 31,
+  "scraped_at": "2026-12-07",
+  "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "FROST CHILDREN",
-          "apple_music": "https://music.apple.com/us/artist/frost-children/1505504789",
-          "spotify": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag",
-          "confidence": 1.0,
-          "matched": "Frost Children",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kuru",
-          "apple_music": "https://music.apple.com/us/artist/kuru/1548508786",
-          "spotify": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu",
-          "confidence": 1.0,
-          "matched": "kuru",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Monqui Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/71988781/frost-children-portland-roseland-theater?partner_id=100",
-      "ticket_status": "sold out",
-      "event_page": "https://roselandpdx.com/event/frost-children/roseland-theater/portland-oregon/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1486,26 +1442,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 30,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 57,
-      "exact": 52,
+      "unique_artists": 62,
+      "found": 55,
+      "exact": 50,
       "close": 1,
       "flagged": 4,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 60,
+      "unique_artists": 62,
+      "linked": 58,
       "venue": 0,
-      "api": 60,
+      "api": 58,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 28
     }
   }
 }

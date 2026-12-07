@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
+  "scraped_at": "2026-12-07",
   "count": 49,
   "shows": [
     {
@@ -459,20 +459,22 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "CHRIS SIMPSON plays the songs of MINERAL",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
+          "name": "Chris Simpson",
+          "apple_music": "https://books.apple.com/us/author/chris-simpson/id31504467",
+          "spotify": "https://open.spotify.com/artist/28kKeA0eB8ddZ4VI4nLwFI",
+          "confidence": 1.0,
+          "matched": "Chris Simpson",
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Chris Smither @ 45%)",
-          "spotify_source": null
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
       "multi_artist": false,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "Popscene + Rickshaw Stop co-present"
+      ],
       "set_format": null,
       "date": "2027-01-07",
       "doors": "7:00 pm",
@@ -481,7 +483,7 @@
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/chris-simpson-plays-the-songs-of-mineral/706442",
       "room": null,
-      "age_rating": null,
+      "age_rating": "All Ages",
       "note": null,
       "description": null
     },
@@ -1724,19 +1726,19 @@
     },
     "apple_music": {
       "unique_artists": 61,
-      "found": 48,
-      "exact": 47,
+      "found": 49,
+      "exact": 48,
       "close": 0,
       "flagged": 1,
-      "not_found": 13
+      "not_found": 12
     },
     "spotify": {
       "unique_artists": 61,
-      "linked": 49,
+      "linked": 50,
       "venue": 0,
-      "api": 49,
+      "api": 50,
       "feed": 0,
-      "shows_with_link": 39
+      "shows_with_link": 40
     }
   }
 }

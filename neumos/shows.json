@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 66,
+  "scraped_at": "2026-12-07",
+  "count": 65,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Father Of Peace",
-          "apple_music": "https://music.apple.com/us/artist/father-of-peace/1747590941",
-          "spotify": "https://open.spotify.com/artist/27nYMwQ6QyHV76mzwXarkO",
-          "confidence": 1.0,
-          "matched": "Father Of Peace",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Roe Kapara",
-          "apple_music": "https://music.apple.com/us/artist/roe-kapara/1496480968",
-          "spotify": "https://open.spotify.com/artist/2he5ORo9A5pwwRKEa1u0jw",
-          "confidence": 1.0,
-          "matched": "Roe Kapara",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "The Year Of Madness & The Mystery Century Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "7:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1496637/father-of-peace-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/father-of-peace-tickets-1496637",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2630,26 +2588,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 66,
+      "music": 65,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 116,
-      "found": 107,
-      "exact": 98,
+      "unique_artists": 114,
+      "found": 105,
+      "exact": 96,
       "close": 3,
       "flagged": 6,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 116,
-      "linked": 101,
+      "unique_artists": 114,
+      "linked": 99,
       "venue": 0,
-      "api": 101,
+      "api": 99,
       "feed": 0,
-      "shows_with_link": 61
+      "shows_with_link": 60
     }
   }
 }

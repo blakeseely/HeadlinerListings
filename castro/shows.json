@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 51,
+  "scraped_at": "2026-12-07",
+  "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Circle Jerks x Repo Man",
-          "apple_music": "https://music.apple.com/us/artist/circle-jerks/6549988",
-          "spotify": "https://open.spotify.com/artist/4ubY8RYfXkcEqgjEMDuLYl",
-          "confidence": 0.95,
-          "matched": "Circle Jerks",
-          "apple_label": "compound bill — links to Circle Jerks only",
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": null,
-      "ticket_status": "sold out",
-      "event_page": "https://thecastro.com/events/circle-jerks-x-repo-man-261206",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": "Circle Jerks formed in Los Angeles in 1979 and quickly became one of the key bands of the early Southern California punk scene. Their debut album, Group Sex, came out in 1980 and remains one of the essential records of the era. More than 40 years later, Circle Jerks are still doing what they’ve always done—playing loud, fast and unapologetic punk rock. That same Los Angeles punk scene is at the heart of Alex Cox’s 1984 film Repo Man. The movie follows Otto, a young punk who gets pulled into the bizarre world of car repossession while capturing a very specific version of early ’80s Los Angeles. The night will start with a Circle Jerks set, followed by a Q&A with director Alex Cox, Keith Morris, and Zander Schloss (Kevin the Nerd and Circle Jerks bassist), then a screening of the cult classic Repo Man"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1832,26 +1801,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 50,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 60,
+      "unique_artists": 63,
+      "found": 59,
       "exact": 55,
       "close": 1,
-      "flagged": 4,
+      "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 59,
+      "unique_artists": 63,
+      "linked": 58,
       "venue": 49,
-      "api": 10,
+      "api": 9,
       "feed": 0,
-      "shows_with_link": 47
+      "shows_with_link": 46
     }
   }
 }

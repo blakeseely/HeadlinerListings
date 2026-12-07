@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 96,
+  "scraped_at": "2026-12-07",
+  "count": 95,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "John Craigie",
-          "apple_music": "https://music.apple.com/us/artist/john-craigie/259716390",
-          "spotify": "https://open.spotify.com/artist/7ytgyYmtUPfxXHsXEvgObK",
-          "confidence": 1.0,
-          "matched": "John Craigie",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Marley Hale",
-          "apple_music": "https://music.apple.com/us/artist/marley-hale/1588142501",
-          "spotify": "https://open.spotify.com/artist/4iIanlrQyI7BnhONWfgKHb",
-          "confidence": 1.0,
-          "matched": "Marley Hale",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Keep It Warm Tour 2026",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/john-craigie/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/john-craigie/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -3192,26 +3150,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 72,
+      "music": 71,
       "comedy": 17,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 89,
-      "found": 75,
-      "exact": 65,
+      "unique_artists": 87,
+      "found": 73,
+      "exact": 63,
       "close": 3,
       "flagged": 7,
       "not_found": 14
     },
     "spotify": {
-      "unique_artists": 89,
-      "linked": 71,
+      "unique_artists": 87,
+      "linked": 69,
       "venue": 0,
-      "api": 71,
+      "api": 69,
       "feed": 0,
-      "shows_with_link": 71
+      "shows_with_link": 70
     }
   }
 }

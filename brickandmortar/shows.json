@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
+  "scraped_at": "2026-12-07",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Geordie Kieffer",
-          "apple_music": "https://music.apple.com/us/artist/geordie-kieffer/333752472",
-          "spotify": "https://open.spotify.com/artist/4jZfJWTKg0oea9gn2EER4C",
-          "confidence": 1.0,
-          "matched": "Geordie Kieffer",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/geordie-kieffer-brick-mortar-music-hall-tickets/14292004?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/geordie-kieffer/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -156,17 +125,27 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Discnogirl",
+          "apple_music": "https://music.apple.com/us/artist/discnogirl/1891777135",
+          "spotify": "https://open.spotify.com/artist/0oJ7e1ayiWco2QTlYN2lSs",
+          "confidence": 1.0,
+          "matched": "discnogirl",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": false,
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2026-12-10",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/sam-quealy-brick-and-mortar-music-hall-tickets/14260854?theme=bnm&REFID=clientsitewp",
+      "ticket_link": "https://www.ticketweb.com/event/sam-quealy-discnogirl-brick-and-mortar-music-hall-tickets/14260854?theme=bnm&REFID=clientsitewp",
       "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/sam-quealy/",
       "room": null,
@@ -772,6 +751,37 @@
       "age_rating": "All Ages",
       "note": null,
       "description": "Now a key member of the Vada Vada collective alongside The Garden, Cowgirl Clue, and more, 3L3D3P has built her reputation with a steady stream of singles and hyper-chaotic, batshit live performances. Fresh off a world tour with stops in Tokyo, Berlin, Paris, London, and NY, she capped it off in LA by opening for The Garden to a sold-out Shrine Auditorium."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "jackzebra",
+          "apple_music": "https://music.apple.com/us/artist/jackzebra/1545720330",
+          "spotify": "https://open.spotify.com/artist/5zIE5XrsBLymJoVVYznZlL",
+          "confidence": 1.0,
+          "matched": "jackzebra",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Zhuang Zhuang 2026 Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-12",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/jackzebra-zhuang-zhuang-2026-brick-and-mortar-music-hall-tickets/14325814?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/jackzebra-zhuang-zhuang-2026-tour/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -782,18 +792,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 27,
-      "found": 23,
-      "exact": 23,
+      "unique_artists": 28,
+      "found": 24,
+      "exact": 24,
       "close": 0,
       "flagged": 0,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 27,
-      "linked": 23,
-      "venue": 10,
-      "api": 13,
+      "unique_artists": 28,
+      "linked": 24,
+      "venue": 9,
+      "api": 15,
       "feed": 0,
       "shows_with_link": 18
     }

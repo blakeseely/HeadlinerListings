@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 31,
+  "scraped_at": "2026-12-07",
+  "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "2026 ONEUS World Tour",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Disney Worlds Collide Tour Cast @ 50%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Full Moon",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "6:00 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1593480",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1251,21 +1220,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 30,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 50,
+      "unique_artists": 49,
       "found": 45,
       "exact": 42,
       "close": 0,
       "flagged": 3,
-      "not_found": 5
+      "not_found": 4
     },
     "spotify": {
-      "unique_artists": 50,
+      "unique_artists": 49,
       "linked": 45,
       "venue": 0,
       "api": 45,

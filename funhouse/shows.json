@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
+  "scraped_at": "2026-12-07",
   "count": 24,
   "shows": [
     {
@@ -1171,16 +1171,6 @@
       ],
       "support_artists": [
         {
-          "name": "MuerteMen",
-          "apple_music": "https://music.apple.com/us/artist/muertemen/1747051491",
-          "spotify": "https://open.spotify.com/artist/4qIJ8ZvbwRJey7xgdcfK5M",
-          "confidence": 1.0,
-          "matched": "MuerteMen",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
           "name": "Yotes",
           "apple_music": "https://music.apple.com/us/artist/yotes/1619552819",
           "spotify": "https://open.spotify.com/artist/7ulVQQYhFg1rD6kSawU329",
@@ -1246,18 +1236,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 66,
-      "found": 59,
-      "exact": 57,
+      "unique_artists": 65,
+      "found": 58,
+      "exact": 56,
       "close": 0,
       "flagged": 2,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 66,
-      "linked": 58,
+      "unique_artists": 65,
+      "linked": 57,
       "venue": 0,
-      "api": 58,
+      "api": 57,
       "feed": 0,
       "shows_with_link": 21
     }

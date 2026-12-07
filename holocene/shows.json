@@ -36,63 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 49,
+  "scraped_at": "2026-12-07",
+  "count": 48,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Jeremiah Chiu",
-          "apple_music": "https://music.apple.com/us/artist/jeremiah-chiu/1358466444",
-          "spotify": "https://open.spotify.com/artist/1RpHbIW5eeEBs693nyrhSa",
-          "confidence": 1.0,
-          "matched": "Jeremiah Chiu",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Limanjaya",
-          "apple_music": "https://music.apple.com/us/artist/limanjaya/1040001480",
-          "spotify": "https://open.spotify.com/artist/1W5Ff2vPDET8biMToogxwH",
-          "confidence": 1.0,
-          "matched": "Limanjaya",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "DJ Cuica",
-          "apple_music": "https://music.apple.com/us/artist/dj-cuca/118716070",
-          "spotify": "https://open.spotify.com/artist/1ADFyan08VIwFUGwGXDxNe",
-          "confidence": 0.933,
-          "matched": "Dj Cuca",
-          "apple_label": "close match: Dj Cuca",
-          "spotify_label": "close match: DJ Unic",
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Holocene and CMG Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/46707871/jeremiah-chiu-w-limanjaya-dj-cuica-21-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2026-12-06-jeremiah-chiu-w-limanjaya-dj-cuica",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1734,26 +1680,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 46,
+      "music": 45,
       "comedy": 2,
       "film": 0,
       "other": 1
     },
     "apple_music": {
-      "unique_artists": 58,
-      "found": 26,
-      "exact": 24,
+      "unique_artists": 56,
+      "found": 24,
+      "exact": 23,
       "close": 0,
-      "flagged": 2,
+      "flagged": 1,
       "not_found": 32
     },
     "spotify": {
-      "unique_artists": 58,
-      "linked": 25,
+      "unique_artists": 56,
+      "linked": 23,
       "venue": 0,
-      "api": 25,
+      "api": 23,
       "feed": 0,
-      "shows_with_link": 20
+      "shows_with_link": 19
     }
   }
 }

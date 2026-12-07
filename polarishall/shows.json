@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 50,
+  "scraped_at": "2026-12-07",
+  "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "WHY?",
-          "apple_music": "https://music.apple.com/us/artist/why/5524452",
-          "spotify": "https://open.spotify.com/artist/0d7aBBLFcc4dlETnae6zcH",
-          "confidence": 1.0,
-          "matched": "WHY?",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kitty Ray",
-          "apple_music": "https://music.apple.com/us/artist/kitty-ray/1769106531",
-          "spotify": "https://open.spotify.com/artist/6YMeCrTjUKwsXh9yhQJjEV",
-          "confidence": 1.0,
-          "matched": "kitty ray",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/38655516",
-      "ticket_status": "sold out",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1821,26 +1779,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 49,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 71,
-      "found": 56,
-      "exact": 53,
+      "unique_artists": 69,
+      "found": 54,
+      "exact": 51,
       "close": 1,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 71,
-      "linked": 59,
+      "unique_artists": 69,
+      "linked": 57,
       "venue": 0,
-      "api": 59,
+      "api": 57,
       "feed": 0,
-      "shows_with_link": 43
+      "shows_with_link": 42
     }
   }
 }

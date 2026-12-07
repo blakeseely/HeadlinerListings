@@ -36,52 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 60,
+  "scraped_at": "2026-12-07",
+  "count": 59,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Ozomatli",
-          "apple_music": "https://music.apple.com/us/artist/ozomatli/110041",
-          "spotify": "https://open.spotify.com/artist/1An0HCtDktvCBDdFEu7HC0",
-          "confidence": 1.0,
-          "matched": "Ozomatli",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "DJ Muzikman",
-          "apple_music": "https://music.apple.com/us/artist/dj-muzik-mane/1398604112",
-          "spotify": "https://open.spotify.com/artist/0VGD461rKMlFEHfrxfq3eC",
-          "confidence": 0.917,
-          "matched": "DJ Muzik Mane",
-          "apple_label": "close match: DJ Muzik Mane",
-          "spotify_label": "close match: Muzikman",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Pappy & Harriet's Presents:"
-      ],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/ozomatli-dj-muzikman-pappy-harriets-tickets/14439094?theme=PappyandHarriets",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketweb.com/event/ozomatli-dj-muzikman-pappy-harriets-tickets/14439094?theme=PappyandHarriets",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -194,7 +151,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Space In Sound",
           "apple_music": "https://music.apple.com/us/artist/space-in-sound/1844222048",
@@ -216,7 +175,6 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -247,7 +205,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Bad Cop Bad Cop",
           "apple_music": "https://music.apple.com/us/artist/bad-cop-bad-cop/335899358",
@@ -259,7 +219,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -323,7 +282,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Illuminati Hotties",
           "apple_music": "https://music.apple.com/us/artist/illuminati-hotties/1264905232",
@@ -355,7 +316,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -386,7 +346,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Amelia Day",
           "apple_music": "https://music.apple.com/us/artist/amelia-day/1552349264",
@@ -398,7 +360,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -421,24 +382,14 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Karma Dealers The Sibleys",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
+          "name": "Karma Dealers",
+          "apple_music": "https://music.apple.com/us/artist/karma-dealers/1023459477",
+          "spotify": "https://open.spotify.com/artist/0YOR1hHvu6GuWoAGm3Gxs1",
+          "confidence": 1.0,
+          "matched": "Karma Dealers",
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Tommy James & The Shondells @ 42%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Stone Levitation",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Levitation @ 77%)",
-          "spotify_source": null
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [
@@ -451,6 +402,16 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Stone Levitation",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Levitation @ 77%)",
+          "spotify_source": null
         }
       ],
       "multi_artist": true,
@@ -483,7 +444,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Abby Posner",
           "apple_music": "https://music.apple.com/us/artist/abby-posner/413930233",
@@ -495,7 +458,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -526,7 +488,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Jul!an and The Band",
           "apple_music": null,
@@ -548,7 +512,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -666,7 +629,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Jesika Von Rabbit",
           "apple_music": "https://music.apple.com/us/artist/jesika-von-rabbit/987976004",
@@ -678,7 +643,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -709,7 +673,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Tchotchke",
           "apple_music": "https://music.apple.com/us/artist/tchotchke/1597904288",
@@ -721,7 +687,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -818,7 +783,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Brad Byrd",
           "apple_music": "https://music.apple.com/us/artist/brad-byrd/1304439978",
@@ -830,7 +797,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1090,7 +1056,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Wicked",
           "apple_music": "https://music.apple.com/us/artist/wicked/607128136",
@@ -1112,7 +1080,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1262,7 +1229,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Isaiah Mitchell",
           "apple_music": "https://music.apple.com/us/artist/isaiah-mitchell/525930542",
@@ -1284,7 +1253,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1312,16 +1280,6 @@
           "spotify": "https://open.spotify.com/artist/1a4N2lwra7WGjwCDJS1Dkk",
           "confidence": 1.0,
           "matched": "Lotus",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Michael Wilbur",
-          "apple_music": "https://music.apple.com/us/artist/michael-wilbur/1300305454",
-          "spotify": "https://open.spotify.com/artist/4xa7ht9m5Uj0YhGWIm0K9n",
-          "confidence": 1.0,
-          "matched": "Michael Wilbur",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -1468,7 +1426,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Marie Dresselhuis",
           "apple_music": "https://music.apple.com/us/artist/marie-dresselhuis/1710044428",
@@ -1480,7 +1440,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1544,7 +1503,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Maggie Koerner",
           "apple_music": "https://music.apple.com/us/artist/maggie-koerner/480831917",
@@ -1556,7 +1517,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1587,7 +1547,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Kate Stephenson",
           "apple_music": "https://music.apple.com/us/artist/kate-stephenson/346386627",
@@ -1599,7 +1561,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1630,7 +1591,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Angry Samoans",
           "apple_music": "https://music.apple.com/us/artist/angry-samoans/151040728",
@@ -1652,7 +1615,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1859,7 +1821,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Will Evans",
           "apple_music": "https://music.apple.com/us/artist/will-evans/603262751",
@@ -1871,7 +1835,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1902,7 +1865,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Al Olender",
           "apple_music": "https://music.apple.com/us/artist/al-olender/1525790764",
@@ -1914,7 +1879,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1978,7 +1942,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Salami Rose Joe Lewis",
           "apple_music": null,
@@ -1990,7 +1956,6 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -2128,7 +2093,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Smidley",
           "apple_music": "https://music.apple.com/us/artist/smidley/1165519023",
@@ -2140,7 +2107,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -2171,7 +2137,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Sean Solomon",
           "apple_music": "https://music.apple.com/us/artist/sean-solomon/45393110",
@@ -2183,7 +2151,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -2239,13 +2206,13 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Tribal Seeds The Expendables",
-          "apple_music": null,
+          "name": "Tribal Seeds",
+          "apple_music": "https://music.apple.com/us/artist/tribal-seeds/58044236",
           "spotify": "https://open.spotify.com/artist/7jgZFR40bWjwOrRCOZFB02",
-          "confidence": 0.0,
-          "matched": null,
+          "confidence": 1.0,
+          "matched": "Tribal Seeds",
           "apple_label": null,
-          "spotify_label": "close match: Tribal Seeds",
+          "spotify_label": null,
           "spotify_source": "api"
         }
       ],
@@ -2291,7 +2258,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "VERA!",
           "apple_music": "https://music.apple.com/us/artist/vera/1230924894",
@@ -2313,7 +2282,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -2443,7 +2411,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Rosegarden Funeral Party",
           "apple_music": "https://music.apple.com/us/artist/rosegarden-funeral-party/1266038140",
@@ -2455,7 +2425,6 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -2509,26 +2478,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 60,
+      "music": 59,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 108,
-      "found": 93,
+      "unique_artists": 105,
+      "found": 92,
       "exact": 85,
       "close": 4,
-      "flagged": 4,
-      "not_found": 15
+      "flagged": 3,
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 108,
-      "linked": 90,
+      "unique_artists": 105,
+      "linked": 88,
       "venue": 0,
-      "api": 90,
+      "api": 88,
       "feed": 0,
-      "shows_with_link": 55
+      "shows_with_link": 54
     }
   }
 }

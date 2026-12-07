@@ -36,71 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 114,
+  "scraped_at": "2026-12-07",
+  "count": 112,
   "shows": [
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Outsiders",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/5Odrl8RJfCf0km0UaRI4cR",
-          "confidence": null,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "one hour prior",
-      "show_time": "1:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/the-outsiders/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/the-outsiders/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Outsiders",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/5Odrl8RJfCf0km0UaRI4cR",
-          "confidence": null,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "one hour prior",
-      "show_time": "6:30 pm",
-      "ticket_link": "https://www.stgpresents.org/events/the-outsiders/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/the-outsiders/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -3727,23 +3665,23 @@
       "music": 48,
       "comedy": 3,
       "film": 0,
-      "other": 63
+      "other": 61
     },
     "apple_music": {
-      "unique_artists": 67,
+      "unique_artists": 66,
       "found": 48,
       "exact": 42,
       "close": 1,
       "flagged": 5,
-      "not_found": 19
+      "not_found": 18
     },
     "spotify": {
-      "unique_artists": 67,
-      "linked": 50,
+      "unique_artists": 66,
+      "linked": 49,
       "venue": 0,
-      "api": 50,
+      "api": 49,
       "feed": 0,
-      "shows_with_link": 91
+      "shows_with_link": 89
     }
   }
 }

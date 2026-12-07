@@ -36,53 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-06",
-  "count": 30,
+  "scraped_at": "2026-12-07",
+  "count": 29,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Ripe",
-          "apple_music": "https://music.apple.com/us/artist/ripe/650012595",
-          "spotify": "https://open.spotify.com/artist/19lQ2rJLlP71FOKESiMNJT",
-          "confidence": 1.0,
-          "matched": "Ripe",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Super Greens",
-          "apple_music": "https://music.apple.com/us/artist/super-greens/1681350803",
-          "spotify": "https://open.spotify.com/artist/7luWDnBF3PsixWmY7yT1Gn",
-          "confidence": 1.0,
-          "matched": "Super Greens",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Play The Game Fall Tour 2026",
-      "presenters": [
-        "Goldenvoice Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-06",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424546786243",
-      "ticket_status": "on sale",
-      "event_page": "https://theregencyballroom.com/events/detail?event_id=1587666",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1223,26 +1179,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 30,
+      "music": 29,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 48,
-      "found": 44,
-      "exact": 44,
+      "unique_artists": 46,
+      "found": 42,
+      "exact": 42,
       "close": 0,
       "flagged": 0,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 48,
-      "linked": 44,
+      "unique_artists": 46,
+      "linked": 42,
       "venue": 0,
-      "api": 40,
+      "api": 38,
       "feed": 4,
-      "shows_with_link": 26
+      "shows_with_link": 25
     }
   }
 }
