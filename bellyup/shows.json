@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 122,
+  "scraped_at": "2026-12-08",
+  "count": 121,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "MACK GEIGER",
-          "apple_music": "https://music.apple.com/us/artist/mack-geiger/1793284156",
-          "spotify": "https://open.spotify.com/artist/1ylRveckaItA2kOhQh8rnQ",
-          "confidence": 1.0,
-          "matched": "Mack Geiger",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Colton Dawson",
-          "apple_music": "https://music.apple.com/us/artist/colton-dawson/1832533654",
-          "spotify": "https://open.spotify.com/artist/6JlJsYnStS2L1D06mgFHjg",
-          "confidence": 1.0,
-          "matched": "Colton Dawson",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "WHEN IT'S POURING 2026 TOUR",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-07",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/mack-geiger-when-belly-up-tickets/15018693?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "sold out",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4536,26 +4494,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 122,
+      "music": 121,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 168,
-      "found": 124,
-      "exact": 108,
+      "unique_artists": 166,
+      "found": 122,
+      "exact": 106,
       "close": 4,
       "flagged": 12,
       "not_found": 44
     },
     "spotify": {
-      "unique_artists": 168,
-      "linked": 130,
+      "unique_artists": 166,
+      "linked": 128,
       "venue": 0,
-      "api": 130,
+      "api": 128,
       "feed": 0,
-      "shows_with_link": 91
+      "shows_with_link": 90
     }
   }
 }

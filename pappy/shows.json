@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 59,
+  "scraped_at": "2026-12-08",
+  "count": 61,
   "shows": [
     {
       "event_type": "music",
@@ -1637,6 +1637,39 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Whitey Morgan & the 78s",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.7,
+          "matched": null,
+          "apple_label": "no confident match (closest: Whitey Morgan and the 78's @ 70%)",
+          "spotify_label": "no confident match (closest: Whitey Morgan and the 78's @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Pappy & Harriet's Presents:"
+      ],
+      "set_format": null,
+      "date": "2027-02-21",
+      "doors": "5:30 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/whitey-morgan-the-78s-pappy-harriets-tickets/15088283?theme=PappyandHarriets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketweb.com/event/whitey-morgan-the-78s-pappy-harriets-tickets/15088283?theme=PappyandHarriets",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Hot 8 Brass Band",
           "apple_music": "https://music.apple.com/us/artist/hot-8-brass-band/258903175",
           "spotify": "https://open.spotify.com/artist/1lvVzEkQ4u72rrZ7bNUkcD",
@@ -1691,7 +1724,7 @@
       "doors": "8:30 pm",
       "show_time": "9:30 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-budos-band-pappy-harriets-tickets/15067793?theme=PappyandHarriets",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://www.ticketweb.com/event/the-budos-band-pappy-harriets-tickets/15067793?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
@@ -2206,6 +2239,39 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Grateful Shred",
+          "apple_music": "https://music.apple.com/us/artist/grateful-shred/1454461227",
+          "spotify": "https://open.spotify.com/artist/44G9mngUyQol4lNhoPIamb",
+          "confidence": 1.0,
+          "matched": "Grateful Shred",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Pappy & Harriet's Presents:"
+      ],
+      "set_format": null,
+      "date": "2027-03-27",
+      "doors": "5:30 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/grateful-shred-pappy-harriets-tickets/15080603?theme=PappyandHarriets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketweb.com/event/grateful-shred-pappy-harriets-tickets/15080603?theme=PappyandHarriets",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Tribal Seeds",
           "apple_music": "https://music.apple.com/us/artist/tribal-seeds/58044236",
           "spotify": "https://open.spotify.com/artist/7jgZFR40bWjwOrRCOZFB02",
@@ -2478,26 +2544,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 59,
+      "music": 61,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 105,
-      "found": 92,
-      "exact": 85,
+      "unique_artists": 107,
+      "found": 93,
+      "exact": 86,
       "close": 4,
       "flagged": 3,
-      "not_found": 13
+      "not_found": 14
     },
     "spotify": {
-      "unique_artists": 105,
-      "linked": 88,
+      "unique_artists": 107,
+      "linked": 89,
       "venue": 0,
-      "api": 88,
+      "api": 89,
       "feed": 0,
-      "shows_with_link": 54
+      "shows_with_link": 55
     }
   }
 }

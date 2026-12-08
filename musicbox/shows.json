@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 36,
+  "scraped_at": "2026-12-08",
+  "count": 35,
   "shows": [
     {
       "event_type": "music",
@@ -73,7 +73,7 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-womack-sisters-the-emkays-music-box-tickets/14280444?REFID=bupwebsite",
-      "ticket_status": "sold out",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -1274,72 +1274,30 @@
       "age_rating": null,
       "note": null,
       "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Hazlett",
-          "apple_music": "https://music.apple.com/us/artist/hazlett/274443511",
-          "spotify": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH",
-          "confidence": 1.0,
-          "matched": "Hazlett",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Hunter Metts",
-          "apple_music": "https://music.apple.com/us/artist/hunter-metts/1455284216",
-          "spotify": "https://open.spotify.com/artist/1nQp0Yk9yxk2PJsXOtMR14",
-          "confidence": 1.0,
-          "matched": "Hunter Metts",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "The Comeback Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-06-04",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/hazlett-the-comeback-music-box-tickets/14348784?REFID=bupwebsite",
-      "ticket_status": "sold out",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 34,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 51,
-      "found": 43,
-      "exact": 37,
+      "unique_artists": 49,
+      "found": 41,
+      "exact": 35,
       "close": 0,
       "flagged": 6,
       "not_found": 8
     },
     "spotify": {
-      "unique_artists": 51,
-      "linked": 42,
+      "unique_artists": 49,
+      "linked": 40,
       "venue": 0,
-      "api": 42,
+      "api": 40,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 31
     }
   }
 }

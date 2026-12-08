@@ -36,9 +36,61 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 5,
+  "scraped_at": "2026-12-08",
+  "count": 6,
   "shows": [
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Tove Lo",
+          "apple_music": "https://music.apple.com/us/artist/tove-lo/570136838",
+          "spotify": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK",
+          "confidence": 1.0,
+          "matched": "Tove Lo",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Cobrah",
+          "apple_music": "https://music.apple.com/us/artist/cobrah/1441162293",
+          "spotify": "https://open.spotify.com/artist/1AHswQqsDNmu1xaE8KpBne",
+          "confidence": 1.0,
+          "matched": "Cobrah",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        },
+        {
+          "name": "Coco & Clair Clair",
+          "apple_music": "https://music.apple.com/us/artist/coco-clair-clair/1314781132",
+          "spotify": "https://open.spotify.com/artist/5FkMS3KgG0cjiRm250NFTJ",
+          "confidence": 1.0,
+          "matched": "Coco & Clair Clair",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "ESTRUS TOUR",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-15",
+      "doors": "5:30 pm",
+      "show_time": "6:30 pm",
+      "ticket_link": "https://www.ticketmaster.com/tove-lo-estrus-tour-berkeley-california-04-15-2027/event/1C006583D865276C?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": "on sale",
+      "event_page": "https://thegreekberkeley.com/events/tove-lo-270415",
+      "room": null,
+      "age_rating": "all ages",
+      "note": null,
+      "description": "Few artists have redefined the emotional possibilities of modern pop as completely as Tove Lo. Emerging from Stockholm with a diaristic style and a defiant openness around sex, addiction, and vulnerability, she quickly became both a pop outlier and a generational touchstone, earning global hits, critical acclaim, and a devoted audience drawn to her unfiltered perspective. Beyond her own catalog, she has shaped the sound of contemporary pop as a sought-after songwriter, bringing that same emotional complexity to artists across the pop spectrum. Here is a singular artist who has never flinched from the uncomfortable, and who has continually evolved her sound to match the emotional stakes of her writing. After years of locating truth somewhere between hedonism and vulnerability, her sixth album ESTRUS (meaning female mammal in heat, of course) dives into an even deeper, uncharted level of honesty. It is a record full of thrashy emo chic rooted in instinct that feels like both a reinventio"
+    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -240,26 +292,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 5,
+      "music": 6,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 9,
-      "found": 8,
-      "exact": 7,
+      "unique_artists": 12,
+      "found": 11,
+      "exact": 10,
       "close": 0,
       "flagged": 1,
       "not_found": 1
     },
     "spotify": {
-      "unique_artists": 9,
-      "linked": 9,
-      "venue": 6,
+      "unique_artists": 12,
+      "linked": 12,
+      "venue": 9,
       "api": 3,
       "feed": 0,
-      "shows_with_link": 5
+      "shows_with_link": 6
     }
   }
 }

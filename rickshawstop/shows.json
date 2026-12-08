@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 49,
+  "scraped_at": "2026-12-08",
+  "count": 51,
   "shows": [
     {
       "event_type": "music",
@@ -469,8 +469,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Tony Jay",
+          "apple_music": "https://music.apple.com/us/artist/tony-jay/1269253206",
+          "spotify": "https://open.spotify.com/artist/5qQpn0ZokyamZjyKtkKUYD",
+          "confidence": 1.0,
+          "matched": "Tony Jay",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Popscene + Rickshaw Stop co-present"
@@ -936,6 +947,37 @@
       "ticket_link": "https://wl.seetickets.us/event/heated-rivalry-dance-party-return-to-the-cottage/711479",
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/heated-rivalry-dance-party-return-to-the-cottage/711479",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "MILDRED",
+          "apple_music": "https://music.apple.com/us/artist/mildred/1759776904",
+          "spotify": "https://open.spotify.com/artist/3yKgN8NhQcYDi6CXDSYKM0",
+          "confidence": 1.0,
+          "matched": "mildred",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-18",
+      "doors": "7:00 pm",
+      "show_time": "7:45 pm",
+      "ticket_link": "https://wl.seetickets.us/event/mildred/712595",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/mildred/712595",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1566,6 +1608,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "ABSOLUTELY",
+          "apple_music": "https://music.apple.com/us/artist/absolutely/1690413236",
+          "spotify": "https://open.spotify.com/artist/4ellgkPyhbJetngXmHX5Zh",
+          "confidence": 1.0,
+          "matched": "Absolutely",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-30",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/absolutely/713652",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/absolutely/713652",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "PISS",
           "apple_music": "https://music.apple.com/us/artist/piss/6796357519",
           "spotify": "https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf",
@@ -1719,26 +1792,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 61,
-      "found": 49,
-      "exact": 48,
+      "unique_artists": 64,
+      "found": 52,
+      "exact": 51,
       "close": 0,
       "flagged": 1,
       "not_found": 12
     },
     "spotify": {
-      "unique_artists": 61,
-      "linked": 50,
+      "unique_artists": 64,
+      "linked": 53,
       "venue": 0,
-      "api": 50,
+      "api": 53,
       "feed": 0,
-      "shows_with_link": 40
+      "shows_with_link": 42
     }
   }
 }

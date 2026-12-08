@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 49,
+  "scraped_at": "2026-12-08",
+  "count": 51,
   "shows": [
     {
       "event_type": "music",
@@ -619,6 +619,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Life During Wartime",
+          "apple_music": "https://music.apple.com/us/artist/life-during-wartime/1573648017",
+          "spotify": "https://open.spotify.com/artist/3uiXOXKvFtX60xoijdwduJ",
+          "confidence": 1.0,
+          "matched": "Life During Wartime",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Talking Heads Experience",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-30",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/31777798",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "galdive & rum.gold",
           "apple_music": null,
           "spotify": "https://open.spotify.com/artist/0aMrhUHnOzfiPcMc2PGiaT",
@@ -1157,6 +1188,37 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/42812493",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Rhododendron",
+          "apple_music": "https://music.apple.com/us/artist/rhododendron/1493053853",
+          "spotify": "https://open.spotify.com/artist/576wY2HLrzkNb4faMfAASt",
+          "confidence": 1.0,
+          "matched": "Rhododendron",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-19",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/90650549",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1779,26 +1841,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 69,
-      "found": 54,
-      "exact": 51,
+      "unique_artists": 71,
+      "found": 56,
+      "exact": 53,
       "close": 1,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 69,
-      "linked": 57,
+      "unique_artists": 71,
+      "linked": 59,
       "venue": 0,
-      "api": 57,
+      "api": 59,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 44
     }
   }
 }

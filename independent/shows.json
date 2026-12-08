@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 96,
+  "scraped_at": "2026-12-08",
+  "count": 97,
   "shows": [
     {
       "event_type": "music",
@@ -2261,6 +2261,48 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "strongboi",
+          "apple_music": "https://music.apple.com/us/artist/strongboi/1502458898",
+          "spotify": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i",
+          "confidence": 1.0,
+          "matched": "strongboi",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Salami Rose Joe Louis",
+          "apple_music": "https://music.apple.com/us/artist/salami-rose-joe-louis/1055288813",
+          "spotify": "https://open.spotify.com/artist/6EHS9kZ9PpeXaJ4wZO3FSX",
+          "confidence": 1.0,
+          "matched": "Salami Rose Joe Louis",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-09",
+      "doors": "7:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/strongboi-san-francisco-california-03-09-2027/event/1C00652FE40F6173?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/strongboi/",
+      "room": null,
+      "age_rating": null,
+      "note": "MOVED TO CASTRO THEATRE",
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Temper City",
           "apple_music": "https://music.apple.com/us/artist/temper-city/1872869285",
           "spotify": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz",
@@ -2298,48 +2340,6 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "strongboi",
-          "apple_music": "https://music.apple.com/us/artist/strongboi/1502458898",
-          "spotify": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i",
-          "confidence": 1.0,
-          "matched": "strongboi",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Salami Rose Joe Louis",
-          "apple_music": "https://music.apple.com/us/artist/salami-rose-joe-louis/1055288813",
-          "spotify": "https://open.spotify.com/artist/6EHS9kZ9PpeXaJ4wZO3FSX",
-          "confidence": 1.0,
-          "matched": "Salami Rose Joe Louis",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-03-09",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/strongboi-san-francisco-california-03-09-2027/event/1C00652FE40F6173?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/strongboi/",
-      "room": null,
-      "age_rating": null,
-      "note": "MOVED TO CASTRO THEATRE",
       "description": null
     },
     {
@@ -2576,6 +2576,37 @@
       "ticket_link": "https://www.ticketweb.com/event/electric-feels-the-independent-tickets/15080803?pl=independentsf&REFID=clientsitewp",
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/electric-feels-5/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Bayaan",
+          "apple_music": "https://music.apple.com/us/artist/bayaan/1450934782",
+          "spotify": "https://open.spotify.com/artist/3atMq790wQ7IqjeSO0HFeP",
+          "confidence": 1.0,
+          "matched": "Bayaan",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "The Safar Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-23",
+      "doors": "7:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/bayaan-the-independent-tickets/15086893?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/bayaan/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -3146,7 +3177,7 @@
       "date": "2027-05-07",
       "doors": "8:30 pm",
       "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/racing-mount-pleasant-the-independent-tickets/14447544?pl=independentsf&REFID=clientsitewp",
+      "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/racing-mount-pleasant/",
       "room": null,
@@ -3374,7 +3405,7 @@
       "date": "2027-05-21",
       "doors": "8:00 pm",
       "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/madra-salach-the-independent-tickets/14445664?pl=independentsf&REFID=clientsitewp",
+      "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/madra-salach/",
       "room": null,
@@ -3555,26 +3586,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 96,
+      "music": 97,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 132,
-      "found": 118,
-      "exact": 109,
+      "unique_artists": 133,
+      "found": 119,
+      "exact": 110,
       "close": 3,
       "flagged": 6,
       "not_found": 14
     },
     "spotify": {
-      "unique_artists": 132,
-      "linked": 118,
-      "venue": 87,
+      "unique_artists": 133,
+      "linked": 119,
+      "venue": 88,
       "api": 31,
       "feed": 0,
-      "shows_with_link": 92
+      "shows_with_link": 93
     }
   }
 }

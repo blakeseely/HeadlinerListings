@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 95,
+  "scraped_at": "2026-12-08",
+  "count": 94,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Strawberry Guy",
-          "apple_music": "https://music.apple.com/us/artist/strawberry-guy/1369292981",
-          "spotify": "https://open.spotify.com/artist/1AbJ2cmwK400LSvdvBL5Jc",
-          "confidence": 1.0,
-          "matched": "Strawberry Guy",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Jean-Luc Eldenwood",
-          "apple_music": "https://music.apple.com/us/artist/jean-luc-eldenwood/1533619707",
-          "spotify": "https://open.spotify.com/artist/5OHCzRfrXnUhOFtXwcTvLh",
-          "confidence": 1.0,
-          "matched": "Jean-Luc Eldenwood",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-07",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/strawberry-guy/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/strawberry-guy/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -3150,26 +3108,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 71,
+      "music": 70,
       "comedy": 17,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 87,
-      "found": 73,
-      "exact": 63,
+      "unique_artists": 85,
+      "found": 71,
+      "exact": 61,
       "close": 3,
       "flagged": 7,
       "not_found": 14
     },
     "spotify": {
-      "unique_artists": 87,
-      "linked": 69,
+      "unique_artists": 85,
+      "linked": 67,
       "venue": 0,
-      "api": 69,
+      "api": 67,
       "feed": 0,
-      "shows_with_link": 70
+      "shows_with_link": 69
     }
   }
 }

@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
+  "scraped_at": "2026-12-08",
   "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Angine de Poitrine",
-          "apple_music": "https://music.apple.com/us/artist/angine-de-poitrine/1750092191",
-          "spotify": "https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2",
-          "confidence": 1.0,
-          "matched": "Angine de Poitrine",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "zouz",
-          "apple_music": "https://music.apple.com/us/artist/zouz/1447260841",
-          "spotify": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi",
-          "confidence": 1.0,
-          "matched": "zouz",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-07",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": "sold out",
-      "event_page": "https://thecastro.com/events/angine-de-poitrine-261207",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ’n’ roll"
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -1252,6 +1210,37 @@
       "needs_review": true,
       "headline_artists": [
         {
+          "name": "David Kushner",
+          "apple_music": "https://music.apple.com/us/artist/david-kushner/1529375597",
+          "spotify": "https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY",
+          "confidence": 1.0,
+          "matched": "David Kushner",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-19",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/david-kushner-world-tour-san-francisco-california-03-19-2027/event/1C00657E184A6E3A?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": null,
+      "event_page": "https://thecastro.com/events/david-kushner-270319",
+      "room": null,
+      "age_rating": null,
+      "note": "David Kushner World Tour",
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
           "name": "Aaron Chen",
           "apple_music": "https://music.apple.com/us/artist/aaron-chen/1505352688",
           "spotify": "https://open.spotify.com/artist/5NVB2ZkfXcs8EZhARFUeSM",
@@ -1807,17 +1796,17 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 63,
-      "found": 59,
-      "exact": 55,
+      "unique_artists": 62,
+      "found": 58,
+      "exact": 54,
       "close": 1,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 63,
-      "linked": 58,
-      "venue": 49,
+      "unique_artists": 62,
+      "linked": 57,
+      "venue": 48,
       "api": 9,
       "feed": 0,
       "shows_with_link": 46

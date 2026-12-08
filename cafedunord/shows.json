@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 45,
+  "scraped_at": "2026-12-08",
+  "count": 47,
   "shows": [
     {
       "event_type": "music",
@@ -120,7 +120,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/why-with-kitty-ray-swedish-american-hall-tickets/15003283?pl=cafedunord&REFID=clientsitewp",
-      "ticket_status": "sold out",
+      "ticket_status": null,
       "event_page": "https://cafedunord.com/shows/2026-12-08-why",
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
@@ -704,6 +704,39 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Destroyer",
+          "apple_music": "https://music.apple.com/us/artist/destroyer/5455211",
+          "spotify": "https://open.spotify.com/artist/22ojy4H4ZVpowC4lRRC8In",
+          "confidence": 1.0,
+          "matched": "Destroyer",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Noise Pop Festival 2027 presents"
+      ],
+      "set_format": null,
+      "date": "2027-02-21",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/destroyer-solo-swedish-american-hall-tickets/15081903?pl=cdn&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-02-21-destroyer",
+      "room": "Swedish American Hall (upstairs)",
+      "age_rating": null,
+      "note": null,
+      "description": "Destroyer (solo) show Indie mainstay Destroyer returns with Dan Bejar dancing with the world instead of fighting it. Expect the unforgettable Dan on display with sharpest lyrics wrapped in a night of grooves and tension you won't want to miss."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Cut Worms",
           "apple_music": "https://music.apple.com/us/artist/cut-worms/1108168205",
           "spotify": "https://open.spotify.com/artist/2upjmNmngAXZcra9dQRR2l",
@@ -863,6 +896,39 @@
       "age_rating": null,
       "note": null,
       "description": "Shannon and Spence Koehler are men of The West. Californians through and through, the brothers know that the Golden State encompasses two halves; abundance and pain. Fruit and fire. Their latest sound flaunts that dichotomy. It’s what they describe as “If Ennio Morricone and T…"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Jason Lytle",
+          "apple_music": "https://music.apple.com/us/artist/jason-lytle/6655239",
+          "spotify": "https://open.spotify.com/artist/2BqjUvq3HLFWNi1buGVxem",
+          "confidence": 1.0,
+          "matched": "Jason Lytle",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Noise Pop Festival 2027 presents"
+      ],
+      "set_format": null,
+      "date": "2027-02-28",
+      "doors": "5:30 pm",
+      "show_time": "6:30 pm",
+      "ticket_link": "https://www.ticketweb.com/event/jason-lytle-the-sophtware-slump-swedish-american-hall-tickets/15091103?pl=cdn&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-02-28-jason-lytle",
+      "room": "Swedish American Hall (upstairs)",
+      "age_rating": null,
+      "note": null,
+      "description": "Jason Lytle of Grandaddy brings cinematic indie buzzing with analog warmth by performing The Sophtware Slump on a wooden piano"
     },
     {
       "event_type": "music",
@@ -1713,26 +1779,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 45,
+      "music": 47,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 61,
-      "found": 59,
-      "exact": 56,
+      "unique_artists": 63,
+      "found": 61,
+      "exact": 58,
       "close": 1,
       "flagged": 2,
       "not_found": 2
     },
     "spotify": {
-      "unique_artists": 61,
-      "linked": 58,
+      "unique_artists": 63,
+      "linked": 60,
       "venue": 0,
-      "api": 58,
+      "api": 60,
       "feed": 0,
-      "shows_with_link": 43
+      "shows_with_link": 45
     }
   }
 }

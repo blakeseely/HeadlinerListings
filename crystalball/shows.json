@@ -36,62 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 54,
+  "scraped_at": "2026-12-08",
+  "count": 53,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Cannons",
-          "apple_music": "https://music.apple.com/us/artist/cannons/65568551",
-          "spotify": "https://open.spotify.com/artist/7FtCyCJCJaxabYO7Uyda5B",
-          "confidence": 1.0,
-          "matched": "Cannons",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Night Heron",
-          "apple_music": "https://music.apple.com/us/artist/night-heron/1593050719",
-          "spotify": "https://open.spotify.com/artist/1eRzhvy0hcneys0HxjSNlF",
-          "confidence": 1.0,
-          "matched": "Night Heron",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "\"December to Remember\"",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: A Day to Remember @ 70%)",
-          "spotify_label": "no confident match (closest: December Joy @ 59%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "94/7FM KNRK presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-07",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/97361034/december-to-remembercannons-portland-mcmenamins-crystal-ballroom",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/279127-cannons/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "Los Angeles-based trio Cannons, comprises Michelle Joy (vocals), Ryan Clapham (lead guitar), and Paul Davis (drums, keys), have established themselves as one of electro-pop’s most compelling modern acts. Through their seamless blend of hypnotic synth-craft, atmospheric production, and evocative lyricism, the group has amassed over 1.4 billion global streams, a performance on Jimmy Kimmel Live!, major festival slots, and sold-out headline shows under their belt. With all this success it would be reasonable to take their foot off the gas but Cannons is ready to take the next step in their musical journey with their entrancing fifth album, Everything Glows . Everything Glows radiates a strong senseof camaraderie between the band, who bear witness to one another through travails and triumphs and highs and lows of the past few years. The record’s 11 songs navigate heartbreak and codependence, brokenness and, ultimately, liberation, spotlighting a group that found new ways to move forward and absolute excitement in both the process and its results. Everything Glows is Cannons, cutting itself free."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -420,7 +367,7 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and a few THC products for those experimenting with ‘California sobriety.’ Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Live Music Camp Crush * 2-4pm Matt Mitchell’s Band * 4-6pm"
+      "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and a few THC products for those experimenting with ‘California sobriety.’ Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Board games Live music Camp Crush * 2-4pm Matt Mitchell Music Co. * 4-6pm"
     },
     {
       "event_type": "music",
@@ -570,7 +517,9 @@
       "support_artists": [],
       "multi_artist": false,
       "show_title": "The Neil Diamond Tribute",
-      "presenters": [],
+      "presenters": [
+        "McMenamins Presents"
+      ],
       "set_format": null,
       "date": "2027-01-23",
       "doors": "6:30 pm",
@@ -1988,26 +1937,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 54,
+      "music": 53,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 70,
-      "found": 48,
-      "exact": 46,
+      "unique_artists": 68,
+      "found": 46,
+      "exact": 44,
       "close": 2,
       "flagged": 0,
       "not_found": 22
     },
     "spotify": {
-      "unique_artists": 70,
-      "linked": 50,
+      "unique_artists": 68,
+      "linked": 48,
       "venue": 0,
-      "api": 50,
+      "api": 48,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 41
     }
   }
 }

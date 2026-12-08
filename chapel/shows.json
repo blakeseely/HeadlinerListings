@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
+  "scraped_at": "2026-12-08",
   "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Buck Meek",
-          "apple_music": "https://music.apple.com/us/artist/buck-meek/945437033",
-          "spotify": "https://open.spotify.com/artist/4mYY0UqYdvgdz60psupYBR",
-          "confidence": 1.0,
-          "matched": "Buck Meek",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kisser",
-          "apple_music": "https://music.apple.com/us/artist/kisser/308589160",
-          "spotify": "https://open.spotify.com/artist/7oSTBGTdRpwnvPLEOFB9bQ",
-          "confidence": 1.0,
-          "matched": "Kisser",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-07",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/buck-meek/681148?afflky=TheChapel",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/buck-meek/681148?afflky=TheChapel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -336,8 +294,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Kelly McFarling",
+          "apple_music": "https://music.apple.com/us/artist/kelly-mcfarling/393444541",
+          "spotify": "https://open.spotify.com/artist/7dBCtHnpE9LRrRftcPRbJr",
+          "confidence": 1.0,
+          "matched": "Kelly McFarling",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -1127,6 +1096,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Brainstory and Pearl & The Oysters",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/7ovvjgqrTeuMxbzIykUqDs",
+          "confidence": 0.455,
+          "matched": null,
+          "apple_label": "no confident match (closest: Brainstory @ 46%)",
+          "spotify_label": "close match: Pearl & The Oysters",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-26",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Horse Vision",
           "apple_music": "https://music.apple.com/us/artist/horse-vision/1711270490",
           "spotify": "https://open.spotify.com/artist/28gAkTGnjn8QZllb4EU4OM",
@@ -1754,11 +1754,11 @@
     },
     "apple_music": {
       "unique_artists": 67,
-      "found": 54,
-      "exact": 47,
+      "found": 53,
+      "exact": 46,
       "close": 4,
       "flagged": 3,
-      "not_found": 13
+      "not_found": 14
     },
     "spotify": {
       "unique_artists": 67,

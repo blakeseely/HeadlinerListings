@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-07",
-  "count": 30,
+  "scraped_at": "2026-12-08",
+  "count": 32,
   "shows": [
     {
       "event_type": "music",
@@ -555,6 +555,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "David Kushner",
+          "apple_music": "https://music.apple.com/us/artist/david-kushner/1529375597",
+          "spotify": "https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY",
+          "confidence": 1.0,
+          "matched": "David Kushner",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "World Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-24",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.axs.com/events/1729173/david-kushner-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1729173",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Wheeler Walker Jr",
           "apple_music": "https://music.apple.com/us/artist/wheeler-walker-jr/1031980513",
           "spotify": "https://open.spotify.com/artist/6PjV05LlULv9XmFu7HeAia",
@@ -950,6 +981,48 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Panchiko",
+          "apple_music": "https://music.apple.com/us/artist/panchiko/1500025754",
+          "spotify": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O",
+          "confidence": 1.0,
+          "matched": "Panchiko",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Korea Girl",
+          "apple_music": "https://music.apple.com/us/artist/korea-girl/6750760",
+          "spotify": "https://open.spotify.com/artist/1Z5bekaSxinwyB2pxG6pks",
+          "confidence": 1.0,
+          "matched": "Korea Girl",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-09",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.axs.com/events/1734300/panchiko-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1734300",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Silversun Pickups",
           "apple_music": "https://music.apple.com/us/artist/silversun-pickups/74752665",
           "spotify": "https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h",
@@ -1220,26 +1293,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 30,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 49,
-      "found": 45,
-      "exact": 42,
+      "unique_artists": 50,
+      "found": 46,
+      "exact": 43,
       "close": 0,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 49,
-      "linked": 45,
+      "unique_artists": 50,
+      "linked": 46,
       "venue": 0,
-      "api": 45,
+      "api": 46,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 30
     }
   }
 }
