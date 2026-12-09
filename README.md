@@ -5,9 +5,15 @@ first. Every file is regenerated nightly by the headliners pipeline
 (`~/.hermes/projects/headliners`) from each venue's scraped calendar.
 The venue list grows over time — **trust `manifest.json`** for the live venue list and counts.
 
-**Current schema: `7`.** Every venue file carries a `schema` integer
+**Current schema: `8`.** Every venue file carries a `schema` integer
 (incremented on any shape/contract change) and a `field_hints` map. Gate
 your parsing on `schema`, and on `field_hints` for per-field semantics.
+`7`→`8`: **added `artist_bio`** — the MAIN artist's own description as
+published on the venue's site (nullable free string, ≤2000 chars; show
+records are 19 keys now). `description` stays the SHOW's own blurb; where
+a venue's page text is really the artist bio (bgc, foxoakland, greek,
+brickandmortar, frost, regency, paramount, moore, neptune) it now lives in
+`artist_bio` and `description` is null there.
 `6`→`7`: **added `address`** — the venue's street address, confirmed once
 when the venue was added and stable forever (top-level, 14 keys now).
 `5`→`6`: **`multi_artist` is now derived centrally at build** —
@@ -49,13 +55,13 @@ manifest.json          venues: venue_id, file, city, metro, address, lat, lon,
 | `venue` / `venue_id` / `venue_url` / `source_url` | string | identity. The six Belly Up Presents San Diego venues intentionally share `venue_url: https://bellyup.com` (group calendar) |
 | `city` / `metro` / `neighborhood` | string \| null | geo tags; `metro` is one market value ("San Francisco" / "San Diego" / "Los Angeles" / "Portland" / "Seattle") |
 | `address` | string \| null | **the venue's street address** — confirmed once when the venue was added; stable forever (safe to cache). `null` = not yet set |
-| `schema` | int | **7** — the contract version this file speaks |
+| `schema` | int | **8** — the contract version this file speaks |
 | `field_hints` | object | per-field controlled-vs-raw contract (below) |
 | `scraped_at` | date | **the date the venue site was actually fetched** (not the build date; falls back to build date only when no capture metadata exists) |
 | `count` | int | `len(shows)` |
 | `shows` | array | sorted ascending by date; no duplicates within a file |
 
-## Venue file: show record (18 keys, every show)
+## Venue file: show record (19 keys, every show)
 | field | hint | vocabulary |
 |---|---|---|
 | `event_type` | **controlled** | `music` \| `comedy` \| `film` \| `other` \| null |
@@ -72,7 +78,8 @@ manifest.json          venues: venue_id, file, city, metro, address, lat, lon,
 | `event_page` | string \| null | the venue's own page for this event; **null** for calendar placeholder rows (a promoter listing with no detail page — e.g. bellyup "Private Event"). Never dereference without a null check. |
 | `room` | free string \| null | multi-room venues |
 | `age_rating` | **free string** \| null | the venue's own text, verbatim (15+ spellings of the same concept exist: `all ages` / `All Ages` / `All ages` / `5 and Over` …) — normalize client-side if you need a fixed set |
-| `note` / `description` | free string \| null | |
+| `note` / `description` | free string \| null | `description` = the show's own blurb, verbatim |
+| `artist_bio` | free string \| null | **the MAIN artist's own description** from the venue's site (≤2000 chars); null when the site doesn't publish one. Distinct from `description` — don't coalesce the two |
 
 ## Artist record (8 keys, **always all present** — one shape)
 | field | hint | meaning |
@@ -112,11 +119,11 @@ manifest.json          venues: venue_id, file, city, metro, address, lat, lon,
   current; a show with no date is kept. `stats` is always recomputed from
   the shows actually in the file, so `stats.*` never counts artists that a
   client cannot see.
-- **Free strings stay raw.** `description`/`note` keep the venue's own
-  wording (including its interior punctuation style); we only strip
-  capture artifacts (trailing whitespace, stray nbsp) and `description` is
-  hard-capped at 1000–1600 chars per venue (mid-word tails are intentional —
-  don't treat them as truncation bugs).
+- **Free strings stay raw.** `description`/`note`/`artist_bio` keep the venue's
+  own wording (including its interior punctuation style); we only strip
+  capture artifacts (trailing whitespace, stray nbsp); `description` is
+  hard-capped at 1000–1600 chars per venue and `artist_bio` at 2000 centrally
+  (mid-word tails are intentional — don't treat them as truncation bugs).
 - **Controlled vs raw.** The `field_hints` map says which fields are
   controlled (safe to `switch` on) and which are raw venue strings
   (normalize client-side). The manifest's `value_domains` lists the controlled
@@ -178,3 +185,11 @@ a per-file `value_domains`; these are the union):
   site footer/contact or the geocoding source). Stamped from the registry
   at build; stable forever. Feed files are now 14 keys (was 13). Also
   exposed in `manifest.json` as `venues[].address`.
+- **8** (2026-12-09) — **added `artist_bio`** (show record): the main
+  artist's own description, as published on the venue's site, null when the
+  site has none. Kept SEPARATE from `description` (the show's own blurb):
+  venues whose page text was really an artist bio had its `description`
+  value MOVED to `artist_bio` (bgc, foxoakland, greek, brickandmortar,
+  frost) and the rest of the fleet fills it from fresh sources (regency,
+  paramount, moore, neptune). Show records 19 keys (was 18); `field_hints`
+  27 keys (was 26); top level stays 14 keys.
