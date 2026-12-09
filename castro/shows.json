@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 50,
+  "scraped_at": "2026-12-09",
+  "count": 51,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Frost Children",
-          "apple_music": "https://music.apple.com/us/artist/frost-children/1505504789",
-          "spotify": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag",
-          "confidence": 1.0,
-          "matched": "Frost Children",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kuru",
-          "apple_music": "https://music.apple.com/us/artist/kuru/1548508786",
-          "spotify": "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu",
-          "confidence": 1.0,
-          "matched": "kuru",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-08",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": "sold out",
-      "event_page": "https://thecastro.com/events/frost-children-261208",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": "This event is"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1303,6 +1261,48 @@
       "needs_review": true,
       "headline_artists": [
         {
+          "name": "This Is Lorelei",
+          "apple_music": "https://music.apple.com/us/artist/this-is-lorelei/1249727049",
+          "spotify": "https://open.spotify.com/artist/0GmYGGZZIU8vHbI0bAXZun",
+          "confidence": 1.0,
+          "matched": "This Is Lorelei",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Greg Freeman",
+          "apple_music": "https://music.apple.com/us/artist/greg-freeman/1607783391",
+          "spotify": "https://open.spotify.com/artist/7naOvlP3zuvwVn7hiSeGwJ",
+          "confidence": 1.0,
+          "matched": "Greg Freeman",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-30",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/this-is-lorelei-san-francisco-california-03-30-2027/event/1C00656549293290?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": null,
+      "event_page": "https://thecastro.com/events/this-is-lorelei-270330",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
           "name": "Boy Throb",
           "apple_music": "https://music.apple.com/us/artist/boy-throb/1858762551",
           "spotify": "https://open.spotify.com/artist/1bHaCRcLdMLvc9yLWqZhOK",
@@ -1327,6 +1327,37 @@
       "room": null,
       "age_rating": null,
       "note": "Boy Throb's Real Tour",
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
+          "name": "Guster",
+          "apple_music": "https://music.apple.com/us/artist/guster/148727",
+          "spotify": "https://open.spotify.com/artist/34XlPCFfB4vT7P1ekWq9Jc",
+          "confidence": 1.0,
+          "matched": "Guster",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-07",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/guster-san-francisco-california-04-07-2027/event/1C00657E1CE8777C?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": null,
+      "event_page": "https://thecastro.com/events/guster-270407",
+      "room": null,
+      "age_rating": null,
+      "note": null,
       "description": null
     },
     {
@@ -1790,26 +1821,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 62,
-      "found": 58,
-      "exact": 54,
+      "unique_artists": 63,
+      "found": 59,
+      "exact": 55,
       "close": 1,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 62,
-      "linked": 57,
-      "venue": 48,
+      "unique_artists": 63,
+      "linked": 58,
+      "venue": 49,
       "api": 9,
       "feed": 0,
-      "shows_with_link": 46
+      "shows_with_link": 47
     }
   }
 }

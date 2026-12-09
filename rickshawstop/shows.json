@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 51,
+  "scraped_at": "2026-12-09",
+  "count": 53,
   "shows": [
     {
       "event_type": "music",
@@ -699,6 +699,37 @@
       "ticket_link": "https://wl.seetickets.us/event/mount-saint-elias-magilo/713250",
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/mount-saint-elias-magilo/713250",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "CHRISTINA'S TRIP",
+          "apple_music": "https://music.apple.com/us/artist/christinas-trip/1730053554",
+          "spotify": "https://open.spotify.com/artist/4mx0tfDusPqlxSuWQnXVf3",
+          "confidence": 1.0,
+          "matched": "Christina's Trip",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-27",
+      "doors": "8:00 pm",
+      "show_time": "8:45 pm",
+      "ticket_link": "https://wl.seetickets.us/event/christinas-trip/713888",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/christinas-trip/713888",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1453,6 +1484,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "BACKROOMS RAVE",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: backfromparadise @ 67%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-03",
+      "doors": "9:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.eventbrite.com/e/backrooms-rave-san-francisco-tickets-2006099588873",
+      "ticket_status": "on sale",
+      "event_page": "https://www.eventbrite.com/e/backrooms-rave-san-francisco-tickets-2006099588873",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "ASH",
           "apple_music": "https://music.apple.com/us/artist/ash/721451",
           "spotify": null,
@@ -1792,26 +1854,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 53,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 52,
-      "exact": 51,
+      "unique_artists": 66,
+      "found": 53,
+      "exact": 52,
       "close": 0,
       "flagged": 1,
-      "not_found": 12
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 53,
+      "unique_artists": 66,
+      "linked": 54,
       "venue": 0,
-      "api": 53,
+      "api": 54,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 43
     }
   }
 }

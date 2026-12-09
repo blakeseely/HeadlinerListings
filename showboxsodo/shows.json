@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 32,
+  "scraped_at": "2026-12-09",
+  "count": 35,
   "shows": [
     {
       "event_type": "music",
@@ -555,6 +555,68 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Starset",
+          "apple_music": "https://music.apple.com/us/artist/starset/669248603",
+          "spotify": "https://open.spotify.com/artist/0kD8IT1CzF7js2XKM9lLLa",
+          "confidence": 1.0,
+          "matched": "STARSET",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Set It Off",
+          "apple_music": "https://music.apple.com/us/artist/set-it-off/124991353",
+          "spotify": "https://open.spotify.com/artist/06bDwgCHeMAwhgI8il4Y5k",
+          "confidence": 1.0,
+          "matched": "Set It Off",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Anberlin",
+          "apple_music": "https://music.apple.com/us/artist/anberlin/16269045",
+          "spotify": "https://open.spotify.com/artist/5v61OSg53KaQxGMpErkBNp",
+          "confidence": 1.0,
+          "matched": "Anberlin",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Zero 9",
+          "apple_music": "https://music.apple.com/us/artist/zero-9/1503650802",
+          "spotify": "https://open.spotify.com/artist/14H7ag1wpQOsPPQJOD6Dqr",
+          "confidence": 1.0,
+          "matched": "Zero 9",
+          "apple_label": null,
+          "spotify_label": "close match: Zero 7",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "t h e [r e v e l a t 1 0 n s] t 0 u r",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-21",
+      "doors": "5:15 pm",
+      "show_time": "6:15 pm",
+      "ticket_link": "https://www.axs.com/events/1734321/starset-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1734321",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "David Kushner",
           "apple_music": "https://music.apple.com/us/artist/david-kushner/1529375597",
           "spotify": "https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY",
@@ -755,6 +817,58 @@
       "event_page": "https://www.showboxpresents.com/events/detail/1722458",
       "room": null,
       "age_rating": "21 & Over",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The HU",
+          "apple_music": "https://music.apple.com/us/artist/the-hu/391885107",
+          "spotify": "https://open.spotify.com/artist/0b2B3PwcYzQAhuJacmcYgc",
+          "confidence": 1.0,
+          "matched": "The Hu",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Apocalyptica",
+          "apple_music": "https://music.apple.com/us/artist/apocalyptica/411644",
+          "spotify": "https://open.spotify.com/artist/4Lm0pUvmisUHMdoky5ch2I",
+          "confidence": 1.0,
+          "matched": "Apocalyptica",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "SKÁLD",
+          "apple_music": "https://music.apple.com/us/artist/sk%C3%A1ld/1413889666",
+          "spotify": "https://open.spotify.com/artist/3uliAYf4KyTkBpVf3BiWVv",
+          "confidence": 1.0,
+          "matched": "SKÁLD",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-12",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.axs.com/events/1732872/the-hu-x-apocalyptica-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "on sale",
+      "event_page": "https://www.showboxpresents.com/events/detail/1732872",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
       "description": null
     },
@@ -1011,7 +1125,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.axs.com/events/1734300/panchiko-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1734300",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1130,6 +1244,58 @@
       "event_page": "https://www.showboxpresents.com/events/detail/1704207",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Carpenter Brut",
+          "apple_music": "https://music.apple.com/us/artist/carpenter-brut/593656958",
+          "spotify": "https://open.spotify.com/artist/1l2oLiukA9i5jEtIyNWIEP",
+          "confidence": 1.0,
+          "matched": "Carpenter Brut",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Drab Majesty",
+          "apple_music": "https://music.apple.com/us/artist/drab-majesty/979503193",
+          "spotify": "https://open.spotify.com/artist/2CSEKlTT9empsZ8vZWsrKO",
+          "confidence": 1.0,
+          "matched": "Drab Majesty",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Sacred Skin",
+          "apple_music": "https://music.apple.com/us/artist/sacred-skin/1558228101",
+          "spotify": "https://open.spotify.com/artist/4yDPb3OZn2mlzSFvlvyefl",
+          "confidence": 1.0,
+          "matched": "Sacred Skin",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "The End Complete Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-24",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.axs.com/events/1732916/carpenter-brut-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "on sale",
+      "event_page": "https://www.showboxpresents.com/events/detail/1732916",
+      "room": null,
+      "age_rating": null,
       "note": null,
       "description": null
     },
@@ -1293,26 +1459,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 32,
+      "music": 35,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 50,
-      "found": 46,
-      "exact": 43,
+      "unique_artists": 60,
+      "found": 56,
+      "exact": 53,
       "close": 0,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 50,
-      "linked": 46,
+      "unique_artists": 60,
+      "linked": 56,
       "venue": 0,
-      "api": 46,
+      "api": 56,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 33
     }
   }
 }

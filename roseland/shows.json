@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 31,
+  "scraped_at": "2026-12-09",
+  "count": 36,
   "shows": [
     {
       "event_type": "music",
@@ -978,6 +978,70 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "STARSET",
+          "apple_music": "https://music.apple.com/us/artist/starset/669248603",
+          "spotify": "https://open.spotify.com/artist/0kD8IT1CzF7js2XKM9lLLa",
+          "confidence": 1.0,
+          "matched": "STARSET",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Set It Off",
+          "apple_music": "https://music.apple.com/us/artist/set-it-off/124991353",
+          "spotify": "https://open.spotify.com/artist/06bDwgCHeMAwhgI8il4Y5k",
+          "confidence": 1.0,
+          "matched": "Set It Off",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Anberlin",
+          "apple_music": "https://music.apple.com/us/artist/anberlin/16269045",
+          "spotify": "https://open.spotify.com/artist/5v61OSg53KaQxGMpErkBNp",
+          "confidence": 1.0,
+          "matched": "Anberlin",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "& Zero 9:36",
+          "apple_music": "https://music.apple.com/us/artist/zero-9-36/1479131967",
+          "spotify": "https://open.spotify.com/artist/1V599H9vfq6hWe2hGzyzI0",
+          "confidence": 0.9,
+          "matched": "Zero 9:36",
+          "apple_label": "close match: Zero 9:36",
+          "spotify_label": "close match: Zero 9:36",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "t h e [r e v e l a t 1 0 n s] t 0 u r",
+      "presenters": [
+        "Live Nation Presents"
+      ],
+      "set_format": null,
+      "date": "2027-03-20",
+      "doors": "5:15 pm",
+      "show_time": "6:15 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/70601073/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-st-0-u-r-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-s-t-0-u-r/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "David Kushner World Tour",
           "apple_music": null,
           "spotify": null,
@@ -1036,6 +1100,50 @@
       "event_page": "https://roselandpdx.com/event/wheeler-walker-jr-pullin-out-the-farewell-tour/roseland-theater/portland-oregon/",
       "room": null,
       "age_rating": "21+",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Flyleaf",
+          "apple_music": "https://music.apple.com/us/artist/flyleaf/27653104",
+          "spotify": "https://open.spotify.com/artist/4IliztYDlfMvzQzbx50o60",
+          "confidence": 1.0,
+          "matched": "Flyleaf",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Lacey Sturm",
+          "apple_music": "https://music.apple.com/us/artist/lacey-sturm/404046591",
+          "spotify": "https://open.spotify.com/artist/09LCTrVGnMsGbxexUFJoap",
+          "confidence": 1.0,
+          "matched": "Lacey Sturm",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "20th Anniv. Tour — The Final U.S. Chapter",
+      "presenters": [
+        "Live Nation Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-01",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/35695141/flyleaf-with-lacey-sturm-20th-annivtour-the-final-uschapter-portland-roseland-theater?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://roselandpdx.com/event/flyleaf-with-lacey-sturm-20th-anniv-tour-the-final-u-s-chapter/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
       "note": null,
       "description": null
     },
@@ -1152,6 +1260,93 @@
       "ticket_link": "https://www.etix.com/ticket/p/38262008/the-chats-us-tour-portland-roseland-theater?partner_id=100",
       "ticket_status": "on sale",
       "event_page": "https://roselandpdx.com/event/the-chats-us-tour/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The HU",
+          "apple_music": "https://music.apple.com/us/artist/the-hu/391885107",
+          "spotify": "https://open.spotify.com/artist/0b2B3PwcYzQAhuJacmcYgc",
+          "confidence": 1.0,
+          "matched": "The Hu",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Apocalyptica",
+          "apple_music": "https://music.apple.com/us/artist/apocalyptica/411644",
+          "spotify": "https://open.spotify.com/artist/4Lm0pUvmisUHMdoky5ch2I",
+          "confidence": 1.0,
+          "matched": "Apocalyptica",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "SKÁLD",
+          "apple_music": "https://music.apple.com/us/artist/sk%C3%A1ld/1413889666",
+          "spotify": "https://open.spotify.com/artist/3uliAYf4KyTkBpVf3BiWVv",
+          "confidence": 1.0,
+          "matched": "SKÁLD",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Mammoth NW Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-13",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/77035240/the-hu-x-apocalyptica-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/the-hu-x-apocalyptica/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Hippie Sabotage",
+          "apple_music": "https://music.apple.com/us/artist/hippie-sabotage/592264974",
+          "spotify": "https://open.spotify.com/artist/4dM6NDYSfLcspt8GLoT5aE",
+          "confidence": 1.0,
+          "matched": "Hippie Sabotage",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "High Off Revolution Tour 2027",
+      "presenters": [
+        "Mammoth NW Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-14",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/85340458/hippie-sabotagehigh-off-revolution-tour-2027-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/hippie-sabotage-high-off-revolution-tour-2027/roseland-theater/portland-oregon/",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -1352,13 +1547,13 @@
       ],
       "set_format": null,
       "date": "2027-04-26",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
+      "doors": "5:30 pm",
+      "show_time": "6:30 pm",
       "ticket_link": "https://www.etix.com/ticket/p/55957609/shadowofintent-reclaimer-10th-anniversary-north-american-tour-portland-roseland-theater?partner_id=100",
       "ticket_status": "on sale",
       "event_page": "https://roselandpdx.com/event/shadow-of-intent-reclaimer-10th-anniversary-north-american-tour/roseland-theater/portland-oregon/",
       "room": null,
-      "age_rating": null,
+      "age_rating": "All Ages",
       "note": null,
       "description": null
     },
@@ -1471,30 +1666,73 @@
       "age_rating": "All Ages",
       "note": null,
       "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "CARPENTER BRUT — THE END COMPLETE TOUR",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Carpenter Brut @ 70%)",
+          "spotify_source": null
+        },
+        {
+          "name": "Drab Majesty & Sacred Skin",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/2CSEKlTT9empsZ8vZWsrKO",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Live Nation Presents"
+      ],
+      "set_format": null,
+      "date": "2027-05-25",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/40678721/carpenter-brut-the-end-complete-tour-drab-majesty-sacred-skin-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/carpenter-brut-the-end-complete-tour-drab-majesty-sacred-skin/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 36,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 63,
-      "found": 55,
-      "exact": 50,
+      "unique_artists": 75,
+      "found": 65,
+      "exact": 59,
       "close": 1,
-      "flagged": 4,
-      "not_found": 8
+      "flagged": 5,
+      "not_found": 10
     },
     "spotify": {
-      "unique_artists": 63,
-      "linked": 58,
+      "unique_artists": 75,
+      "linked": 69,
       "venue": 0,
-      "api": 58,
+      "api": 69,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 33
     }
   }
 }

@@ -36,40 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 53,
+  "scraped_at": "2026-12-09",
+  "count": 52,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "YAELOKRE",
-          "apple_music": "https://music.apple.com/us/artist/yaelokre/1722325489",
-          "spotify": "https://open.spotify.com/artist/3rRyfgGByetsaaujkjQ7rY",
-          "confidence": 1.0,
-          "matched": "Yaelokre",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-08",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/99886121/yaelokre-portland-mcmenamins-crystal-ballroom-hotel-portlandor",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/277448-yaelokre/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "Authoring fence-hopping billies and rabbits affright, the hopes of honouring Wonderment; a magic lost to us who have grown, and a promise made to the child we once were. “Meadowlark” is a diary-turned-storybook penned by writer and illustrator Keath Ósk as a means to portray oneself through melody-given apologues, performed by a cast of characters drawn from their own childhood, a medley of perspectives from then and the now and the who they wish to become. They voice to perform in their stead to remark on narrative, and with it offer parables played in song. To sing of fables retold and unsung, truth to make-believe, fostering the very same aria that brought them to existence; our ability to wield wonder. Website: https://www.yaelokre.com/"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -560,7 +529,9 @@
       "support_artists": [],
       "multi_artist": true,
       "show_title": "The Final Tour",
-      "presenters": [],
+      "presenters": [
+        "McMenamins Presents"
+      ],
       "set_format": null,
       "date": "2027-01-28",
       "doors": "6:30 pm",
@@ -1015,7 +986,7 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Join Stomptown, Portland’s LGBTQ+ Country Western dance hub, foran exhilarating night of non-stop line dancing. Multiple lessons throughout thenight! All dance levels are welcome. Website: https://www.stomptown.org/"
+      "description": "Join Stomptown, Portland’s LGBTQ+ Country Western dance hub, for an exhilarating night of non-stop line dancing. Multiple lessons throughout the night! All dance levels are welcome. Website: https://www.stomptown.org/"
     },
     {
       "event_type": "music",
@@ -1937,26 +1908,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 53,
+      "music": 52,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 68,
-      "found": 46,
-      "exact": 44,
+      "unique_artists": 67,
+      "found": 45,
+      "exact": 43,
       "close": 2,
       "flagged": 0,
       "not_found": 22
     },
     "spotify": {
-      "unique_artists": 68,
-      "linked": 48,
+      "unique_artists": 67,
+      "linked": 47,
       "venue": 0,
-      "api": 48,
+      "api": 47,
       "feed": 0,
-      "shows_with_link": 41
+      "shows_with_link": 40
     }
   }
 }

@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
+  "scraped_at": "2026-12-09",
   "count": 44,
   "shows": [
     {
@@ -1244,6 +1244,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Molly Santana",
+          "apple_music": "https://music.apple.com/us/artist/molly-santana/1589625158",
+          "spotify": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU",
+          "confidence": 1.0,
+          "matched": "Molly Santana",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-10",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/molly-santana-san-francisco-california-04-10-2027/event/1C00658108B647A4",
+      "ticket_status": "on sale",
+      "event_page": "https://www.augusthallsf.com/tm-event/molly-santana/",
+      "room": null,
+      "age_rating": "Ages 5+",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Destroy Boys",
           "apple_music": "https://music.apple.com/us/artist/destroy-boys/1202438410",
           "spotify": "https://open.spotify.com/artist/7KeN0XX71T4fGysIYLB5J5",
@@ -1426,37 +1457,6 @@
       "age_rating": "5 and Over",
       "note": null,
       "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Hazlett",
-          "apple_music": "https://music.apple.com/us/artist/hazlett/274443511",
-          "spotify": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH",
-          "confidence": 1.0,
-          "matched": "Hazlett",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-06-01",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/hazlett-san-francisco-california-06-01-2027/event/1C0064CBAD9F0CBD",
-      "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/hazlett/",
-      "room": null,
-      "age_rating": "5 and Over",
-      "note": null,
-      "description": null
     }
   ],
   "stats": {
@@ -1467,18 +1467,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 34,
-      "found": 26,
-      "exact": 25,
+      "unique_artists": 35,
+      "found": 27,
+      "exact": 26,
       "close": 0,
       "flagged": 1,
       "not_found": 8
     },
     "spotify": {
-      "unique_artists": 34,
-      "linked": 26,
+      "unique_artists": 35,
+      "linked": 27,
       "venue": 0,
-      "api": 26,
+      "api": 27,
       "feed": 0,
       "shows_with_link": 27
     }

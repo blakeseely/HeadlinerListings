@@ -36,7 +36,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
+  "scraped_at": "2026-12-09",
   "count": 21,
   "shows": [
     {
@@ -44,49 +44,7 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Kumo 99",
-          "apple_music": "https://music.apple.com/us/artist/kumo-99/1509742764",
-          "spotify": "https://open.spotify.com/artist/31UoyJXnXTjUzdwSX1Ylg5",
-          "confidence": 1.0,
-          "matched": "Kumo 99",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Begging Dog",
-          "apple_music": "https://music.apple.com/us/artist/begging-dog/1829984165",
-          "spotify": "https://open.spotify.com/artist/6wZYf0DtHwmttQsc2t9JBJ",
-          "confidence": 1.0,
-          "matched": "Begging Dog",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-08",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/kumo-99-begging-dog-brick-and-mortar-music-hall-tickets/14341324?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/kumo-99/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Father of Peace",
+          "name": "Father Of Peace",
           "apple_music": "https://music.apple.com/us/artist/father-of-peace/1747590941",
           "spotify": "https://open.spotify.com/artist/27nYMwQ6QyHV76mzwXarkO",
           "confidence": 1.0,
@@ -208,7 +166,7 @@
       "doors": "6:30 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/bay-area-bands-winter-showcase-brick-and-mortar-music-hall-tickets/15065073?theme=bnm&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/bay-area-bands-winter-showcase/",
       "room": null,
       "age_rating": "All Ages",
@@ -782,6 +740,37 @@
       "age_rating": "All Ages",
       "note": null,
       "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Forever Grey",
+          "apple_music": "https://music.apple.com/us/artist/forever-grey/1161830153",
+          "spotify": "https://open.spotify.com/artist/3HSpbkijRqVAa1bn0hyEfz",
+          "confidence": 1.0,
+          "matched": "Forever Grey",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "A Silence Like Eternity Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-13",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/forever-grey-a-silence-brick-and-mortar-music-hall-tickets/15084433?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/forever-grey/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -792,17 +781,17 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 28,
-      "found": 24,
-      "exact": 24,
+      "unique_artists": 27,
+      "found": 23,
+      "exact": 23,
       "close": 0,
       "flagged": 0,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 28,
-      "linked": 24,
-      "venue": 9,
+      "unique_artists": 27,
+      "linked": 23,
+      "venue": 8,
       "api": 15,
       "feed": 0,
       "shows_with_link": 18

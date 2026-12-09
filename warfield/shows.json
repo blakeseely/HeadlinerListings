@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 23,
+  "scraped_at": "2026-12-09",
+  "count": 24,
   "shows": [
     {
       "event_type": "music",
@@ -383,14 +383,14 @@
           "spotify_source": "api"
         },
         {
-          "name": "Special Guests",
-          "apple_music": "https://music.apple.com/us/artist/special-guests/189924545",
-          "spotify": "https://open.spotify.com/artist/452ZE1pMZ6wXLb2NHpUATO",
-          "confidence": 1.0,
-          "matched": "Special Guests",
+          "name": "Special Guest Kanika Moore",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
           "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
+          "spotify_label": "no confident match (closest: Kanika Moore @ 70%)",
+          "spotify_source": null
         }
       ],
       "multi_artist": true,
@@ -899,6 +899,60 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Carpenter Brut",
+          "apple_music": "https://music.apple.com/us/artist/carpenter-brut/593656958",
+          "spotify": "https://open.spotify.com/artist/1l2oLiukA9i5jEtIyNWIEP",
+          "confidence": 1.0,
+          "matched": "Carpenter Brut",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Drab Majesty",
+          "apple_music": "https://music.apple.com/us/artist/drab-majesty/979503193",
+          "spotify": "https://open.spotify.com/artist/2CSEKlTT9empsZ8vZWsrKO",
+          "confidence": 1.0,
+          "matched": "Drab Majesty",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Sacred Skin",
+          "apple_music": "https://music.apple.com/us/artist/sacred-skin/1558228101",
+          "spotify": "https://open.spotify.com/artist/4yDPb3OZn2mlzSFvlvyefl",
+          "confidence": 1.0,
+          "matched": "Sacred Skin",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "The End Complete Tour",
+      "presenters": [
+        "Goldenvoice Presents"
+      ],
+      "set_format": null,
+      "date": "2027-05-28",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.axs.com/events/1723600/carpenter-brut-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.thewarfieldtheatre.com/events/detail/1723600",
+      "room": null,
+      "age_rating": "6+",
+      "note": null,
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Hum",
           "apple_music": "https://music.apple.com/us/artist/hum/509823",
           "spotify": "https://open.spotify.com/artist/6sM2JCBjZprP7JLMTZZSxX",
@@ -1025,26 +1079,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 23,
+      "music": 24,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 40,
-      "found": 34,
-      "exact": 32,
+      "unique_artists": 43,
+      "found": 36,
+      "exact": 34,
       "close": 1,
       "flagged": 1,
-      "not_found": 6
+      "not_found": 7
     },
     "spotify": {
-      "unique_artists": 40,
-      "linked": 36,
+      "unique_artists": 43,
+      "linked": 38,
       "venue": 0,
-      "api": 36,
+      "api": 38,
       "feed": 0,
-      "shows_with_link": 20
+      "shows_with_link": 21
     }
   }
 }

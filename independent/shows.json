@@ -36,51 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 97,
+  "scraped_at": "2026-12-09",
+  "count": 100,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Wishy",
-          "apple_music": "https://music.apple.com/us/artist/wishy/1668476287",
-          "spotify": "https://open.spotify.com/artist/1TkiNxDsrc0PgIWBrATCbe",
-          "confidence": 1.0,
-          "matched": "Wishy",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "The Umbrellas",
-          "apple_music": "https://music.apple.com/us/artist/the-umbrellas/1569008421",
-          "spotify": "https://open.spotify.com/artist/13qLXVHwUqLFWPYdNOyZwZ",
-          "confidence": 1.0,
-          "matched": "The Umbrellas",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Nature's Pill Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-08",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/wishy-the-independent-tickets/15032533?pl=independentsf&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/wishy/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1116,13 +1074,13 @@
       ],
       "support_artists": [
         {
-          "name": "featuring Napoleon Murphy Brock",
+          "name": "Napoleon Murphy Brock",
           "apple_music": "https://music.apple.com/us/artist/napoleon-murphy-brock/14954416",
           "spotify": "https://open.spotify.com/artist/0GJjRBv1TiO5hh9Jpq6bdW",
-          "confidence": 0.8,
+          "confidence": 1.0,
           "matched": "Napoleon Murphy Brock",
-          "apple_label": "close match: Napoleon Murphy Brock",
-          "spotify_label": "close match: Napoleon Murphy Brock",
+          "apple_label": null,
+          "spotify_label": null,
           "spotify_source": "api"
         }
       ],
@@ -1574,7 +1532,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Three Nights",
+      "show_title": "Two-Day Pass",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1582,7 +1540,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1605,7 +1563,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Two-Day Pass",
+      "show_title": "Three Nights",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1613,7 +1571,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -2493,6 +2451,48 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Colemine Revue",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Coleman Lane @ 54%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Kendra Morris Taylor Williams",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Kendra Morris @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Celebrating Colemine Record's 25th Anniversary",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-14",
+      "doors": "7:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/colemine-revue-the-independent-tickets/15095773?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/colemine-revue/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "sophia stel",
           "apple_music": "https://music.apple.com/us/artist/sophia-stel/1473708664",
           "spotify": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex",
@@ -3075,6 +3075,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Okonski",
+          "apple_music": "https://music.apple.com/us/artist/okonski/1653495191",
+          "spotify": "https://open.spotify.com/artist/0UyhOIzQ8yAuLmVlEw1Lo5",
+          "confidence": 1.0,
+          "matched": "Okonski",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-16",
+      "doors": "8:30 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/okonski-the-independent-tickets/15091803?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/okonski/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "TWRP",
           "apple_music": "https://music.apple.com/us/artist/twrp/410071172",
           "spotify": "https://open.spotify.com/artist/6N3egqZ7OtcYYXyU6PBdNr",
@@ -3148,6 +3179,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "FORAGER",
+          "apple_music": "https://music.apple.com/us/artist/forager/1586687484",
+          "spotify": "https://open.spotify.com/artist/0DT51FXXTBgRb2YykneEyb",
+          "confidence": 1.0,
+          "matched": "FORAGER",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-27",
+      "doors": "7:30 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/forager-the-independent-tickets/15090463?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/forager/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Racing Mount Pleasant",
           "apple_music": "https://music.apple.com/us/artist/racing-mount-pleasant/1798832480",
           "spotify": "https://open.spotify.com/album/037axs2AfEPUD5LtjfFYSv",
@@ -3180,6 +3242,48 @@
       "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/racing-mount-pleasant/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Racing Mount Pleasant",
+          "apple_music": "https://music.apple.com/us/artist/racing-mount-pleasant/1798832480",
+          "spotify": "https://open.spotify.com/album/037axs2AfEPUD5LtjfFYSv",
+          "confidence": 1.0,
+          "matched": "Racing Mount Pleasant",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Dutch Interior",
+          "apple_music": "https://music.apple.com/us/artist/dutch-interior/1600341426",
+          "spotify": "https://open.spotify.com/artist/7a0nCvxmDN4c68agh8ajMn",
+          "confidence": 1.0,
+          "matched": "Dutch Interior",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-08",
+      "doors": "8:30 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/racing-mount-pleasant-the-independent-tickets/15098203?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/racing-mount-pleasant-2/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -3586,26 +3690,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 97,
+      "music": 100,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 133,
+      "unique_artists": 135,
       "found": 119,
-      "exact": 110,
+      "exact": 111,
       "close": 3,
-      "flagged": 6,
-      "not_found": 14
+      "flagged": 5,
+      "not_found": 16
     },
     "spotify": {
-      "unique_artists": 133,
+      "unique_artists": 135,
       "linked": 119,
-      "venue": 88,
-      "api": 31,
+      "venue": 89,
+      "api": 30,
       "feed": 0,
-      "shows_with_link": 93
+      "shows_with_link": 95
     }
   }
 }

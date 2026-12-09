@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 43,
+  "scraped_at": "2026-12-09",
+  "count": 44,
   "shows": [
     {
       "event_type": "music",
@@ -1391,30 +1391,71 @@
       "age_rating": null,
       "note": "From $47",
       "description": "Sampa The Great at Great American Music Hall on Wednesday 8th September 2027 in San Francisco..."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Windhand",
+          "apple_music": "https://music.apple.com/us/artist/windhand/529673181",
+          "spotify": "https://open.spotify.com/artist/6wE3e84Zg41JF04Z39i5wv",
+          "confidence": 1.0,
+          "matched": "Windhand",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Early Moods",
+          "apple_music": "https://music.apple.com/us/artist/early-moods/1494277066",
+          "spotify": "https://open.spotify.com/artist/4x8y8i7a2jC5QVtNGTRn9i",
+          "confidence": 1.0,
+          "matched": "Early Moods",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-09-11",
+      "doors": null,
+      "show_time": null,
+      "ticket_link": "https://www.ticketsqueeze.com/tickets/8400442/buy-tickets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketsqueeze.com/tickets/8400442/buy-tickets",
+      "room": null,
+      "age_rating": null,
+      "note": "From $53",
+      "description": "Windhand & Early Moods at Great American Music Hall on Saturday 11th September 2027 in San Francisco..."
     }
   ],
   "stats": {
     "event_types": {
-      "music": 43,
+      "music": 44,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 38,
-      "found": 30,
-      "exact": 29,
+      "unique_artists": 40,
+      "found": 32,
+      "exact": 31,
       "close": 0,
       "flagged": 1,
       "not_found": 8
     },
     "spotify": {
-      "unique_artists": 38,
-      "linked": 30,
+      "unique_artists": 40,
+      "linked": 32,
       "venue": 0,
-      "api": 30,
+      "api": 32,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 32
     }
   }
 }

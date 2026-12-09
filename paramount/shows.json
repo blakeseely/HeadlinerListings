@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 114,
+  "scraped_at": "2026-12-09",
+  "count": 116,
   "shows": [
     {
       "event_type": "music",
@@ -2133,6 +2133,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Flyleaf",
+          "apple_music": "https://music.apple.com/us/artist/flyleaf/27653104",
+          "spotify": "https://open.spotify.com/artist/4IliztYDlfMvzQzbx50o60",
+          "confidence": 1.0,
+          "matched": "Flyleaf",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-02",
+      "doors": "6:30 pm",
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.stgpresents.org/events/flyleaf/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/flyleaf/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Giggly Squad",
           "apple_music": "https://music.apple.com/us/artist/giggly-squad/6817938050",
           "spotify": "https://open.spotify.com/artist/1CcxOM8anDUb1Tk9fzpjm4",
@@ -2186,7 +2217,7 @@
       "ticket_status": "on sale",
       "event_page": "https://www.stgpresents.org/events/alexander-babu/",
       "room": null,
-      "age_rating": "All Ages",
+      "age_rating": "13+",
       "note": null,
       "description": null
     },
@@ -3354,6 +3385,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Sarah Silverman Live",
+          "apple_music": "https://itunes.apple.com/us/artist/sarah-silverman/272416720",
+          "spotify": "https://open.spotify.com/artist/0LNZb9cF31Omf9ShZJ3CSa",
+          "confidence": 0.8,
+          "matched": "Sarah Silverman",
+          "apple_label": "close match: Sarah Silverman",
+          "spotify_label": "close match: Sarah Silverman",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-06-18",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/sarah-silverman-live/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/sarah-silverman-live/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "comedy",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Adam Ray and Andrew Santino: STEPDADS",
           "apple_music": "https://music.apple.com/us/artist/adam-ray/152349611",
           "spotify": "https://open.spotify.com/artist/1XknLlNl1bBr8Cd2M5eJHu",
@@ -3724,26 +3786,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
-      "comedy": 3,
+      "music": 51,
+      "comedy": 4,
       "film": 0,
       "other": 61
     },
     "apple_music": {
-      "unique_artists": 67,
-      "found": 49,
-      "exact": 43,
+      "unique_artists": 69,
+      "found": 51,
+      "exact": 44,
       "close": 1,
-      "flagged": 5,
+      "flagged": 6,
       "not_found": 18
     },
     "spotify": {
-      "unique_artists": 67,
-      "linked": 50,
+      "unique_artists": 69,
+      "linked": 52,
       "venue": 0,
-      "api": 50,
+      "api": 52,
       "feed": 0,
-      "shows_with_link": 90
+      "shows_with_link": 92
     }
   }
 }

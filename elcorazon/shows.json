@@ -36,8 +36,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 33,
+  "scraped_at": "2026-12-09",
+  "count": 35,
   "shows": [
     {
       "event_type": "music",
@@ -947,6 +947,58 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Madball",
+          "apple_music": "https://music.apple.com/us/artist/madball/7255611",
+          "spotify": "https://open.spotify.com/artist/1qh6ppVtiFTKMyta0NXsjf",
+          "confidence": 1.0,
+          "matched": "Madball",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Cutthroat",
+          "apple_music": "https://music.apple.com/us/artist/cutthroat/6785589175",
+          "spotify": "https://open.spotify.com/artist/46lNet6eYfNhEPwhULNCJV",
+          "confidence": 1.0,
+          "matched": "Cutthroat",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Brick by Brick",
+          "apple_music": "https://music.apple.com/us/artist/brick-by-brick/165303382",
+          "spotify": "https://open.spotify.com/artist/4zKPipO7wA0N7EBLkl4neZ",
+          "confidence": 1.0,
+          "matched": "Brick By Brick",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-25",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/madball-25-feb",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Beast In Black",
           "apple_music": "https://music.apple.com/us/artist/beast-in-black/1275559022",
           "spotify": "https://open.spotify.com/artist/0rEuaTPLMhlViNCJrg3NEH",
@@ -1643,6 +1695,68 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Macseal",
+          "apple_music": "https://music.apple.com/us/artist/macseal/1052603729",
+          "spotify": "https://open.spotify.com/artist/1b1pwTnc2DJVXGy8pniShT",
+          "confidence": 1.0,
+          "matched": "Macseal",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Kerosene Heights",
+          "apple_music": "https://music.apple.com/us/artist/kerosene-heights/1602994663",
+          "spotify": "https://open.spotify.com/artist/0D4NkuZAkjfdm5clMtYYrz",
+          "confidence": 1.0,
+          "matched": "Kerosene Heights",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Flycatcher",
+          "apple_music": "https://music.apple.com/us/artist/flycatcher/1316789151",
+          "spotify": "https://open.spotify.com/artist/4j5N6CLoWuY6yv1NOzFLyn",
+          "confidence": 1.0,
+          "matched": "Flycatcher",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Park National",
+          "apple_music": "https://music.apple.com/us/artist/park-national/1502657236",
+          "spotify": "https://open.spotify.com/artist/3zXM9yF4mhCHg9vUS9pnul",
+          "confidence": 1.0,
+          "matched": "Park National",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-25",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/macseal-25-apr",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Point North",
           "apple_music": "https://music.apple.com/us/artist/point-north/1192501281",
           "spotify": "https://open.spotify.com/artist/5Vp7LqcfAtx2U1RfIX8i7r",
@@ -1828,26 +1942,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 35,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 97,
-      "found": 85,
-      "exact": 83,
+      "unique_artists": 104,
+      "found": 92,
+      "exact": 90,
       "close": 0,
       "flagged": 2,
       "not_found": 12
     },
     "spotify": {
-      "unique_artists": 97,
-      "linked": 83,
+      "unique_artists": 104,
+      "linked": 90,
       "venue": 0,
-      "api": 83,
+      "api": 90,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 30
     }
   }
 }

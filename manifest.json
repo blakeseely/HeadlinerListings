@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:12:08.634665+00:00",
+  "generated_at": "2026-12-09T09:24:01.274442+00:00",
   "venues": [
     {
       "venue_id": "augusthall",
@@ -9,8 +9,8 @@
       "address": "420 Mason St",
       "lat": 37.7876,
       "lon": -122.4098,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:04:32",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:13",
       "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
@@ -24,7 +24,7 @@
         ]
       },
       "show_count": 44,
-      "sha256_16": "292e60d8ccdef453"
+      "sha256_16": "172400b73ae1f727"
     },
     {
       "venue_id": "bellyup",
@@ -34,24 +34,25 @@
       "address": "143 S Cedros Ave",
       "lat": 32.991,
       "lon": -117.2707,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:13",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:23",
+      "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
           "music"
         ],
         "ticket_status": [
-          "not on sale",
           "on sale",
-          "sold out"
+          "sold out",
+          "on sale soon",
+          "not on sale"
         ],
         "spotify_source": [
           "api"
         ]
       },
-      "show_count": 121,
-      "sha256_16": "3b6491bd49c4faca"
+      "show_count": 123,
+      "sha256_16": "628dc4d3ba0558cf"
     },
     {
       "venue_id": "bgc",
@@ -61,8 +62,8 @@
       "address": "99 Grove St",
       "lat": 37.7781,
       "lon": -122.4173,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:20",
       "oldest_show_date": "2026-12-17",
       "value_domains": {
         "event_type": [
@@ -78,7 +79,7 @@
         ]
       },
       "show_count": 22,
-      "sha256_16": "7a46d34aa846206f"
+      "sha256_16": "b3457a05de2f18a9"
     },
     {
       "venue_id": "brickandmortar",
@@ -88,9 +89,61 @@
       "address": "1710 Mission St",
       "lat": 37.7697,
       "lon": -122.4203,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:04",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:18",
+      "oldest_show_date": "2026-12-09",
+      "value_domains": {
+        "event_type": [
+          "music"
+        ],
+        "ticket_status": [
+          "sold out",
+          "on sale"
+        ],
+        "spotify_source": [
+          "api",
+          "venue"
+        ]
+      },
+      "show_count": 21,
+      "sha256_16": "ead05b4d0e26717f"
+    },
+    {
+      "venue_id": "cafedunord",
+      "file": "cafedunord/shows.json",
+      "city": "San Francisco, CA",
+      "metro": "San Francisco",
+      "address": "2170 Market St",
+      "lat": 37.7667,
+      "lon": -122.4305,
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:14",
+      "oldest_show_date": "2026-12-09",
+      "value_domains": {
+        "event_type": [
+          "music"
+        ],
+        "ticket_status": [
+          "sold out"
+        ],
+        "spotify_source": [
+          "api"
+        ]
+      },
+      "show_count": 46,
+      "sha256_16": "695732597da92a4e"
+    },
+    {
+      "venue_id": "castro",
+      "file": "castro/shows.json",
+      "city": "San Francisco, CA",
+      "metro": "San Francisco",
+      "address": "429 Castro St",
+      "lat": 37.762,
+      "lon": -122.4348,
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:14:51",
+      "oldest_show_date": "2026-12-11",
       "value_domains": {
         "event_type": [
           "music"
@@ -104,60 +157,8 @@
           "api"
         ]
       },
-      "show_count": 21,
-      "sha256_16": "61e20f534a36c1ca"
-    },
-    {
-      "venue_id": "cafedunord",
-      "file": "cafedunord/shows.json",
-      "city": "San Francisco, CA",
-      "metro": "San Francisco",
-      "address": "2170 Market St",
-      "lat": 37.7667,
-      "lon": -122.4305,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:04:37",
-      "oldest_show_date": "2026-12-08",
-      "value_domains": {
-        "event_type": [
-          "music"
-        ],
-        "ticket_status": [
-          "sold out"
-        ],
-        "spotify_source": [
-          "api"
-        ]
-      },
-      "show_count": 47,
-      "sha256_16": "7795f90753b7555e"
-    },
-    {
-      "venue_id": "castro",
-      "file": "castro/shows.json",
-      "city": "San Francisco, CA",
-      "metro": "San Francisco",
-      "address": "429 Castro St",
-      "lat": 37.762,
-      "lon": -122.4348,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:02:44",
-      "oldest_show_date": "2026-12-08",
-      "value_domains": {
-        "event_type": [
-          "music"
-        ],
-        "ticket_status": [
-          "sold out",
-          "on sale"
-        ],
-        "spotify_source": [
-          "venue",
-          "api"
-        ]
-      },
-      "show_count": 50,
-      "sha256_16": "782ba5dfdd46f58b"
+      "show_count": 51,
+      "sha256_16": "1a35b7163abb9b6a"
     },
     {
       "venue_id": "chapel",
@@ -167,8 +168,8 @@
       "address": "1854 Market St",
       "lat": 37.7605,
       "lon": -122.4212,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:04",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:19",
       "oldest_show_date": "2026-12-16",
       "value_domains": {
         "event_type": [
@@ -182,8 +183,8 @@
           "api"
         ]
       },
-      "show_count": 44,
-      "sha256_16": "f761fdd2b74e08ea"
+      "show_count": 48,
+      "sha256_16": "8e2608d3b637c8f4"
     },
     {
       "venue_id": "crocodile",
@@ -193,8 +194,8 @@
       "address": "2505 1st Ave",
       "lat": 47.6146,
       "lon": -122.3491,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:10:18",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:23:47",
       "oldest_show_date": "2026-12-17",
       "value_domains": {
         "event_type": [
@@ -209,7 +210,7 @@
         ]
       },
       "show_count": 3,
-      "sha256_16": "8e4194ce9dfa4bb4"
+      "sha256_16": "8e4793f9feee4f22"
     },
     {
       "venue_id": "crystalball",
@@ -219,152 +220,8 @@
       "address": "1332 W Burnside",
       "lat": 45.5227,
       "lon": -122.6848,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:48",
-      "oldest_show_date": "2026-12-08",
-      "value_domains": {
-        "event_type": [
-          "music"
-        ],
-        "ticket_status": [
-          "on sale"
-        ],
-        "spotify_source": [
-          "api"
-        ]
-      },
-      "show_count": 53,
-      "sha256_16": "691bcbd94de77d0d"
-    },
-    {
-      "venue_id": "elcorazon",
-      "file": "elcorazon/shows.json",
-      "city": "Seattle, WA",
-      "metro": "Seattle",
-      "address": "109 E Eastlake Ave",
-      "lat": 47.6187,
-      "lon": -122.3293,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:10:14",
-      "oldest_show_date": "2026-12-11",
-      "value_domains": {
-        "event_type": [
-          "music"
-        ],
-        "ticket_status": [],
-        "spotify_source": [
-          "api"
-        ]
-      },
-      "show_count": 33,
-      "sha256_16": "4e432e2984d0b076"
-    },
-    {
-      "venue_id": "fillmore",
-      "file": "fillmore/shows.json",
-      "city": "San Francisco, CA",
-      "metro": "San Francisco",
-      "address": "1805 Geary Blvd",
-      "lat": 37.7841,
-      "lon": -122.4332,
-      "updated_at": "2026-12-06",
-      "fetched_at": "2026-12-06T04:02:02",
-      "oldest_show_date": "2026-12-06",
-      "value_domains": {
-        "event_type": [
-          "other",
-          "music"
-        ],
-        "ticket_status": [
-          "on sale"
-        ],
-        "spotify_source": [
-          "api"
-        ]
-      },
-      "show_count": 34,
-      "sha256_16": "93a56f7d58af0cae"
-    },
-    {
-      "venue_id": "foxoakland",
-      "file": "foxoakland/shows.json",
-      "city": "Oakland, CA",
-      "metro": "San Francisco",
-      "address": "1807 Telegraph Ave",
-      "lat": 37.808,
-      "lon": -122.2702,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:04:39",
-      "oldest_show_date": "2026-12-08",
-      "value_domains": {
-        "event_type": [
-          "music",
-          "comedy"
-        ],
-        "ticket_status": [
-          "sold out",
-          "on sale"
-        ],
-        "spotify_source": [
-          "venue",
-          "api"
-        ]
-      },
-      "show_count": 30,
-      "sha256_16": "4f48723236584af6"
-    },
-    {
-      "venue_id": "frost",
-      "file": "frost/shows.json",
-      "city": "Palo Alto, CA",
-      "metro": "San Francisco",
-      "address": "Lasuen Way, Stanford",
-      "lat": 37.4307,
-      "lon": -122.166,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:04",
-      "oldest_show_date": null,
-      "value_domains": {
-        "event_type": [],
-        "ticket_status": [],
-        "spotify_source": []
-      },
-      "show_count": 0,
-      "sha256_16": "e7bd4f5efd9c5aab"
-    },
-    {
-      "venue_id": "funhouse",
-      "file": "funhouse/shows.json",
-      "city": "Seattle, WA",
-      "metro": "Seattle",
-      "address": "109 E Eastlake Ave",
-      "lat": 47.6189,
-      "lon": -122.3293,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:10:15",
-      "oldest_show_date": "2026-12-08",
-      "value_domains": {
-        "event_type": [
-          "music"
-        ],
-        "ticket_status": [],
-        "spotify_source": [
-          "api"
-        ]
-      },
-      "show_count": 25,
-      "sha256_16": "f8eb2d63d09ad120"
-    },
-    {
-      "venue_id": "gamh",
-      "file": "gamh/shows.json",
-      "city": "San Francisco, CA",
-      "metro": "San Francisco",
-      "address": "859 O'Farrell St",
-      "lat": 37.7848,
-      "lon": -122.4188,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:04:19",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:40",
       "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
@@ -377,8 +234,151 @@
           "api"
         ]
       },
-      "show_count": 43,
-      "sha256_16": "8346ef1b3ea5888a"
+      "show_count": 52,
+      "sha256_16": "87d0fc38eee44821"
+    },
+    {
+      "venue_id": "elcorazon",
+      "file": "elcorazon/shows.json",
+      "city": "Seattle, WA",
+      "metro": "Seattle",
+      "address": "109 E Eastlake Ave",
+      "lat": 47.6187,
+      "lon": -122.3293,
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:23:42",
+      "oldest_show_date": "2026-12-11",
+      "value_domains": {
+        "event_type": [
+          "music"
+        ],
+        "ticket_status": [],
+        "spotify_source": [
+          "api"
+        ]
+      },
+      "show_count": 35,
+      "sha256_16": "2691063ffaf6b53e"
+    },
+    {
+      "venue_id": "fillmore",
+      "file": "fillmore/shows.json",
+      "city": "San Francisco, CA",
+      "metro": "San Francisco",
+      "address": "1805 Geary Blvd",
+      "lat": 37.7841,
+      "lon": -122.4332,
+      "updated_at": "2026-12-08",
+      "fetched_at": "2026-12-08T02:36:13",
+      "oldest_show_date": "2026-12-09",
+      "value_domains": {
+        "event_type": [
+          "music"
+        ],
+        "ticket_status": [
+          "on sale"
+        ],
+        "spotify_source": [
+          "api"
+        ]
+      },
+      "show_count": 34,
+      "sha256_16": "0cd17d11f68121c3"
+    },
+    {
+      "venue_id": "foxoakland",
+      "file": "foxoakland/shows.json",
+      "city": "Oakland, CA",
+      "metro": "San Francisco",
+      "address": "1807 Telegraph Ave",
+      "lat": 37.808,
+      "lon": -122.2702,
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:15",
+      "oldest_show_date": "2026-12-19",
+      "value_domains": {
+        "event_type": [
+          "music",
+          "comedy"
+        ],
+        "ticket_status": [
+          "on sale",
+          "sold out"
+        ],
+        "spotify_source": [
+          "venue",
+          "api"
+        ]
+      },
+      "show_count": 30,
+      "sha256_16": "7dc0697e6071b6f1"
+    },
+    {
+      "venue_id": "frost",
+      "file": "frost/shows.json",
+      "city": "Palo Alto, CA",
+      "metro": "San Francisco",
+      "address": "Lasuen Way, Stanford",
+      "lat": 37.4307,
+      "lon": -122.166,
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:19",
+      "oldest_show_date": null,
+      "value_domains": {
+        "event_type": [],
+        "ticket_status": [],
+        "spotify_source": []
+      },
+      "show_count": 0,
+      "sha256_16": "8f2cb5d555fb9721"
+    },
+    {
+      "venue_id": "funhouse",
+      "file": "funhouse/shows.json",
+      "city": "Seattle, WA",
+      "metro": "Seattle",
+      "address": "109 E Eastlake Ave",
+      "lat": 47.6189,
+      "lon": -122.3293,
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:23:45",
+      "oldest_show_date": "2026-12-09",
+      "value_domains": {
+        "event_type": [
+          "music"
+        ],
+        "ticket_status": [],
+        "spotify_source": [
+          "api"
+        ]
+      },
+      "show_count": 24,
+      "sha256_16": "86eea4f034e567ad"
+    },
+    {
+      "venue_id": "gamh",
+      "file": "gamh/shows.json",
+      "city": "San Francisco, CA",
+      "metro": "San Francisco",
+      "address": "859 O'Farrell St",
+      "lat": 37.7848,
+      "lon": -122.4188,
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:04",
+      "oldest_show_date": "2026-12-09",
+      "value_domains": {
+        "event_type": [
+          "music"
+        ],
+        "ticket_status": [
+          "on sale"
+        ],
+        "spotify_source": [
+          "api"
+        ]
+      },
+      "show_count": 44,
+      "sha256_16": "b4287fc8262abd36"
     },
     {
       "venue_id": "greek",
@@ -388,8 +388,8 @@
       "address": "2001 Gayley Rd",
       "lat": 37.8737,
       "lon": -122.2542,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:04:41",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:16",
       "oldest_show_date": "2027-04-15",
       "value_domains": {
         "event_type": [
@@ -405,7 +405,7 @@
         ]
       },
       "show_count": 6,
-      "sha256_16": "efde4b417b2da1a3"
+      "sha256_16": "1976b32fbf96bc1a"
     },
     {
       "venue_id": "holocene",
@@ -415,8 +415,8 @@
       "address": "1001 SE Morrison St",
       "lat": 45.5174,
       "lon": -122.6554,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:50",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:40",
       "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
@@ -432,8 +432,8 @@
           "api"
         ]
       },
-      "show_count": 49,
-      "sha256_16": "5fe5f656498ed247"
+      "show_count": 53,
+      "sha256_16": "93294f72f4e878c2"
     },
     {
       "venue_id": "humphreys",
@@ -443,8 +443,8 @@
       "address": "2241 Shelter Island Dr",
       "lat": 32.7169,
       "lon": -117.224,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:18",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:29",
       "oldest_show_date": null,
       "value_domains": {
         "event_type": [],
@@ -452,7 +452,7 @@
         "spotify_source": []
       },
       "show_count": 0,
-      "sha256_16": "ae834c604cabf500"
+      "sha256_16": "c530f1c35c91e1bb"
     },
     {
       "venue_id": "independent",
@@ -462,9 +462,9 @@
       "address": "628 Haight St",
       "lat": 37.7719,
       "lon": -122.433,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:02:41",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:14:50",
+      "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
           "music"
@@ -475,8 +475,8 @@
           "api"
         ]
       },
-      "show_count": 97,
-      "sha256_16": "28f8f4657ca41995"
+      "show_count": 100,
+      "sha256_16": "ba21fbc94ff5c617"
     },
     {
       "venue_id": "keller",
@@ -486,9 +486,9 @@
       "address": "222 SW Clay St",
       "lat": 45.5124,
       "lon": -122.6782,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:06:27",
-      "oldest_show_date": "2026-12-23",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:54",
+      "oldest_show_date": "2026-12-30",
       "value_domains": {
         "event_type": [
           "other",
@@ -502,8 +502,8 @@
           "api"
         ]
       },
-      "show_count": 59,
-      "sha256_16": "97fc9044e14268e5"
+      "show_count": 58,
+      "sha256_16": "aeb334d814415bf9"
     },
     {
       "venue_id": "moore",
@@ -513,8 +513,8 @@
       "address": "1932 2nd Ave",
       "lat": 47.6117,
       "lon": -122.3414,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:08:50",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:22:09",
       "oldest_show_date": "2026-12-11",
       "value_domains": {
         "event_type": [
@@ -531,7 +531,7 @@
         ]
       },
       "show_count": 50,
-      "sha256_16": "147fcf368929a1f0"
+      "sha256_16": "8dde216ec859e631"
     },
     {
       "venue_id": "musicbox",
@@ -541,9 +541,9 @@
       "address": "1337 India St",
       "lat": 32.7194,
       "lon": -117.1681,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:17",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:28",
+      "oldest_show_date": "2026-12-13",
       "value_domains": {
         "event_type": [
           "music",
@@ -551,14 +551,15 @@
         ],
         "ticket_status": [
           "on sale",
-          "not on sale"
+          "not on sale",
+          "sold out"
         ],
         "spotify_source": [
           "api"
         ]
       },
-      "show_count": 35,
-      "sha256_16": "a6fc847f894f35e6"
+      "show_count": 36,
+      "sha256_16": "273ca5beee9116c4"
     },
     {
       "venue_id": "neptune",
@@ -568,9 +569,9 @@
       "address": "1312 NE 41st St",
       "lat": 47.6611,
       "lon": -122.314,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:09:58",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:23:19",
+      "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
           "music",
@@ -585,8 +586,8 @@
           "api"
         ]
       },
-      "show_count": 94,
-      "sha256_16": "c4d3936a6ca87df6"
+      "show_count": 98,
+      "sha256_16": "7b325456027b1a98"
     },
     {
       "venue_id": "neumos",
@@ -596,9 +597,9 @@
       "address": "925 E Pike St",
       "lat": 47.614,
       "lon": -122.3196,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:10:13",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:23:40",
+      "oldest_show_date": "2026-12-11",
       "value_domains": {
         "event_type": [
           "music"
@@ -612,8 +613,8 @@
           "api"
         ]
       },
-      "show_count": 66,
-      "sha256_16": "56fbd7d3aa669f6e"
+      "show_count": 67,
+      "sha256_16": "db10476f7935c641"
     },
     {
       "venue_id": "pappy",
@@ -623,8 +624,8 @@
       "address": "53688 Pioneertown Rd",
       "lat": 34.1564,
       "lon": -116.493,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:19",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:30",
       "oldest_show_date": "2026-12-10",
       "value_domains": {
         "event_type": [
@@ -638,8 +639,8 @@
           "api"
         ]
       },
-      "show_count": 61,
-      "sha256_16": "9eaa0d86bad35694"
+      "show_count": 65,
+      "sha256_16": "b65b661a79a65a4a"
     },
     {
       "venue_id": "paramount",
@@ -649,8 +650,8 @@
       "address": "911 Pine St",
       "lat": 47.6132,
       "lon": -122.3314,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:07:44",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:21:02",
       "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
@@ -665,8 +666,8 @@
           "api"
         ]
       },
-      "show_count": 114,
-      "sha256_16": "627cd1445b2a5028"
+      "show_count": 116,
+      "sha256_16": "1f1df0d49ca859a8"
     },
     {
       "venue_id": "polarishall",
@@ -676,23 +677,23 @@
       "address": "635 N Killingsworth Ct",
       "lat": 45.5621,
       "lon": -122.6738,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:06:29",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:55",
+      "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
           "music"
         ],
         "ticket_status": [
-          "on sale",
-          "sold out"
+          "sold out",
+          "on sale"
         ],
         "spotify_source": [
           "api"
         ]
       },
-      "show_count": 51,
-      "sha256_16": "501d97185a859686"
+      "show_count": 52,
+      "sha256_16": "2a29442c9d02513f"
     },
     {
       "venue_id": "regency",
@@ -702,8 +703,8 @@
       "address": "1300 Van Ness Ave",
       "lat": 37.7878,
       "lon": -122.4216,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:04:20",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:05",
       "oldest_show_date": "2026-12-19",
       "value_domains": {
         "event_type": [
@@ -711,15 +712,16 @@
         ],
         "ticket_status": [
           "on sale",
-          "Get Tickets"
+          "Get Tickets",
+          "coming soon"
         ],
         "spotify_source": [
           "api",
           "feed"
         ]
       },
-      "show_count": 29,
-      "sha256_16": "20eca202d908ea8b"
+      "show_count": 32,
+      "sha256_16": "19939e1ccd6ddc22"
     },
     {
       "venue_id": "rickshawstop",
@@ -729,8 +731,8 @@
       "address": "155 Fell St",
       "lat": 37.776,
       "lon": -122.4205,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:09",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:22",
       "oldest_show_date": "2026-12-10",
       "value_domains": {
         "event_type": [
@@ -744,8 +746,8 @@
           "api"
         ]
       },
-      "show_count": 51,
-      "sha256_16": "17051e2d32aa0dcb"
+      "show_count": 53,
+      "sha256_16": "2c56c22a7f1cb9db"
     },
     {
       "venue_id": "roseland",
@@ -755,8 +757,8 @@
       "address": "8 NW 6th Ave",
       "lat": 45.5234,
       "lon": -122.6761,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:06:31",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:55",
       "oldest_show_date": "2026-12-12",
       "value_domains": {
         "event_type": [
@@ -771,8 +773,8 @@
           "api"
         ]
       },
-      "show_count": 31,
-      "sha256_16": "64931bdd81452080"
+      "show_count": 36,
+      "sha256_16": "1a7ef55632b2207b"
     },
     {
       "venue_id": "sfjazz",
@@ -782,8 +784,8 @@
       "address": "201 Franklin St",
       "lat": 37.7764,
       "lon": -122.4216,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:09",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:21",
       "oldest_show_date": "2026-12-11",
       "value_domains": {
         "event_type": [
@@ -795,7 +797,7 @@
         ]
       },
       "show_count": 89,
-      "sha256_16": "afb2bc8f9136f3f1"
+      "sha256_16": "eb1448696e6d1c53"
     },
     {
       "venue_id": "showbox",
@@ -805,22 +807,23 @@
       "address": "1426 1st Ave",
       "lat": 47.6085,
       "lon": -122.3395,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:10:05",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:23:27",
+      "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
           "music"
         ],
         "ticket_status": [
-          "on sale"
+          "on sale",
+          "coming soon"
         ],
         "spotify_source": [
           "api"
         ]
       },
-      "show_count": 47,
-      "sha256_16": "5644430399da287f"
+      "show_count": 49,
+      "sha256_16": "a531fed025c50d90"
     },
     {
       "venue_id": "showboxsodo",
@@ -830,8 +833,8 @@
       "address": "1700 1st Ave S",
       "lat": 47.588,
       "lon": -122.3339,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:10:07",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:23:31",
       "oldest_show_date": "2026-12-11",
       "value_domains": {
         "event_type": [
@@ -845,8 +848,8 @@
           "api"
         ]
       },
-      "show_count": 32,
-      "sha256_16": "d4cdfe85c0281803"
+      "show_count": 35,
+      "sha256_16": "5d224d9d925d5972"
     },
     {
       "venue_id": "thecasbah",
@@ -856,8 +859,8 @@
       "address": "2501 Kettner Blvd",
       "lat": 32.7303,
       "lon": -117.1718,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:15",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:26",
       "oldest_show_date": "2027-02-24",
       "value_domains": {
         "event_type": [
@@ -871,7 +874,7 @@
         ]
       },
       "show_count": 1,
-      "sha256_16": "955bf720c12053c4"
+      "sha256_16": "0a76f66997c462c4"
     },
     {
       "venue_id": "theobservatory",
@@ -881,8 +884,8 @@
       "address": "2891 University Ave",
       "lat": 32.748,
       "lon": -117.1313,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:16",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:27",
       "oldest_show_date": "2027-02-25",
       "value_domains": {
         "event_type": [
@@ -896,7 +899,7 @@
         ]
       },
       "show_count": 1,
-      "sha256_16": "3b016cd8a453a3b8"
+      "sha256_16": "ddaeab41b532f0f8"
     },
     {
       "venue_id": "thesound",
@@ -906,9 +909,9 @@
       "address": "2260 Jimmy Durante Blvd",
       "lat": 32.9758,
       "lon": -117.2617,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:05:14",
-      "oldest_show_date": "2026-12-08",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:24",
+      "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
           "music"
@@ -920,8 +923,8 @@
           "api"
         ]
       },
-      "show_count": 25,
-      "sha256_16": "222bbb969c797d39"
+      "show_count": 26,
+      "sha256_16": "0b5bd87bc41dc72f"
     },
     {
       "venue_id": "warfield",
@@ -931,22 +934,23 @@
       "address": "982 Market St",
       "lat": 37.7826,
       "lon": -122.4103,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:04:34",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:14",
       "oldest_show_date": "2026-12-11",
       "value_domains": {
         "event_type": [
           "music"
         ],
         "ticket_status": [
-          "on sale"
+          "on sale",
+          "coming soon"
         ],
         "spotify_source": [
           "api"
         ]
       },
-      "show_count": 23,
-      "sha256_16": "7448372601bf40e3"
+      "show_count": 24,
+      "sha256_16": "026fab6657681f73"
     },
     {
       "venue_id": "wonderball",
@@ -956,8 +960,8 @@
       "address": "123 NE Russell St",
       "lat": 45.5407,
       "lon": -122.6635,
-      "updated_at": "2026-12-08",
-      "fetched_at": "2026-12-08T01:06:32",
+      "updated_at": "2026-12-09",
+      "fetched_at": "2026-12-09T01:19:57",
       "oldest_show_date": "2026-12-09",
       "value_domains": {
         "event_type": [
@@ -972,7 +976,7 @@
         ]
       },
       "show_count": 28,
-      "sha256_16": "f0540b05ea24850d"
+      "sha256_16": "a6c5302db7a48593"
     }
   ]
 }

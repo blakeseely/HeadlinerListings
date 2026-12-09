@@ -36,61 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 25,
+  "scraped_at": "2026-12-09",
+  "count": 24,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Dread Crew Of Oddwood",
-          "apple_music": "https://music.apple.com/us/artist/the-dread-crew-of-oddwood/621138338",
-          "spotify": "https://open.spotify.com/artist/6zcmCjWWCCfegPGLlniQNg",
-          "confidence": 1.0,
-          "matched": "The Dread Crew of Oddwood",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kings and Queens of King County",
-          "apple_music": "https://music.apple.com/us/artist/kings-and-queens-of-king-county/6771857863",
-          "spotify": "https://open.spotify.com/artist/2By1x7skaOVYgY18ouihvt",
-          "confidence": 1.0,
-          "matched": "Kings and Queens of King County",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Crooked Notes",
-          "apple_music": "https://music.apple.com/us/artist/crooked-notes/1816169834",
-          "spotify": "https://open.spotify.com/artist/4laqs4eOqFiUWrmgyoIIbK",
-          "confidence": 1.0,
-          "matched": "Crooked Notes",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-08",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/the-dread-crew-of-oddwood-08-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -981,6 +929,16 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Arsenic Grin",
+          "apple_music": "https://music.apple.com/us/artist/arsenic-grin/1815644586",
+          "spotify": "https://open.spotify.com/artist/1wEMPi4Oa1cftVyVAVTDfj",
+          "confidence": 1.0,
+          "matched": "Arsenic Grin",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "multi_artist": true,
@@ -1271,26 +1229,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 25,
+      "music": 24,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 67,
-      "found": 60,
-      "exact": 58,
+      "unique_artists": 65,
+      "found": 58,
+      "exact": 56,
       "close": 0,
       "flagged": 2,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 67,
-      "linked": 59,
+      "unique_artists": 65,
+      "linked": 57,
       "venue": 0,
-      "api": 59,
+      "api": 57,
       "feed": 0,
-      "shows_with_link": 22
+      "shows_with_link": 21
     }
   }
 }

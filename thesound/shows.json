@@ -36,53 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 25,
+  "scraped_at": "2026-12-09",
+  "count": 26,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "by Alt 94.9's December to Remember",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: The Decemberists @ 44%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Moondough",
-          "apple_music": "https://music.apple.com/us/artist/moondough/1479465923",
-          "spotify": "https://open.spotify.com/artist/0kRKKlFroEhNFwLkonqTBv",
-          "confidence": 1.0,
-          "matched": "Moondough",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Young the Giant"
-      ],
-      "set_format": null,
-      "date": "2026-12-08",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/young-the-giant-the-sound-tickets/14339864?REFID=bupwebsite",
-      "ticket_status": "not on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -752,6 +708,79 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Guster",
+          "apple_music": "https://music.apple.com/us/artist/guster/148727",
+          "spotify": "https://open.spotify.com/artist/34XlPCFfB4vT7P1ekWq9Jc",
+          "confidence": 1.0,
+          "matched": "Guster",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Winter/Spring 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-10",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/guster-winterspring-2027-the-sound-tickets/15086073?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "$1.00 per ticket sold will be donated to REVERB. More info at reverb.org/ ."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Morgan Wallen Experience",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "close match: Morgan Wallen",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Ella Langley Experience",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "close match: Ella Langley",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-17",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-morgan-wallen-experience-w-the-sound-tickets/15088173?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "LSDREAM",
           "apple_music": "https://music.apple.com/us/artist/lsdream/1380448832",
           "spotify": "https://open.spotify.com/artist/3Hrqjumb6WHg2aAUHJHLND",
@@ -1000,26 +1029,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 25,
+      "music": 26,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 40,
+      "unique_artists": 41,
       "found": 36,
       "exact": 34,
       "close": 1,
       "flagged": 1,
-      "not_found": 4
+      "not_found": 5
     },
     "spotify": {
-      "unique_artists": 40,
-      "linked": 37,
+      "unique_artists": 41,
+      "linked": 39,
       "venue": 0,
-      "api": 37,
+      "api": 39,
       "feed": 0,
-      "shows_with_link": 24
+      "shows_with_link": 25
     }
   }
 }

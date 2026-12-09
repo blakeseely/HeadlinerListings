@@ -36,50 +36,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-08",
-  "count": 35,
+  "scraped_at": "2026-12-09",
+  "count": 36,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Womack Sisters",
-          "apple_music": "https://music.apple.com/us/artist/the-womack-sisters/1196425245",
-          "spotify": "https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s",
-          "confidence": 1.0,
-          "matched": "The Womack Sisters",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "The Emkays",
-          "apple_music": "https://music.apple.com/us/artist/the-emkays/1764545575",
-          "spotify": "https://open.spotify.com/artist/44lk4zUo0wqAIq30ylogoy",
-          "confidence": 1.0,
-          "matched": "The Emkays",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-08",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-womack-sisters-the-emkays-music-box-tickets/14280444?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -463,14 +422,14 @@
           "spotify_source": "api"
         },
         {
-          "name": "The Wicked",
-          "apple_music": "https://music.apple.com/us/artist/the-wicked/1346690632",
-          "spotify": "https://open.spotify.com/artist/5QV6oWVTz0ItsvCF4oubwO",
-          "confidence": 1.0,
-          "matched": "The Wicked",
+          "name": "The Wicked & AYCH",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
           "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
+          "spotify_label": "no confident match (closest: Bleed The Wicked Menace @ 65%)",
+          "spotify_source": null
         }
       ],
       "multi_artist": true,
@@ -1176,6 +1135,37 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Longest Johns",
+          "apple_music": "https://music.apple.com/us/artist/the-longest-johns/651499845",
+          "spotify": "https://open.spotify.com/artist/5k979N1TnPncUyqlXlaRSv",
+          "confidence": 1.0,
+          "matched": "The Longest Johns",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-03",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-longest-johns-music-box-tickets/15085753?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Too Many Zooz",
           "apple_music": "https://music.apple.com/us/artist/too-many-zooz/885114063",
           "spotify": "https://open.spotify.com/artist/72rZmJbRFSY6IFJAysfOdr",
@@ -1274,30 +1264,72 @@
       "age_rating": null,
       "note": null,
       "description": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Hazlett",
+          "apple_music": "https://music.apple.com/us/artist/hazlett/274443511",
+          "spotify": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH",
+          "confidence": 1.0,
+          "matched": "Hazlett",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Hunter Metts",
+          "apple_music": "https://music.apple.com/us/artist/hunter-metts/1455284216",
+          "spotify": "https://open.spotify.com/artist/1nQp0Yk9yxk2PJsXOtMR14",
+          "confidence": 1.0,
+          "matched": "Hunter Metts",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "The Comeback Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-06-04",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/hazlett-the-comeback-music-box-tickets/14348784?REFID=bupwebsite",
+      "ticket_status": "sold out",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 34,
+      "music": 35,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 49,
+      "unique_artists": 50,
       "found": 41,
       "exact": 35,
       "close": 0,
       "flagged": 6,
-      "not_found": 8
+      "not_found": 9
     },
     "spotify": {
-      "unique_artists": 49,
+      "unique_artists": 50,
       "linked": 40,
       "venue": 0,
       "api": 40,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 32
     }
   }
 }
