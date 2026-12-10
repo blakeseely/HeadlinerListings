@@ -7,7 +7,7 @@
   "metro": "San Francisco",
   "neighborhood": "Fillmore",
   "address": "1805 Geary Blvd",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,51 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 34,
+  "scraped_at": "2026-12-10",
+  "count": 33,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Jayhawks",
-          "apple_music": "https://music.apple.com/us/artist/the-jayhawks/1587874",
-          "spotify": "https://open.spotify.com/artist/2UDplVRprMbazU74Hq8OLl",
-          "confidence": 1.0,
-          "matched": "The Jayhawks",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Mary Gauthier",
-          "apple_music": "https://music.apple.com/us/artist/mary-gauthier/4288624",
-          "spotify": "https://open.spotify.com/artist/4SK1IgkcWWc5HC1TOBq1VS",
-          "confidence": 1.0,
-          "matched": "Mary Gauthier",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Celebrating 40 Years of The Jayhawks",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/sanctuary-park-tour-celebrating-40-years-san-francisco-california-12-09-2026/event/1C0064D0C756F6B6",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/sanctuary-park-tour-celebrating-40-years-san-francisco-california-12-09-2026/event/1C0064D0C756F6B6",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -121,7 +80,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -152,7 +112,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -183,7 +144,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -214,7 +176,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -256,7 +219,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -287,7 +251,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -429,7 +394,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 6:30pm / Show 7:30pm"
+      "description": "Doors 6:30pm / Show 7:30pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -571,7 +537,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 6:30pm / Show 7:30pm"
+      "description": "Doors 6:30pm / Show 7:30pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -623,7 +590,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 8:00pm / Show 9:00pm"
+      "description": "Doors 8:00pm / Show 9:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -654,7 +622,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -685,7 +654,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -716,7 +686,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -768,7 +739,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -799,7 +771,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -851,7 +824,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -913,7 +887,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -965,7 +940,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -996,7 +972,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1027,7 +1004,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1058,7 +1036,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1089,7 +1068,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1120,7 +1100,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1151,7 +1132,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1182,7 +1164,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1213,7 +1196,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1244,7 +1228,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1275,7 +1260,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1306,7 +1292,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm This shows is strictly 16+ (no exceptions)"
+      "description": "Doors 7:00pm / Show 8:00pm This shows is strictly 16+ (no exceptions)",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1337,7 +1324,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm This shows is strictly 16+ (no exceptions)"
+      "description": "Doors 7:00pm / Show 8:00pm This shows is strictly 16+ (no exceptions)",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1368,7 +1356,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm This shows is strictly 16+ (no exceptions)"
+      "description": "Doors 7:00pm / Show 8:00pm This shows is strictly 16+ (no exceptions)",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1420,7 +1409,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 6:00pm / Show 7:00pm"
+      "description": "Doors 6:00pm / Show 7:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1462,7 +1452,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1493,31 +1484,32 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm"
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 34,
+      "music": 33,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 48,
-      "found": 41,
-      "exact": 39,
+      "unique_artists": 46,
+      "found": 39,
+      "exact": 37,
       "close": 0,
       "flagged": 2,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 48,
-      "linked": 43,
+      "unique_artists": 46,
+      "linked": 41,
       "venue": 0,
-      "api": 43,
+      "api": 41,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 29
     }
   }
 }

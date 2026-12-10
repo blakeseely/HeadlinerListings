@@ -7,7 +7,7 @@
   "metro": "San Diego",
   "neighborhood": "Little Italy",
   "address": "1337 India St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 36,
+  "scraped_at": "2026-12-10",
+  "count": 37,
   "shows": [
     {
       "event_type": "music",
@@ -79,7 +80,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity."
+      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -121,7 +123,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity."
+      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -163,7 +166,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -207,7 +211,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -249,7 +254,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity."
+      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -280,7 +286,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -321,7 +328,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -362,7 +370,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -393,7 +402,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "We still shut the club down. The club just shuts down at 10 now. Welcome to Earlybirds Club, the dance party created for ladies who have sh*t to do in the morning! For 80s Night, we're going big: big hair, big feelings, bigger choruses, and songs that still know exactly how to wake up your whole body. 🎶 Tara Dikhof spinning 80s pop, new wave, rock, dance, and R&B 🪩 A judgment-free dance floor built on joy, kindness, and connection 👯‍♀️ Come solo, with your crew, in your 80s best, or exactly as you are 💖 10% of ticket proceeds support the Susie Lee Legacy Fund. 🌈 A women-centered space that welcomes trans and gender-expansive folks. We don't police identity at the door, but ask everyone to respect the intention of the space. 📸 Event photography and video may be used for promotion. Ticket purchase constitutes consent. Note: While we don't police identity at the door, we ask that everyone who purchases a ticket respects this as a safe space for women and gender-expansive folks. By purchasing tickets, you consent to event photography and video for promotional use."
+      "description": "We still shut the club down. The club just shuts down at 10 now. Welcome to Earlybirds Club, the dance party created for ladies who have sh*t to do in the morning! For 80s Night, we're going big: big hair, big feelings, bigger choruses, and songs that still know exactly how to wake up your whole body. 🎶 Tara Dikhof spinning 80s pop, new wave, rock, dance, and R&B 🪩 A judgment-free dance floor built on joy, kindness, and connection 👯‍♀️ Come solo, with your crew, in your 80s best, or exactly as you are 💖 10% of ticket proceeds support the Susie Lee Legacy Fund. 🌈 A women-centered space that welcomes trans and gender-expansive folks. We don't police identity at the door, but ask everyone to respect the intention of the space. 📸 Event photography and video may be used for promotion. Ticket purchase constitutes consent. Note: While we don't police identity at the door, we ask that everyone who purchases a ticket respects this as a safe space for women and gender-expansive folks. By purchasing tickets, you consent to event photography and video for promotional use.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -445,7 +455,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -487,7 +498,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -529,7 +541,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -560,7 +573,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -591,7 +605,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -622,7 +637,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -653,7 +669,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -684,7 +701,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -715,7 +733,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -746,7 +765,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "James Marriott has partnered with PLUS1 to support War Child. $1 from every ticket sold will help War Child to protect, educate, and stand up for the rights of children affected by war. Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity."
+      "description": "James Marriott has partnered with PLUS1 to support War Child. $1 from every ticket sold will help War Child to protect, educate, and stand up for the rights of children affected by war. Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -777,7 +797,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -818,7 +839,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -849,7 +871,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -880,7 +903,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -911,7 +935,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -942,7 +967,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -973,7 +999,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1004,7 +1031,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1035,7 +1063,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1066,7 +1095,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1097,7 +1127,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1128,7 +1159,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1159,7 +1191,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity."
+      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1190,7 +1223,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1221,7 +1255,40 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Marc Scibilia",
+          "apple_music": "https://music.apple.com/us/artist/marc-scibilia/260988047",
+          "spotify": "https://open.spotify.com/artist/4CHiVarfTsFhkFOk5vHS77",
+          "confidence": 1.0,
+          "matched": "Marc Scibilia",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Buffalo Summer World Tour 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-21",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/marc-scibilia-buffalo-music-box-tickets/15090883?REFID=bupwebsite",
+      "ticket_status": "on sale soon",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1263,7 +1330,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1305,31 +1373,32 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 36,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 50,
-      "found": 41,
-      "exact": 35,
+      "unique_artists": 51,
+      "found": 42,
+      "exact": 36,
       "close": 0,
       "flagged": 6,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 50,
-      "linked": 40,
+      "unique_artists": 51,
+      "linked": 41,
       "venue": 0,
-      "api": 40,
+      "api": 41,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 33
     }
   }
 }

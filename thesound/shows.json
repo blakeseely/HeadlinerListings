@@ -7,7 +7,7 @@
   "metro": "San Diego",
   "neighborhood": "Del Mar Fairgrounds",
   "address": "2260 Jimmy Durante Blvd",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,51 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 26,
+  "scraped_at": "2026-12-10",
+  "count": 25,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Cannons",
-          "apple_music": "https://music.apple.com/us/artist/cannons/65568551",
-          "spotify": "https://open.spotify.com/artist/7FtCyCJCJaxabYO7Uyda5B",
-          "confidence": 1.0,
-          "matched": "Cannons",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Tania Cassette",
-          "apple_music": "https://music.apple.com/us/artist/tania-cassette/1880035468",
-          "spotify": "https://open.spotify.com/artist/7b9ea1qYy8iXBCjGTWphtK",
-          "confidence": 1.0,
-          "matched": "Tania Cassette",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "pres by Alt 94.9's December 2 Remember",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/cannons-pres-by-the-sound-tickets/14339904?REFID=bupwebsite",
-      "ticket_status": "not on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -110,7 +69,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -141,7 +101,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -172,7 +133,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -214,7 +176,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -265,7 +228,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -296,7 +260,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -338,7 +303,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -380,7 +346,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "$1 from every ticket sold goes to support Portugal. The Man's community initiatives Pass The Mic and Frances Changed My Life. Pass The Mic is focused on building community resilience, empathy, and awareness through music, stories, art, education, and connectivity. The organization aims to convene and organize partnerships and projects informed by community need, then mobilize Portugal. The Man's listeners and supporters around that shared vision. Through the Frances Changed My Life campaign, Portugal. The Man is working to raise awareness and crucial funds to help change the future for Frances Gourley, and for all other kids and families navigating the emotional and financial toll of DHDDS and other Rare Diseases."
+      "description": "$1 from every ticket sold goes to support Portugal. The Man's community initiatives Pass The Mic and Frances Changed My Life. Pass The Mic is focused on building community resilience, empathy, and awareness through music, stories, art, education, and connectivity. The organization aims to convene and organize partnerships and projects informed by community need, then mobilize Portugal. The Man's listeners and supporters around that shared vision. Through the Frances Changed My Life campaign, Portugal. The Man is working to raise awareness and crucial funds to help change the future for Frances Gourley, and for all other kids and families navigating the emotional and financial toll of DHDDS and other Rare Diseases.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -411,7 +378,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -473,7 +441,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -504,7 +473,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "This show, originally scheduled for November 14 2026, has been rescheduled for February 20, 2027. All tickets purchased for the original date will be honored."
+      "description": "This show, originally scheduled for November 14 2026, has been rescheduled for February 20, 2027. All tickets purchased for the original date will be honored.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -535,7 +505,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "\"Abbie Gamboa is taking her new album, Have You Ever Looked Around And Realized Everything You Ever Wanted Is Right In Front Of Your Eyes, on the road. The 15-song record is a reckoning with gratitude. It asks what happens when you stop reaching for the next thing and see what God has already put in front of you. She's bringing new songs like \"\"Lean In,\"\" \"\"Everything You Ever Wanted,\"\" \"\"Ten Toes Down\"\" and \"\"Ways Of God\"\" alongside the songs that made pure a 80M-stream worship staple. Expect the raw, unrestrained voice listeners know her for, in a room built for honesty, tenderness and wholehearted worship. VIP doors open at 5:15PM (must arrive no later than 5:45 to receive VIP perks)"
+      "description": "\"Abbie Gamboa is taking her new album, Have You Ever Looked Around And Realized Everything You Ever Wanted Is Right In Front Of Your Eyes, on the road. The 15-song record is a reckoning with gratitude. It asks what happens when you stop reaching for the next thing and see what God has already put in front of you. She's bringing new songs like \"\"Lean In,\"\" \"\"Everything You Ever Wanted,\"\" \"\"Ten Toes Down\"\" and \"\"Ways Of God\"\" alongside the songs that made pure a 80M-stream worship staple. Expect the raw, unrestrained voice listeners know her for, in a room built for honesty, tenderness and wholehearted worship. VIP doors open at 5:15PM (must arrive no later than 5:45 to receive VIP perks)",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -566,7 +537,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -597,7 +569,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Backline is a 501(c)(3) non-profit that connects music industry professionals and their families with mental health and wellness resources. We are building a safer and more supported music industry by connecting our community with quality mental health care resources that understand this line of work."
+      "description": "Backline is a 501(c)(3) non-profit that connects music industry professionals and their families with mental health and wellness resources. We are building a safer and more supported music industry by connecting our community with quality mental health care resources that understand this line of work.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -628,7 +601,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -670,7 +644,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "$1 from every ticket sold goes to support Grace Potter's Grand Point Foundation and its mission to strengthen and sustain the arts in rural Vermont communities. Through grants, workshops, community partnerships, and creative programming, the Grand Point Foundation works to expand access to music and the arts, support local artists and organizations, and create meaningful opportunities for people of all ages to experience and participate in the arts."
+      "description": "$1 from every ticket sold goes to support Grace Potter's Grand Point Foundation and its mission to strengthen and sustain the arts in rural Vermont communities. Through grants, workshops, community partnerships, and creative programming, the Grand Point Foundation works to expand access to music and the arts, support local artists and organizations, and create meaningful opportunities for people of all ages to experience and participate in the arts.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -701,7 +676,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -732,7 +708,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "$1.00 per ticket sold will be donated to REVERB. More info at reverb.org/ ."
+      "description": "$1.00 per ticket sold will be donated to REVERB. More info at reverb.org/ .",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -774,7 +751,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -836,7 +814,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "LSDREAM has partnered with PLUS1 so that $1 per ticket goes to supporting the Child Mind Institute's work advancing scientific research of the developing brain and supporting children's mental health; and The Jed Foundation and their work protecting emotional health and preventing suicide for our nation's teens and young adults."
+      "description": "LSDREAM has partnered with PLUS1 so that $1 per ticket goes to supporting the Child Mind Institute's work advancing scientific research of the developing brain and supporting children's mental health; and The Jed Foundation and their work protecting emotional health and preventing suicide for our nation's teens and young adults.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -867,7 +846,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -909,7 +889,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -940,7 +921,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "THIS SHOW WAS MOVED FROM BELLY UP IN SOLANA BEACH. ALL TICKETS PURCHASED FOR THE ORIGINAL VENUE WILL BE HONORED."
+      "description": "THIS SHOW WAS MOVED FROM BELLY UP IN SOLANA BEACH. ALL TICKETS PURCHASED FOR THE ORIGINAL VENUE WILL BE HONORED.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -982,7 +964,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Buyers will receive an email approximately three days prior to the show date with VIP details, sent to the email address submitted at time of purchase. One More Time VIP, the artist, tour, promoter, ticketing company, venue or any other affiliated parties are not responsible for outdated or inaccurate information provided by or to the consumer. VIP merchandise will be distributed at the show."
+      "description": "Buyers will receive an email approximately three days prior to the show date with VIP details, sent to the email address submitted at time of purchase. One More Time VIP, the artist, tour, promoter, ticketing company, venue or any other affiliated parties are not responsible for outdated or inaccurate information provided by or to the consumer. VIP merchandise will be distributed at the show.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1024,31 +1007,32 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 26,
+      "music": 25,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 41,
-      "found": 36,
-      "exact": 34,
+      "unique_artists": 39,
+      "found": 34,
+      "exact": 32,
       "close": 1,
       "flagged": 1,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 41,
-      "linked": 39,
+      "unique_artists": 39,
+      "linked": 37,
       "venue": 0,
-      "api": 39,
+      "api": 37,
       "feed": 0,
-      "shows_with_link": 25
+      "shows_with_link": 24
     }
   }
 }

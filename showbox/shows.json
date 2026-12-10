@@ -7,7 +7,7 @@
   "metro": "Seattle",
   "neighborhood": "Downtown",
   "address": "1426 1st Ave",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,51 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Yaelokre",
-          "apple_music": "https://music.apple.com/us/artist/yaelokre/1722325489",
-          "spotify": "https://open.spotify.com/artist/3rRyfgGByetsaaujkjQ7rY",
-          "confidence": 1.0,
-          "matched": "Yaelokre",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Ben Caplan",
-          "apple_music": "https://music.apple.com/us/artist/ben-caplan/477212909",
-          "spotify": "https://open.spotify.com/artist/5eKwTB9ociIYxmAsVR0kXp",
-          "confidence": 1.0,
-          "matched": "Ben Caplan",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1489846/yaelokre-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1489846",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -131,7 +90,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -173,7 +133,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -204,7 +165,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -246,7 +208,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -308,7 +271,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -339,7 +303,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -381,7 +346,8 @@
       "room": null,
       "age_rating": "18 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -423,7 +389,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -454,7 +421,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -485,7 +453,8 @@
       "room": null,
       "age_rating": "18 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -516,7 +485,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -558,7 +528,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -589,7 +560,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -620,7 +592,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -651,7 +624,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -682,7 +656,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -713,7 +688,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -744,7 +720,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -775,7 +752,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -817,7 +795,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -848,7 +827,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -879,7 +859,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -910,7 +891,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -941,7 +923,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -972,7 +955,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1014,7 +998,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1045,7 +1030,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1087,7 +1073,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1129,7 +1116,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1171,7 +1159,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1202,7 +1191,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1244,7 +1234,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1286,7 +1277,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1328,7 +1320,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1390,7 +1383,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1432,7 +1426,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1463,7 +1458,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1494,7 +1490,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1556,7 +1553,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1575,7 +1573,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": null,
+      "show_title": "The Ends of the Earth Tour Continues Westward",
       "presenters": [],
       "set_format": null,
       "date": "2027-04-28",
@@ -1587,7 +1585,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1629,7 +1628,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1671,7 +1671,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1713,7 +1714,40 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Hurray For The Riff Raff",
+          "apple_music": "https://music.apple.com/us/artist/hurray-for-the-riff-raff/301631355",
+          "spotify": "https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt",
+          "confidence": 1.0,
+          "matched": "Hurray for the Riff Raff",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Utopian Impulse Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-18",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.axs.com/events/1732897/hurray-for-the-riff-raff-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1732897",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1755,7 +1789,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1786,7 +1821,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1817,7 +1853,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1848,7 +1885,8 @@
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1890,7 +1928,8 @@
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
@@ -1901,18 +1940,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 77,
-      "found": 71,
-      "exact": 64,
+      "unique_artists": 76,
+      "found": 70,
+      "exact": 63,
       "close": 2,
       "flagged": 5,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 77,
-      "linked": 70,
+      "unique_artists": 76,
+      "linked": 69,
       "venue": 0,
-      "api": 70,
+      "api": 69,
       "feed": 0,
       "shows_with_link": 45
     }

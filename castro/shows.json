@@ -7,7 +7,7 @@
   "metro": "San Francisco",
   "neighborhood": "Castro",
   "address": "429 Castro St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 51,
+  "scraped_at": "2026-12-10",
+  "count": 52,
   "shows": [
     {
       "event_type": "music",
@@ -68,7 +69,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "A History Worth Repeating: Songs and Stories from Lucius An Evening With",
-      "description": "Rooted in mirrored kinship and a captivating vocal blend, Lucius — the Grammy-nominated indie-pop duo of Jess Wolfe and Holly Laessig — are songwriters of rare emotional precision, building one of contemporary music’s most enchanting, harmonic sounds. Their voices, described by the Los Angeles Times as “otherworldly,” move in perfect tandem: two instruments so attuned they read as one. Rolling Stone called their most recent album, 2025’s self-titled “the best album of their career” — a distinction earned through hard-won vulnerability, as Wolfe and Laessig turn inward to explore motherhood, relationships, and the quiet complexities of a life shared. The New Yorker wrote that the record “reaches the pinnacle of a vibrant, harmonic enterprise.” The arc of their catalog is one of continuous, confident evolution. Their debut, Wildewoman, announced a singular voice — dual lead vocals wrapped in retro charm, which The New York Times praised the live show that year as “the best musical performance of any kind.” Good Grief introduced a sleeker, synth-driven palette, while Second Nature — produced by Brandi Carlile and Dave Cobb — was celebrated by the Los Angeles Times with its “lush synth"
+      "description": "Rooted in mirrored kinship and a captivating vocal blend, Lucius — the Grammy-nominated indie-pop duo of Jess Wolfe and Holly Laessig — are songwriters of rare emotional precision, building one of contemporary music’s most enchanting, harmonic sounds. Their voices, described by the Los Angeles Times as “otherworldly,” move in perfect tandem: two instruments so attuned they read as one. Rolling Stone called their most recent album, 2025’s self-titled “the best album of their career” — a distinction earned through hard-won vulnerability, as Wolfe and Laessig turn inward to explore motherhood, relationships, and the quiet complexities of a life shared. The New Yorker wrote that the record “reaches the pinnacle of a vibrant, harmonic enterprise.” The arc of their catalog is one of continuous, confident evolution. Their debut, Wildewoman, announced a singular voice — dual lead vocals wrapped in retro charm, which The New York Times praised the live show that year as “the best musical performance of any kind.” Good Grief introduced a sleeker, synth-driven palette, while Second Nature — produced by Brandi Carlile and Dave Cobb — was celebrated by the Los Angeles Times with its “lush synth",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -110,7 +112,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "The Keepers Tour",
-      "description": "Tiny Habits were still students in Boston when they began gaining recognition for the harmony-focused song covers recorded in their dorm stairwell and posted to millions of listeners on TikTok. They released their first EP of original songs, Tiny Things, in April 2023 and soon earned a spot opening for Gracie Abrams on her ‘Good Riddance Tour’ in North American and Australia. Later that year they hit the road again supporting Noah Kahan in Europe on the ‘Stick Season Tour’. Since their debut they have toured with music legends like James Taylor, Sarah McLachlan, Lake Street Dive, and Vance Joy. They performed with Lizzy McAlpine on her Tiny Desk concert, harmonized with Kacey Musgraves, Marcus Mumford, Matty Healy, and Laufey among many others. The band were recently profiled in The New Yorker which touted them “The Prodigies of Harmonies,” and count fans from the late great David Crosby to Phoebe Bridgers and Elton John, who called them “delicious.” Ann Powers of NPR Music exclaimed “Can’t wait for this vocal trio’s debut album to take the world by storm.” The Habits released their debut album ‘All For Something’ via Mom+Pop records in May of 2024. The record has garnered over 50"
+      "description": "Tiny Habits were still students in Boston when they began gaining recognition for the harmony-focused song covers recorded in their dorm stairwell and posted to millions of listeners on TikTok. They released their first EP of original songs, Tiny Things, in April 2023 and soon earned a spot opening for Gracie Abrams on her ‘Good Riddance Tour’ in North American and Australia. Later that year they hit the road again supporting Noah Kahan in Europe on the ‘Stick Season Tour’. Since their debut they have toured with music legends like James Taylor, Sarah McLachlan, Lake Street Dive, and Vance Joy. They performed with Lizzy McAlpine on her Tiny Desk concert, harmonized with Kacey Musgraves, Marcus Mumford, Matty Healy, and Laufey among many others. The band were recently profiled in The New Yorker which touted them “The Prodigies of Harmonies,” and count fans from the late great David Crosby to Phoebe Bridgers and Elton John, who called them “delicious.” Ann Powers of NPR Music exclaimed “Can’t wait for this vocal trio’s debut album to take the world by storm.” The Habits released their debut album ‘All For Something’ via Mom+Pop records in May of 2024. The record has garnered over 50",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -152,7 +155,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "If you ever feel as if music has lost its capacity for surprise, the beguiling wonder and infinite creativity of Yaelokre will respark your belief. The Filipino-Icelandic artist – real name Keath Ósk (they/it) – fuses three imaginative strands to their visionary expression: intimate, innocent folk infused with leftfield surrealism and instant pop accessibility; artwork which is intricately detailed and beautifully alluring; and storytelling which brings personal experience and poetry into rich, fable-like narratives. What’s more, all three of these elements are crafted by this one visionary artist. The scale of the fantastical world they have created is vast, both in terms of narrative and lore. But its essence is relatively simple. The songs are set in the fictional world of Meadowlark and chart the adventures of four masked children who comprise a musical ensemble known at The Lark: Cole Seymour, Clémente Dearworth, Peregrine August, and Kingsley. They perform as representatives of The Harkers, mythical beings who express the fundamental principles of nature, wonder and chaos. What’s more, Yaelokre voices all of the different characters within their universe. This immersive, esca"
+      "description": "If you ever feel as if music has lost its capacity for surprise, the beguiling wonder and infinite creativity of Yaelokre will respark your belief. The Filipino-Icelandic artist – real name Keath Ósk (they/it) – fuses three imaginative strands to their visionary expression: intimate, innocent folk infused with leftfield surrealism and instant pop accessibility; artwork which is intricately detailed and beautifully alluring; and storytelling which brings personal experience and poetry into rich, fable-like narratives. What’s more, all three of these elements are crafted by this one visionary artist. The scale of the fantastical world they have created is vast, both in terms of narrative and lore. But its essence is relatively simple. The songs are set in the fictional world of Meadowlark and chart the adventures of four masked children who comprise a musical ensemble known at The Lark: Cole Seymour, Clémente Dearworth, Peregrine August, and Kingsley. They perform as representatives of The Harkers, mythical beings who express the fundamental principles of nature, wonder and chaos. What’s more, Yaelokre voices all of the different characters within their universe. This immersive, esca",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -194,7 +198,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "This event is"
+      "description": "This event is",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -236,7 +241,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "After two EPs and an illuminating start to his career, Grammy Award-winning saxophonist Venna releases his debut album, MALIK. For Venna, it’s been a whirlwind of a journey to arrive at this point. He’s spent the better part of three years on the road touring, while coming back to London intermittently. In the spaces he finds himself in as a musician, he’s often the youngest in the room. This period gave him the confidence to embark on this next stage of his career. “Every experience, every memory, every conversation, anything new, any encounter has influenced how this album sounds. I might like a particular guitar tone from it, and then I bring it into my world. Everything has come and conjured into one place, and it’s beautiful to also hear and see,” Venna says. Speaking on how he found the words to sing: “Does anyone really have the words to say? I don’t know. I don’t know if I had the words to say. I just conjured words and thoughts and tried to make art out of it.” Featuring vocals from Jorja Smith, Cari, Leon Thomas, Smino, MIKE, and himself, MALIK is where listeners can get lost and find themselves again. The album also features a long list of musicians including Rocco Palla"
+      "description": "After two EPs and an illuminating start to his career, Grammy Award-winning saxophonist Venna releases his debut album, MALIK. For Venna, it’s been a whirlwind of a journey to arrive at this point. He’s spent the better part of three years on the road touring, while coming back to London intermittently. In the spaces he finds himself in as a musician, he’s often the youngest in the room. This period gave him the confidence to embark on this next stage of his career. “Every experience, every memory, every conversation, anything new, any encounter has influenced how this album sounds. I might like a particular guitar tone from it, and then I bring it into my world. Everything has come and conjured into one place, and it’s beautiful to also hear and see,” Venna says. Speaking on how he found the words to sing: “Does anyone really have the words to say? I don’t know. I don’t know if I had the words to say. I just conjured words and thoughts and tried to make art out of it.” Featuring vocals from Jorja Smith, Cari, Leon Thomas, Smino, MIKE, and himself, MALIK is where listeners can get lost and find themselves again. The album also features a long list of musicians including Rocco Palla",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -267,7 +273,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "The Warm Me Up Holiday Tour",
-      "description": "Since first stepping into the pop spotlight at age 17, Miami-born singer/songwriter David Archuleta has embodied the kind of genuine star power that can’t be manufactured. After years of dazzling audiences with his radiant personality and phenomenal voice; a journey that’s included turning out multiple platinum-selling hits, achieving global acclaim, and emerging as an undeniable fixture in pop-culture. As witnessed on his Earthly Delights EP and headlining tour throughout 2025, the collection of works included the worldwide hit single,“Crème Brulée,” that has surpassed over 8 million streams, “Dulce Amore” & “Can I Call You,”David continues to share new sides of himself. He shares, “I’m in my indulgence mode when it comes to giving into my sensuality. Something I always villainized before. There’s something sweet about being naughty. And it’s actually helped me to get in touch with more tender vulnerable parts of myself. So Earthly Delights took in the pleasures of what I always thought would keep me out of heaven.” His latest triumphs include…winning the 2024 GLAAD Media Award for Outstanding Breakthrough Music Artist, being honored by the HRC/Human Rights Campaign in 2025 with t"
+      "description": "Since first stepping into the pop spotlight at age 17, Miami-born singer/songwriter David Archuleta has embodied the kind of genuine star power that can’t be manufactured. After years of dazzling audiences with his radiant personality and phenomenal voice; a journey that’s included turning out multiple platinum-selling hits, achieving global acclaim, and emerging as an undeniable fixture in pop-culture. As witnessed on his Earthly Delights EP and headlining tour throughout 2025, the collection of works included the worldwide hit single,“Crème Brulée,” that has surpassed over 8 million streams, “Dulce Amore” & “Can I Call You,”David continues to share new sides of himself. He shares, “I’m in my indulgence mode when it comes to giving into my sensuality. Something I always villainized before. There’s something sweet about being naughty. And it’s actually helped me to get in touch with more tender vulnerable parts of myself. So Earthly Delights took in the pleasures of what I always thought would keep me out of heaven.” His latest triumphs include…winning the 2024 GLAAD Media Award for Outstanding Breakthrough Music Artist, being honored by the HRC/Human Rights Campaign in 2025 with t",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -309,7 +316,8 @@
       "room": null,
       "age_rating": "18+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -340,7 +348,8 @@
       "room": null,
       "age_rating": null,
       "note": "in 35mm",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -371,7 +380,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "1 Night, 3 Shows!",
-      "description": "Let your spirits soar with music, laughter, and a healthy dose of holiday sparkle! Whether you’re humming along to Sleigh Ride, singing It’s the Most Wonderful Time of the Year, or grooving to holiday hits from Elton John, Ariana Grande, and Celine Dion, SFGMC has your soundtrack to the season covered. Heartfelt, hilarious, and fabulously festive, Holiday Spectacular brings families, friends, and chosen family together for a tradition that shines brighter every year"
+      "description": "Let your spirits soar with music, laughter, and a healthy dose of holiday sparkle! Whether you’re humming along to Sleigh Ride, singing It’s the Most Wonderful Time of the Year, or grooving to holiday hits from Elton John, Ariana Grande, and Celine Dion, SFGMC has your soundtrack to the season covered. Heartfelt, hilarious, and fabulously festive, Holiday Spectacular brings families, friends, and chosen family together for a tradition that shines brighter every year",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -402,7 +412,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "1 Night, 3 Shows!",
-      "description": "Let your spirits soar with music, laughter, and a healthy dose of holiday sparkle! Whether you’re humming along to Sleigh Ride, singing It’s the Most Wonderful Time of the Year, or grooving to holiday hits from Elton John, Ariana Grande, and Celine Dion, SFGMC has your soundtrack to the season covered. Heartfelt, hilarious, and fabulously festive, Holiday Spectacular brings families, friends, and chosen family together for a tradition that shines brighter every year"
+      "description": "Let your spirits soar with music, laughter, and a healthy dose of holiday sparkle! Whether you’re humming along to Sleigh Ride, singing It’s the Most Wonderful Time of the Year, or grooving to holiday hits from Elton John, Ariana Grande, and Celine Dion, SFGMC has your soundtrack to the season covered. Heartfelt, hilarious, and fabulously festive, Holiday Spectacular brings families, friends, and chosen family together for a tradition that shines brighter every year",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -433,7 +444,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "1 Night, 3 Shows!",
-      "description": "Let your spirits soar with music, laughter, and a healthy dose of holiday sparkle! Whether you’re humming along to Sleigh Ride, singing It’s the Most Wonderful Time of the Year, or grooving to holiday hits from Elton John, Ariana Grande, and Celine Dion, SFGMC has your soundtrack to the season covered. Heartfelt, hilarious, and fabulously festive, Holiday Spectacular brings families, friends, and chosen family together for a tradition that shines brighter every year"
+      "description": "Let your spirits soar with music, laughter, and a healthy dose of holiday sparkle! Whether you’re humming along to Sleigh Ride, singing It’s the Most Wonderful Time of the Year, or grooving to holiday hits from Elton John, Ariana Grande, and Celine Dion, SFGMC has your soundtrack to the season covered. Heartfelt, hilarious, and fabulously festive, Holiday Spectacular brings families, friends, and chosen family together for a tradition that shines brighter every year",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -475,7 +487,8 @@
       "room": null,
       "age_rating": null,
       "note": "New Year's Eve!",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -506,7 +519,8 @@
       "room": null,
       "age_rating": "18+",
       "note": "REVERIE TOUR",
-      "description": "With an ethos rooted in exploration, STS9 has been a sonic pioneer for two decades. Using electronic and acoustic means, the instrumental five-piece—comprised of Hunter Brown (guitar/programming), Jeffree Lerner (percussion), David Phipps (keyboards), Zach Velmer (drums), and Alana Rocklin (bass)—channels the primordial and celestial, producing a cutting-edge sound that has forged a path for multiple generations of electronic dance music. STS9’s innate sense of innovation is grounded by the group’s desire to forge universal connections. Seamlessly integrating their exploratory and improvisation-based music with a fully immersive light show, each performance is a transcendent celebration of humanity. With the help of the group’s dedicated fanbase, STS9 has performed countless shows nationwide and consistently sells out venues like the legendary Red Rocks Amphitheater, where they have played over 30 times. The group has been honored with induction into the Colorado Music Hall of Fame and earns headlining slots at countless music festivals across the country. The group continues to find ways to build community, consistently spearheading charitable efforts with their own Just Thanks Fo"
+      "description": "With an ethos rooted in exploration, STS9 has been a sonic pioneer for two decades. Using electronic and acoustic means, the instrumental five-piece—comprised of Hunter Brown (guitar/programming), Jeffree Lerner (percussion), David Phipps (keyboards), Zach Velmer (drums), and Alana Rocklin (bass)—channels the primordial and celestial, producing a cutting-edge sound that has forged a path for multiple generations of electronic dance music. STS9’s innate sense of innovation is grounded by the group’s desire to forge universal connections. Seamlessly integrating their exploratory and improvisation-based music with a fully immersive light show, each performance is a transcendent celebration of humanity. With the help of the group’s dedicated fanbase, STS9 has performed countless shows nationwide and consistently sells out venues like the legendary Red Rocks Amphitheater, where they have played over 30 times. The group has been honored with induction into the Colorado Music Hall of Fame and earns headlining slots at countless music festivals across the country. The group continues to find ways to build community, consistently spearheading charitable efforts with their own Just Thanks Fo",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -537,7 +551,8 @@
       "room": null,
       "age_rating": "18+",
       "note": "REVERIE TOUR",
-      "description": "With an ethos rooted in exploration, STS9 has been a sonic pioneer for two decades. Using electronic and acoustic means, the instrumental five-piece—comprised of Hunter Brown (guitar/programming), Jeffree Lerner (percussion), David Phipps (keyboards), Zach Velmer (drums), and Alana Rocklin (bass)—channels the primordial and celestial, producing a cutting-edge sound that has forged a path for multiple generations of electronic dance music. STS9’s innate sense of innovation is grounded by the group’s desire to forge universal connections. Seamlessly integrating their exploratory and improvisation-based music with a fully immersive light show, each performance is a transcendent celebration of humanity. With the help of the group’s dedicated fanbase, STS9 has performed countless shows nationwide and consistently sells out venues like the legendary Red Rocks Amphitheater, where they have played over 30 times. The group has been honored with induction into the Colorado Music Hall of Fame and earns headlining slots at countless music festivals across the country. The group continues to find ways to build community, consistently spearheading charitable efforts with their own Just Thanks Fo"
+      "description": "With an ethos rooted in exploration, STS9 has been a sonic pioneer for two decades. Using electronic and acoustic means, the instrumental five-piece—comprised of Hunter Brown (guitar/programming), Jeffree Lerner (percussion), David Phipps (keyboards), Zach Velmer (drums), and Alana Rocklin (bass)—channels the primordial and celestial, producing a cutting-edge sound that has forged a path for multiple generations of electronic dance music. STS9’s innate sense of innovation is grounded by the group’s desire to forge universal connections. Seamlessly integrating their exploratory and improvisation-based music with a fully immersive light show, each performance is a transcendent celebration of humanity. With the help of the group’s dedicated fanbase, STS9 has performed countless shows nationwide and consistently sells out venues like the legendary Red Rocks Amphitheater, where they have played over 30 times. The group has been honored with induction into the Colorado Music Hall of Fame and earns headlining slots at countless music festivals across the country. The group continues to find ways to build community, consistently spearheading charitable efforts with their own Just Thanks Fo",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -568,7 +583,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -599,7 +615,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "YOU. CAN. DANCE. Tour & RHOSL Season 7 Watch Party",
-      "description": "MEREDITH MARKS IS AN INTERNATIONAL DJ, ENTERTAINMENT MOGUL, AND ENTREPRENEUR, CELEBRATED FOR HER HIGH-ENERGY SETS THAT BLEND HOUSE, POP, AND UNEXPECTED, CROWD-IGNITING TWISTS. A CULTURAL FORCE THROUGH BRAVO TV’S THE REAL HOUSEWIVES OF SALT LAKE CITY, SHE BRINGS EFFORTLESS GLAMOUR, MODERN STYLE, AND A REFINED MUSICAL AESTHETIC TO EVERY PERFORMANCE. MEREDITH’S WORK SPANS CONCERT HALLS, LUXURY HOTELS, NIGHTLIFE DESTINATIONS, PRIVATE CELEBRATIONS, AND HIGH-IMPACT BRAND ACTIVATIONS, SOLIDIFYING HER STATUS AS A SOUGHT-AFTER PRESENCE FOR EXPERIENCE-DRIVEN EVENTS. A CHAMPION OF INCLUSIVITY, MEREDITH REGULARLY HEADLINES PRIDE-AFFILIATED EVENTS, CURATING SPACES THAT FEEL WELCOMING, CELEBRATORY, AND ELECTRIC. HER COMMITMENT TO COMMUNITY-COMBINED WITH HER DISTINCTIVE SOUND- HAS MADE HER A FAVORITE WITH DIVERSE AUDIENCES AROUND THE WORLD. RENOWNED FOR HER EDITORIAL EDGE AND IMPECCABLE TASTE, MEREDITH CREATES IMMERSIVE, HIGH-GLOSS MOMENTS THAT REFLECT HER ICONIC PERSONAL STYLE. AS SHE CONTINUES TO GROW HER GLOBAL DI PORTFOLIO, MEREDITH DELIVERS A UNIQUELY POWERFUL FUSION OF STYLE, ENERGY, INCLUSIVITY, AND LUXURY-REDEFINING WHAT MODERN DJ CULTURE CAN BE"
+      "description": "MEREDITH MARKS IS AN INTERNATIONAL DJ, ENTERTAINMENT MOGUL, AND ENTREPRENEUR, CELEBRATED FOR HER HIGH-ENERGY SETS THAT BLEND HOUSE, POP, AND UNEXPECTED, CROWD-IGNITING TWISTS. A CULTURAL FORCE THROUGH BRAVO TV’S THE REAL HOUSEWIVES OF SALT LAKE CITY, SHE BRINGS EFFORTLESS GLAMOUR, MODERN STYLE, AND A REFINED MUSICAL AESTHETIC TO EVERY PERFORMANCE. MEREDITH’S WORK SPANS CONCERT HALLS, LUXURY HOTELS, NIGHTLIFE DESTINATIONS, PRIVATE CELEBRATIONS, AND HIGH-IMPACT BRAND ACTIVATIONS, SOLIDIFYING HER STATUS AS A SOUGHT-AFTER PRESENCE FOR EXPERIENCE-DRIVEN EVENTS. A CHAMPION OF INCLUSIVITY, MEREDITH REGULARLY HEADLINES PRIDE-AFFILIATED EVENTS, CURATING SPACES THAT FEEL WELCOMING, CELEBRATORY, AND ELECTRIC. HER COMMITMENT TO COMMUNITY-COMBINED WITH HER DISTINCTIVE SOUND- HAS MADE HER A FAVORITE WITH DIVERSE AUDIENCES AROUND THE WORLD. RENOWNED FOR HER EDITORIAL EDGE AND IMPECCABLE TASTE, MEREDITH CREATES IMMERSIVE, HIGH-GLOSS MOMENTS THAT REFLECT HER ICONIC PERSONAL STYLE. AS SHE CONTINUES TO GROW HER GLOBAL DI PORTFOLIO, MEREDITH DELIVERS A UNIQUELY POWERFUL FUSION OF STYLE, ENERGY, INCLUSIVITY, AND LUXURY-REDEFINING WHAT MODERN DJ CULTURE CAN BE",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -641,7 +658,8 @@
       "room": null,
       "age_rating": null,
       "note": "IN THE MOUNTAIN IN THE CLOUD - 15 Year Anniversary",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -672,7 +690,8 @@
       "room": null,
       "age_rating": null,
       "note": "Rumours Rave: 50 Years of Rotation",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -714,7 +733,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -745,7 +765,8 @@
       "room": null,
       "age_rating": null,
       "note": "Two Nights!",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -776,7 +797,8 @@
       "room": null,
       "age_rating": null,
       "note": "2nd Show Added by Popular Demand!",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -818,7 +840,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "Evoking the ocean and guided by the spirit of travel, The Hip Abduction pilot a sonic expedition past genre barriers. The band is the moniker for singer/songwriter David New who writes and produces music in between travel excursions and touring. Live shows morph into a versatile musical ensemble consisting of Matt Poynter (drums), Chris Powers (bass), Justino Walker (guitar, vocals, ngoni), and Cody Moore (keys, sax); each of whom have a mutual appreciation for African (Afrobeat/Soukous/Malian Blues), Reggae, and American (jam/electronic/indie) music. Since 2012, the band has played almost every noteworthy music festival in the country, has landed major TV/Movie syncs and Sirius Xm radio spins, have 750k+ mo listeners on Spotify, have provided direct cross country tour support for artists like Dirty Heads, Galactic, Slightly Stoopid, The Revivalists, and who’s highly energized live show have landed the 5-piece a sizable fanbase across the US and Canada"
+      "description": "Evoking the ocean and guided by the spirit of travel, The Hip Abduction pilot a sonic expedition past genre barriers. The band is the moniker for singer/songwriter David New who writes and produces music in between travel excursions and touring. Live shows morph into a versatile musical ensemble consisting of Matt Poynter (drums), Chris Powers (bass), Justino Walker (guitar, vocals, ngoni), and Cody Moore (keys, sax); each of whom have a mutual appreciation for African (Afrobeat/Soukous/Malian Blues), Reggae, and American (jam/electronic/indie) music. Since 2012, the band has played almost every noteworthy music festival in the country, has landed major TV/Movie syncs and Sirius Xm radio spins, have 750k+ mo listeners on Spotify, have provided direct cross country tour support for artists like Dirty Heads, Galactic, Slightly Stoopid, The Revivalists, and who’s highly energized live show have landed the 5-piece a sizable fanbase across the US and Canada",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -860,7 +883,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "Richard Thompson’s musical influence cannot be overstated. Having co-founded the groundbreaking group Fairport Convention as a teenager in the ‘60s, he and his bandmates invented the distinctive strain of British Folk Rock. He left the group by the age of21 which was followed by a decade long musical partnership with his then-wife Linda, to over 30 years as a highly successful solo artist. In 2011, Thompson received an OBE (Order of the British Empire) personally bestowed upon him by Queen Elizabeth II at Buckingham Palace. The Los Angeles Times called him “the finest rock songwriter after Dylan and the best electric guitarist since Hendrix” and Rolling Stone has named him one of the Top 100 Guitarists of All Time. He has received lifetime achievement awards for songwriting from the BBC Radio 2 Awards, the Americana Music Association, and was awarded the prestigious Ivor Novello Award. His song “1952 Vincent Black Lightning” was named one of TIME Magazine’s “100 Greatest Songs Since 1923.”A wide range of musicians have recorded Thompson’s songs including Robert Plant, Elvis Costello, R.E.M., Sleater-Kinney, Del McCoury, Bonnie Raitt, Tom Jones, David Byrne, Don Henley, Los Lobos, a"
+      "description": "Richard Thompson’s musical influence cannot be overstated. Having co-founded the groundbreaking group Fairport Convention as a teenager in the ‘60s, he and his bandmates invented the distinctive strain of British Folk Rock. He left the group by the age of21 which was followed by a decade long musical partnership with his then-wife Linda, to over 30 years as a highly successful solo artist. In 2011, Thompson received an OBE (Order of the British Empire) personally bestowed upon him by Queen Elizabeth II at Buckingham Palace. The Los Angeles Times called him “the finest rock songwriter after Dylan and the best electric guitarist since Hendrix” and Rolling Stone has named him one of the Top 100 Guitarists of All Time. He has received lifetime achievement awards for songwriting from the BBC Radio 2 Awards, the Americana Music Association, and was awarded the prestigious Ivor Novello Award. His song “1952 Vincent Black Lightning” was named one of TIME Magazine’s “100 Greatest Songs Since 1923.”A wide range of musicians have recorded Thompson’s songs including Robert Plant, Elvis Costello, R.E.M., Sleater-Kinney, Del McCoury, Bonnie Raitt, Tom Jones, David Byrne, Don Henley, Los Lobos, a",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -891,7 +915,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -922,7 +947,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "The Old Flames Tour",
-      "description": "She’s the Grammy-winning producer, songwriter, and performer who has worked with Tyler, The Creator, CASISDEAD, Skream and Skrillex and sold millions of records across the globe. Yet, judging by her new work, the best is yet to come forLa Roux who returns with a fiercely redemptive fourth record. “Old Flames” is a brilliant, imaginative, cinematic record whose references include David Lynch and Donnie Darko, All Saints and Mariah Carey alongside her jeep and summertime rain. Composed, written, produced, and arranged by La Roux, “Cabin Fever” is a triumphant return from a multi-award-winning composer who sold over two million albums in the US alone. She’s worked with some of the world’s most influential musicians; DnB frontrunner Zinc reworked Bulletproof, while dubstep pioneer Skream and Grammy winner Skrillex both remixed In For The Kill; she later worked with Skream on his second album, 2010’s Outside The Box. In 2019, she featured alongside guests including Solange and Lil Uzi Vert on Tyler, The Creator’s boundarybreaking album Igor. The following year, Tyler remixed La Roux’s “Automatic Driver” from her third album, Supervision. In 2021, she worked with reclusive rapper Casisde"
+      "description": "She’s the Grammy-winning producer, songwriter, and performer who has worked with Tyler, The Creator, CASISDEAD, Skream and Skrillex and sold millions of records across the globe. Yet, judging by her new work, the best is yet to come forLa Roux who returns with a fiercely redemptive fourth record. “Old Flames” is a brilliant, imaginative, cinematic record whose references include David Lynch and Donnie Darko, All Saints and Mariah Carey alongside her jeep and summertime rain. Composed, written, produced, and arranged by La Roux, “Cabin Fever” is a triumphant return from a multi-award-winning composer who sold over two million albums in the US alone. She’s worked with some of the world’s most influential musicians; DnB frontrunner Zinc reworked Bulletproof, while dubstep pioneer Skream and Grammy winner Skrillex both remixed In For The Kill; she later worked with Skream on his second album, 2010’s Outside The Box. In 2019, she featured alongside guests including Solange and Lil Uzi Vert on Tyler, The Creator’s boundarybreaking album Igor. The following year, Tyler remixed La Roux’s “Automatic Driver” from her third album, Supervision. In 2021, she worked with reclusive rapper Casisde",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -953,7 +979,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -995,7 +1022,8 @@
       "room": null,
       "age_rating": null,
       "note": "The Girl of Your Dreams Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1026,7 +1054,8 @@
       "room": null,
       "age_rating": null,
       "note": "Another Planet Entertainment & Noise Pop Festival 2027 present Uncle Carol's World of Fun Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1057,7 +1086,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "Nocturne Live 2027",
-      "description": "Wasia Project chart a new hinterland on debut album, ‘Nocturne’, out this summer via AWAL. Sibling duo – Olivia Hardy and Will Gao – turn coming-of-age angst into catharsis, fashioning a kinetic journey steeped in the lore of the night; the heady introspection of twilight hours, and the euphoric embrace of the dancefloor where bodies commune and coexist. Across 12 tracks, Wasia Project alchemize their classical training with the friction and frisson of club-adjacent dance music, cinematic piano-pop balladry, modern soul and shades of electronica. If one stock image of the auditory journey is evoked, it’s that of a white lily blooming in a moonlit urban space surrounded by silhouettes captured through slow shutter speed. ‘Nocturne’ is the voice of youth, the voice of now. An album that is intrinsically fresh and relevant, a presentation of Wasia Project’s experiences, both unique and universal, for audiences of to relate to and reflect on. An eerily prescient take on the lost years during and after COVID, the album examines the residual effects of distance and isolation on a perennially-online generation of young adults suspended in time. In keeping with the interior and exterior ni"
+      "description": "Wasia Project chart a new hinterland on debut album, ‘Nocturne’, out this summer via AWAL. Sibling duo – Olivia Hardy and Will Gao – turn coming-of-age angst into catharsis, fashioning a kinetic journey steeped in the lore of the night; the heady introspection of twilight hours, and the euphoric embrace of the dancefloor where bodies commune and coexist. Across 12 tracks, Wasia Project alchemize their classical training with the friction and frisson of club-adjacent dance music, cinematic piano-pop balladry, modern soul and shades of electronica. If one stock image of the auditory journey is evoked, it’s that of a white lily blooming in a moonlit urban space surrounded by silhouettes captured through slow shutter speed. ‘Nocturne’ is the voice of youth, the voice of now. An album that is intrinsically fresh and relevant, a presentation of Wasia Project’s experiences, both unique and universal, for audiences of to relate to and reflect on. An eerily prescient take on the lost years during and after COVID, the album examines the residual effects of distance and isolation on a perennially-online generation of young adults suspended in time. In keeping with the interior and exterior ni",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1088,7 +1118,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "Show Rescheduled from 10/17/2026 Scaring Strangers Tour",
-      "description": "On her third album as Blondshell, Sabrina Teitelbaum is digging in. After introducing herself as a vital new voice in rock on 2023’s Blondshell and 2025’s If You Asked for a Picture — filled with loud-quiet guitars and whipsmart songwriting that earned her global acclaim (“an alt-rock supernova.” – NY Times) — her third record, Violins, goes deeper. Teitelbaum now has the freedom to say exactly what she wants, how she wants. “I felt like I didn’t need to overexplain anything, like I can trust the people listening more,” Teitelbaum says. “It feels like every time I make a record, I get closer to making the thing that I really want to make.” With its evocations of grandeur, drama, tragedy, and skill, Violins is an appropriate title for an album that spends its 11 tracks asking how we balance the world’s violence with its beauty. Teitelbaum’s songs are satisfyingly-structured as ever, with virtuoso hooks, swelling guitars, and telling lyrical nods to Leonard Cohen and Pavement. Pulling in fresh influences—Gang of Four and Teenage Fanclub’s singular tones, The Go-Betweens’ indie-pop precision, Sade’s calming synths—Violins carries you like a wave. “This record’s heavy in a way,” Teitel"
+      "description": "On her third album as Blondshell, Sabrina Teitelbaum is digging in. After introducing herself as a vital new voice in rock on 2023’s Blondshell and 2025’s If You Asked for a Picture — filled with loud-quiet guitars and whipsmart songwriting that earned her global acclaim (“an alt-rock supernova.” – NY Times) — her third record, Violins, goes deeper. Teitelbaum now has the freedom to say exactly what she wants, how she wants. “I felt like I didn’t need to overexplain anything, like I can trust the people listening more,” Teitelbaum says. “It feels like every time I make a record, I get closer to making the thing that I really want to make.” With its evocations of grandeur, drama, tragedy, and skill, Violins is an appropriate title for an album that spends its 11 tracks asking how we balance the world’s violence with its beauty. Teitelbaum’s songs are satisfyingly-structured as ever, with virtuoso hooks, swelling guitars, and telling lyrical nods to Leonard Cohen and Pavement. Pulling in fresh influences—Gang of Four and Teenage Fanclub’s singular tones, The Go-Betweens’ indie-pop precision, Sade’s calming synths—Violins carries you like a wave. “This record’s heavy in a way,” Teitel",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1130,7 +1161,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "Show Moved from The Independent on 11/15/2026 KALW presents",
-      "description": "strongboi is a fresh project born in Berlin from a fiery collaboration between Ziv Yamin & Alice Phoebe Lou. Started as a passion project between two close friends, with a super lo-fi vision of using mainly casio keyboards & toys, strongboi has now evolved into a full band project that still emulates it’s lo-fi beginnings but whose live shows take you on a journey from disco dance tunes to jazzy ballads, all forms of expression are on the table. Having released 3 singles in 2020 that put them on the map, strongboi is returning with their debut self titled album, recorded at their studio, La Pot. The album is a fun and wild offering from the duo, spanning many emotions and influences but very much their own, as they ready themselves to take these songs to the stage"
+      "description": "strongboi is a fresh project born in Berlin from a fiery collaboration between Ziv Yamin & Alice Phoebe Lou. Started as a passion project between two close friends, with a super lo-fi vision of using mainly casio keyboards & toys, strongboi has now evolved into a full band project that still emulates it’s lo-fi beginnings but whose live shows take you on a journey from disco dance tunes to jazzy ballads, all forms of expression are on the table. Having released 3 singles in 2020 that put them on the map, strongboi is returning with their debut self titled album, recorded at their studio, La Pot. The album is a fun and wild offering from the duo, spanning many emotions and influences but very much their own, as they ready themselves to take these songs to the stage",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1161,7 +1193,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1192,7 +1225,8 @@
       "room": null,
       "age_rating": null,
       "note": "David Kushner World Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1223,7 +1257,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "Early Show!",
-      "description": "This event is"
+      "description": "This event is",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1254,7 +1289,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": "Late Show Added by Popular Demand!",
-      "description": "This event is"
+      "description": "This event is",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1296,7 +1332,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1327,7 +1364,8 @@
       "room": null,
       "age_rating": null,
       "note": "Boy Throb's Real Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1358,7 +1396,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1400,7 +1439,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1431,7 +1471,8 @@
       "room": null,
       "age_rating": null,
       "note": "The ZEST Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1462,7 +1503,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "On the night of the Fourth of July, fireworks over Mei Semones’ Brooklyn block were competing with something more primal. Up and down the street, dogs answered each burst with a long, ragged howl of their own. Semones, alone in her apartment with her guitar while the rest of the city celebrated outside, found she didn’t mind the solitude. The howling struck her less as a cry for help than as a kind of greeting: proof that she was never really by herself, not with music always keeping her company. By morning, she had the seed of the title track for her sophomore album, Howl. “Sometimes making music feels like howling into the universe,” Semones says. “I make music because I like it, because it feels instinctual — but it also connects me to people close and far. I like to think of this music as my howl.” It’s a title that might invite a familiar story of pressure and release, but Semones sees songwriting differently. Nothing was bottled up, she says, waiting to come pouring out. Music is simply something she does, every day, because it feels natural to her. That idea runs through Howl, an album that embraces the full range of her experiences rather than settling into a single emotion"
+      "description": "On the night of the Fourth of July, fireworks over Mei Semones’ Brooklyn block were competing with something more primal. Up and down the street, dogs answered each burst with a long, ragged howl of their own. Semones, alone in her apartment with her guitar while the rest of the city celebrated outside, found she didn’t mind the solitude. The howling struck her less as a cry for help than as a kind of greeting: proof that she was never really by herself, not with music always keeping her company. By morning, she had the seed of the title track for her sophomore album, Howl. “Sometimes making music feels like howling into the universe,” Semones says. “I make music because I like it, because it feels instinctual — but it also connects me to people close and far. I like to think of this music as my howl.” It’s a title that might invite a familiar story of pressure and release, but Semones sees songwriting differently. Nothing was bottled up, she says, waiting to come pouring out. Music is simply something she does, every day, because it feels natural to her. That idea runs through Howl, an album that embraces the full range of her experiences rather than settling into a single emotion",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1493,7 +1535,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1524,7 +1567,8 @@
       "room": null,
       "age_rating": null,
       "note": "Two Nights! An Alleged Evening with",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1555,7 +1599,8 @@
       "room": null,
       "age_rating": null,
       "note": "2nd Show Added by Popular Demand! An Alleged Evening with",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1597,7 +1642,8 @@
       "room": null,
       "age_rating": null,
       "note": "LIVE 105 presents Tenterhooks Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1639,7 +1685,8 @@
       "room": null,
       "age_rating": null,
       "note": "The Godmother Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1670,7 +1717,40 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "This event is"
+      "description": "This event is",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
+          "name": "Chuwi",
+          "apple_music": "https://music.apple.com/us/artist/chuwi/1493658688",
+          "spotify": "https://open.spotify.com/artist/6wF1Cz760dpdbX9RJIDpQW",
+          "confidence": 1.0,
+          "matched": "Chuwi",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-11",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/chuwi-san-francisco-california-05-11-2027/event/1C0065878C7F61F6?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": null,
+      "event_page": "https://thecastro.com/events/chuwi-270511",
+      "room": null,
+      "age_rating": null,
+      "note": "Libertad World Tour",
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1712,7 +1792,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "This event is"
+      "description": "This event is",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1743,7 +1824,8 @@
       "room": null,
       "age_rating": "all ages",
       "note": null,
-      "description": "Agnes Obel – Berlin-based, Danish-born; singer, songwriter, producer & classically trained pianist with an elegant and elastic voice. Obel’s poised & melancholic chamber pop draws from the same atmosphere-heavy well as cinematic spellcasters, but with a succinct aura of Scandinavian refinery. An evocative blend of alternative, neo-classical, pop, jazz & electronic production found mass success in Europe on the strength of the platinum-selling Philharmonics & Aventine. Both albums were written (except for a John Cale cover), performed & produced by Obel herself. Pure, austere, and remarkably poised, the pristine mix of instrumentals, atmosphere, melancholy balladry and unique production was both a critical & commercial success. Her ambitious 2016 release, Citizen of Glass, introduced ghostly electronics, voice modulation, and a late-’20s monophonic synthesizer called a Trautonium into the mix, helped to establish her on a world-wide basis as both a songwriter, artist and producer. In 2018 Agnes signed with Deutsche Grammophon (and Blue Note Records in the United States). Later the same year Obel curated a Late Night Tales compilation, featuring original music and poetry. 2020 saw Ob"
+      "description": "Agnes Obel – Berlin-based, Danish-born; singer, songwriter, producer & classically trained pianist with an elegant and elastic voice. Obel’s poised & melancholic chamber pop draws from the same atmosphere-heavy well as cinematic spellcasters, but with a succinct aura of Scandinavian refinery. An evocative blend of alternative, neo-classical, pop, jazz & electronic production found mass success in Europe on the strength of the platinum-selling Philharmonics & Aventine. Both albums were written (except for a John Cale cover), performed & produced by Obel herself. Pure, austere, and remarkably poised, the pristine mix of instrumentals, atmosphere, melancholy balladry and unique production was both a critical & commercial success. Her ambitious 2016 release, Citizen of Glass, introduced ghostly electronics, voice modulation, and a late-’20s monophonic synthesizer called a Trautonium into the mix, helped to establish her on a world-wide basis as both a songwriter, artist and producer. In 2018 Agnes signed with Deutsche Grammophon (and Blue Note Records in the United States). Later the same year Obel curated a Late Night Tales compilation, featuring original music and poetry. 2020 saw Ob",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1785,7 +1867,8 @@
       "room": null,
       "age_rating": null,
       "note": "Light Upon The Lake (10th Anniversary Tour)",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1816,31 +1899,32 @@
       "room": null,
       "age_rating": null,
       "note": "Another Planet Entertainment x All Day All Night present Home Album Tour",
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 52,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 63,
-      "found": 59,
-      "exact": 55,
+      "unique_artists": 64,
+      "found": 60,
+      "exact": 56,
       "close": 1,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 63,
-      "linked": 58,
-      "venue": 49,
+      "unique_artists": 64,
+      "linked": 59,
+      "venue": 50,
       "api": 9,
       "feed": 0,
-      "shows_with_link": 47
+      "shows_with_link": 48
     }
   }
 }

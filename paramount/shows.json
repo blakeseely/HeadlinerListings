@@ -7,7 +7,7 @@
   "metro": "Seattle",
   "neighborhood": "Downtown",
   "address": "911 Pine St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,71 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 116,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Trivium",
-          "apple_music": "https://music.apple.com/us/artist/trivium/47123955",
-          "spotify": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP",
-          "confidence": 1.0,
-          "matched": "Trivium",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "In Flames",
-          "apple_music": "https://music.apple.com/us/artist/in-flames/15866128",
-          "spotify": "https://open.spotify.com/artist/57ylwQTnFnIhJh4nu4rxCs",
-          "confidence": 1.0,
-          "matched": "In Flames",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Orbit Culture",
-          "apple_music": "https://music.apple.com/us/artist/orbit-culture/691240064",
-          "spotify": "https://open.spotify.com/artist/7k29FbDq69ju2fe6zTskxY",
-          "confidence": 1.0,
-          "matched": "Orbit Culture",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Frozen Soul",
-          "apple_music": "https://music.apple.com/us/artist/frozen-soul/1457791302",
-          "spotify": "https://open.spotify.com/artist/1hwwmQI1vhQamuIksyDKG6",
-          "confidence": 1.0,
-          "matched": "Frozen Soul",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Crown In The Grave World Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "5:30 pm",
-      "show_time": "6:35 pm",
-      "ticket_link": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -141,7 +80,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ’n’ roll."
     },
     {
       "event_type": "music",
@@ -172,7 +112,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -203,7 +144,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -234,7 +176,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -265,7 +208,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -296,7 +240,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -327,7 +272,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -358,7 +304,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -389,7 +336,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -420,7 +368,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -451,7 +400,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -482,7 +432,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -513,7 +464,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -544,7 +496,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -575,7 +528,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -606,7 +560,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "music",
@@ -637,7 +592,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -668,7 +624,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -699,7 +656,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "other",
@@ -730,7 +688,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
     },
     {
       "event_type": "music",
@@ -761,7 +720,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This show will be a phone-free experience. Phones will be secured in Yondr pouches. Guests will maintain possession of their phones at all times. One of music’s most respected voices, Brandi Carlile is an Oscar-nominee, 11x Grammy-winner, 2x EMMY-winner and #1 New York Times Bestselling author. Her acclaimed #1 album, Returning To Myself (Interscope Records/Lost Highway), marks a deeply personal new chapter for Carlile, pairing intimate songwriting with sweeping, emotionally resonant arrangements across a collection that explores self-discovery, identity and the complexities of coming home to oneself. Hailed as “one of the best albums of the year” (Variety), \"remarkable\" (Billboard) and a record “whose compositions feel like instant classics\" (NPR Music), the album earned Carlilenominations for both Song of the Year (\"Returning To Myself\") and Artist of the Year at the 2026 Americana Awards. In the midst of yet another monumental year, Carlile was recently selected by The New York Times' readers as #21 on their \"Top 100 Living American Songwriters\" list and honored as one of TIME’s 2026 Women of the Year. She also performed “gorgeous” (Billboard) renditions of “America The Beautiful” at Super Bowl LX and as part of ABC News’ America 250 celebration. Carlile is currently in the midst of her extensive “The Human Tour,” with sold-out arena shows across North America, the U.K. and Europe. Of her recent stop in Minneapolis, which raised over $750,000 for the Advocates for Human Rights, the Minneapolis Star Tribune declared, “it’s clear that the time has come to call Brandi Carlile a true rock star, with Olympian talents, a generational voice and an embracing humanness.” Additionally, Returning To Myself (Sad Gay Version), a new expanded deluxe version of Returning To Myself, will be released September 25 and features intimate reimagined versions of all ten songs from the original album. Beloved by her peers, Carlile has worked with artists such as Soundgarden, Sam Smith…"
     },
     {
       "event_type": "music",
@@ -792,7 +752,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This show will be a phone-free experience. Phones will be secured in Yondr pouches. Guests will maintain possession of their phones at all times. One of music’s most respected voices, Brandi Carlile is an Oscar-nominee, 11x Grammy-winner, 2x EMMY-winner and #1 New York Times Bestselling author. Her acclaimed #1 album, Returning To Myself (Interscope Records/Lost Highway), marks a deeply personal new chapter for Carlile, pairing intimate songwriting with sweeping, emotionally resonant arrangements across a collection that explores self-discovery, identity and the complexities of coming home to oneself. Hailed as “one of the best albums of the year” (Variety), \"remarkable\" (Billboard) and a record “whose compositions feel like instant classics\" (NPR Music), the album earned Carlilenominations for both Song of the Year (\"Returning To Myself\") and Artist of the Year at the 2026 Americana Awards. In the midst of yet another monumental year, Carlile was recently selected by The New York Times' readers as #21 on their \"Top 100 Living American Songwriters\" list and honored as one of TIME’s 2026 Women of the Year. She also performed “gorgeous” (Billboard) renditions of “America The Beautiful” at Super Bowl LX and as part of ABC News’ America 250 celebration. Carlile is currently in the midst of her extensive “The Human Tour,” with sold-out arena shows across North America, the U.K. and Europe. Of her recent stop in Minneapolis, which raised over $750,000 for the Advocates for Human Rights, the Minneapolis Star Tribune declared, “it’s clear that the time has come to call Brandi Carlile a true rock star, with Olympian talents, a generational voice and an embracing humanness.” Additionally, Returning To Myself (Sad Gay Version), a new expanded deluxe version of Returning To Myself, will be released September 25 and features intimate reimagined versions of all ten songs from the original album. Beloved by her peers, Carlile has worked with artists such as Soundgarden, Sam Smith…"
     },
     {
       "event_type": "music",
@@ -823,7 +784,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Lord Huron was created by Los Angeles-based artist Ben Schneider in 2010. After writing and recording two independent EPs (Into the Sun and Mighty) on his own, demand grew for Lord Huron to perform live. Schneider recruited friends Mark Barry (percussion), Miguel Briseño (bass) and Tom Renaud (guitar). Having first played music together at the tender age of 12, the group reunited and quickly hit their stride, transforming the project into a full-fledged live band. Lord Huron's debut LP Lonesome Dreams was released in 2012 followed by Strange Trails in 2015. The latter featured the multi-platinum single “The Night We Met,” which has gone on to become one of Spotify’s Top 40 most-streamed songs of all time. In 2018, Lord Huron earned widespread critical acclaim and a Top 5 debut on the Billboard Top 200 with their third album, Vide Noir-- while their following LP Long Lost garnered praise from NPR, Time, Los Angeles Times, Spin and Stereogum and sparked performances on The Tonight Show Starring Jimmy Fallon, Jimmy Kimmel Live!, The Late Late Show with James Corden and CBS This Morning: Saturday. Their latest album The Cosmic Selector Vol. 1 was released in 2025 and brought the band’s live show into their largest venues to date, including Madison Square Garden in NYC and the Kia Forum in Los Angeles."
     },
     {
       "event_type": "music",
@@ -854,7 +816,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Lord Huron was created by Los Angeles-based artist Ben Schneider in 2010. After writing and recording two independent EPs (Into the Sun and Mighty) on his own, demand grew for Lord Huron to perform live. Schneider recruited friends Mark Barry (percussion), Miguel Briseño (bass) and Tom Renaud (guitar). Having first played music together at the tender age of 12, the group reunited and quickly hit their stride, transforming the project into a full-fledged live band. Lord Huron's debut LP Lonesome Dreams was released in 2012 followed by Strange Trails in 2015. The latter featured the multi-platinum single “The Night We Met,” which has gone on to become one of Spotify’s Top 40 most-streamed songs of all time. In 2018, Lord Huron earned widespread critical acclaim and a Top 5 debut on the Billboard Top 200 with their third album, Vide Noir-- while their following LP Long Lost garnered praise from NPR, Time, Los Angeles Times, Spin and Stereogum and sparked performances on The Tonight Show Starring Jimmy Fallon, Jimmy Kimmel Live!, The Late Late Show with James Corden and CBS This Morning: Saturday. Their latest album The Cosmic Selector Vol. 1 was released in 2025 and brought the band’s live show into their largest venues to date, including Madison Square Garden in NYC and the Kia Forum in Los Angeles."
     },
     {
       "event_type": "music",
@@ -885,7 +848,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This show will be a phone-free experience. Phones will be secured in Yondr pouches. Guests will maintain possession of their phones at all times. One of music’s most respected voices, Brandi Carlile is an Oscar-nominee, 11x Grammy-winner, 2x EMMY-winner and #1 New York Times Bestselling author. Her acclaimed #1 album, Returning To Myself (Interscope Records/Lost Highway), marks a deeply personal new chapter for Carlile, pairing intimate songwriting with sweeping, emotionally resonant arrangements across a collection that explores self-discovery, identity and the complexities of coming home to oneself. Hailed as “one of the best albums of the year” (Variety), \"remarkable\" (Billboard) and a record “whose compositions feel like instant classics\" (NPR Music), the album earned Carlilenominations for both Song of the Year (\"Returning To Myself\") and Artist of the Year at the 2026 Americana Awards. In the midst of yet another monumental year, Carlile was recently selected by The New York Times' readers as #21 on their \"Top 100 Living American Songwriters\" list and honored as one of TIME’s 2026 Women of the Year. She also performed “gorgeous” (Billboard) renditions of “America The Beautiful” at Super Bowl LX and as part of ABC News’ America 250 celebration. Carlile is currently in the midst of her extensive “The Human Tour,” with sold-out arena shows across North America, the U.K. and Europe. Of her recent stop in Minneapolis, which raised over $750,000 for the Advocates for Human Rights, the Minneapolis Star Tribune declared, “it’s clear that the time has come to call Brandi Carlile a true rock star, with Olympian talents, a generational voice and an embracing humanness.” Additionally, Returning To Myself (Sad Gay Version), a new expanded deluxe version of Returning To Myself, will be released September 25 and features intimate reimagined versions of all ten songs from the original album. Beloved by her peers, Carlile has worked with artists such as Soundgarden, Sam Smith…"
     },
     {
       "event_type": "music",
@@ -916,7 +880,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This show will be a phone-free experience. Phones will be secured in Yondr pouches. Guests will maintain possession of their phones at all times. One of music’s most respected voices, Brandi Carlile is an Oscar-nominee, 11x Grammy-winner, 2x EMMY-winner and #1 New York Times Bestselling author. Her acclaimed #1 album, Returning To Myself (Interscope Records/Lost Highway), marks a deeply personal new chapter for Carlile, pairing intimate songwriting with sweeping, emotionally resonant arrangements across a collection that explores self-discovery, identity and the complexities of coming home to oneself. Hailed as “one of the best albums of the year” (Variety), \"remarkable\" (Billboard) and a record “whose compositions feel like instant classics\" (NPR Music), the album earned Carlilenominations for both Song of the Year (\"Returning To Myself\") and Artist of the Year at the 2026 Americana Awards. In the midst of yet another monumental year, Carlile was recently selected by The New York Times' readers as #21 on their \"Top 100 Living American Songwriters\" list and honored as one of TIME’s 2026 Women of the Year. She also performed “gorgeous” (Billboard) renditions of “America The Beautiful” at Super Bowl LX and as part of ABC News’ America 250 celebration. Carlile is currently in the midst of her extensive “The Human Tour,” with sold-out arena shows across North America, the U.K. and Europe. Of her recent stop in Minneapolis, which raised over $750,000 for the Advocates for Human Rights, the Minneapolis Star Tribune declared, “it’s clear that the time has come to call Brandi Carlile a true rock star, with Olympian talents, a generational voice and an embracing humanness.” Additionally, Returning To Myself (Sad Gay Version), a new expanded deluxe version of Returning To Myself, will be released September 25 and features intimate reimagined versions of all ten songs from the original album. Beloved by her peers, Carlile has worked with artists such as Soundgarden, Sam Smith…"
     },
     {
       "event_type": "other",
@@ -947,7 +912,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -978,7 +944,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Tyler Pattison Foley Sound: Paul Hansen Guest Speaker: Chad Hunter LIVE ACCOMPANIMENT ON THE MIGHTY WURLITZER ORGAN by Tyler Pattison on the Mighty Wurlitzer and Foley Sound by Paul Hansen. Harold Lloyd stars in one of his most beloved comedies as Harold Hickory, the underestimated youngest son of a small-town sheriff, forever overshadowed by his two brawnier brothers. When a traveling medicine show rolls into town and a theft threatens to disgrace his family's name, mild-mannered Harold gets his chance to prove his courage. Blending Lloyd's trademark athletic stunt comedy with genuine warmth and romance, The Kid Brother is widely regarded as one of the finest achievements of silent-era comedy — funny, tender, and thrilling in equal measure, culminating in a hair-raising climax aboard a derelict ship. The Kid Brother is unrated. Suitable for general audiences, with mild slapstick peril throughout.Print source: 35mm from Harold Lloyd Entertainment. Run time: 84 mins Tyler Pattison, a Western Washington native, began keyboard studies in the first grade and has enjoyed a wide variety of experiences as a musician ever since. Tyler's studies in theatre organ began at age 11 under the tutelage of the late Don Wallin. Tyler has also studied with other well-known organists who frequently appear at the Paramount such as Donna Parker, Jonas Nordwall, and at Gonzaga University with Dr. Janet Ahrend. Tyler has performed with a variety of local ensembles such as the Seattle Symphony, and toured internationally as both a vocalist and organist, but is most at home here in the beautiful Pacific Northwest. As an accompanist and composer, Tyler strives to use the language of music to transport audiences toward a deeper connection to the stories presented in silent films, and other mediums, across all genres and time periods.Paul Hansen has been active as one of the top percussionists in national music and theater circles for over 40 years, having performed for the Paramount Theatre,…"
     },
     {
       "event_type": "comedy",
@@ -1009,7 +976,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "John Dela Cruz, widely recognized by fans around the globe as Nurse John, is a stand-up comedian born in the Philippines and now based in Los Angeles, CA. An actual nurse by profession turned viral creator, John is a comedian by heart; his comedy feels like talking to your work bestie, as his portrayals of life working in healthcare have proven to be hilariously relatable to those both in and out of the healthcare industry. His debut comedy tour, ‘The Short-Staffed Tour,' was an instant success, selling out more than 250,000 tickets nearly instantly, across more than 200 shows in the last year and a half. John sold out the 2026 spring UK extension of his tour, which included 22 shows across Europe, including the iconic OVO Wembley Arena in London. He recently announced the Asia extension as well, which includes the MOA Arena. This follows the comedian selling out over 25 back-to-back shows across Australia (including the ICC in Sydney) and New Zealand in fall 2025, in addition to headlining shows at major festivals like Netflix Is a Joke, New York Comedy Festival and Just For Laughs. Outside of his standup career, his relatable humor has garnered nearly 17 million+ highly engaged followers across social media. He has been seen on several red carpets for notable Hollywood events including Gold House’s annual Gold Gala, the Unforgettable Gala, and premieres for ‘Wicked: For Good’ and ‘The Fantastic Four: First Steps,’ to name just a few."
     },
     {
       "event_type": "other",
@@ -1040,7 +1008,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "other",
@@ -1071,7 +1040,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "other",
@@ -1102,7 +1072,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "other",
@@ -1133,7 +1104,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "other",
@@ -1164,7 +1136,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "other",
@@ -1195,7 +1168,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "other",
@@ -1226,7 +1200,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "other",
@@ -1257,7 +1232,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards® including Best Musical and the 2020 Grammy® Award for Best Musical Theater Album, this acclaimed new show from celebrated singer-songwriter Anaïs Mitchell and original director Rachel Chavkin (Natasha, Pierre & The Great Comet of 1812) is a love story for today... and always. HADESTOWN intertwines two mythic tales — that of young dreamers Orpheus and Eurydice, and that of King Hades and his wife Persephone — as it invites you on a hell-raising journey to the underworld and back. Mitchell’s beguiling melodies and Chavkin’s poetic imagination pit industry against nature, doubt against faith, and fear against love. Performed by a vibrant ensemble of actors, dancers and singers, HADESTOWN is a haunting and hopeful theatrical experience that grabs you and never lets go."
     },
     {
       "event_type": "music",
@@ -1288,7 +1264,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1319,7 +1296,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1350,7 +1328,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1381,7 +1360,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1412,7 +1392,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1453,7 +1434,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Celebrate the 30th anniversary of Baz Luhrmann’s iconic 1996 film with William Shakespeare’s Romeo + Juliet Film in Concert, a live cinematic concert experience featuring a big-screen presentation of the film, elevated with live music, atmospheric lighting, and immersive concert stage production. As the film plays on screen, a 12-piece hybrid ensemble performs the soundtrack and score live in sync with the action, animating the vibrant world of Verona Beach. More than a traditional night at the movies, the production brings the film’s romance, chaos, and emotional intensity off the screen and into the theater. Directed by Baz Luhrmann and starring Leonardo DiCaprio and Claire Danes, William Shakespeare’s Romeo + Juliet reimagined the classic for a new generation with its stylized visuals, modern energy, and unforgettable soundtrack featuring Des’ree’s “Kissing You,” The Cardigans’ “Lovefool,” Radiohead’s “Talk Show Host,” and Garbage’s “#1 Crush.” Developed in collaboration with Disney Concerts, Williams Shakespeare’s Romeo + Juliet Film in Concert is a bold fusion of film, music, and live performance."
     },
     {
       "event_type": "music",
@@ -1495,7 +1477,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This performance is part of Wynton Marsalis’ final season as Artistic Director of Jazz at Lincoln Center and Music Director of the Jazz at Lincoln Center Orchestra. Founded in 1988, the Jazz at Lincoln Center Orchestra with Wynton Marsalis tours the world performing a vast repertoire of music, from historic and rare compositions to commissioned works. The group’s compositions and arrangements include works by Duke Ellington, Count Basie, Fletcher Henderson, Thelonious Monk, Mary Lou Williams, Dizzy Gillespie, Benny Goodman, and Charles Mingus, as well as new music from the group’s unrivalled collection of world-renowned composers and arrangers. Explore more Performing Arts Series programs"
     },
     {
       "event_type": "music",
@@ -1526,7 +1509,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Since their formation in Plano, Texas in 2010, Polyphia have made a name for themselves by blending intricate guitar riffs with hip-hop rhythms, bass-heavy trap music, and progressive metal & rock influences. To date, the group have released four studio albums-Muse (2014), Renaissance (2016), New Levels New Devils (2018) and Remember That You Will Die (2022). Comprised of guitarists Tim Henson & Scott LePage, bassist Clay Gober, and drummer Clay Aeschliman, Polyphia has evolved into an international force with sold out shows across the globe, hundreds of millions of streams and video views, and a die-hard fan base. Remember That You Will Die, released via Rise Records, the fourth studio album from the genre-bending instrumental group, saw the band take a huge leap forward in popularity and influence, cementing them as leaders and pioneers in their field. Now they are poised to take another huge step forward with the release of new single “Can You Feel It” and the announcement of extensive touring that see’s the band beginning to hit the road later in 2026. As has always been their way, “Can You Feel It” sees Polyphia pushing the sonic envelope, not just of their own sound but within the wider musical landscape. It’s a mouthwatering taste of what is set to come from the band as they are poised to release their fifth record, an album that will surely see them continue their meteoric but uncompromising rise to the top."
     },
     {
       "event_type": "music",
@@ -1557,7 +1541,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Sylvan Esso is a band from Durham, North Carolina. Across their career, Amelia Meath and Nick Sanborn have put out four acclaimed albums, been nominated for two GRAMMYs, and collaborated with a wide-ranging, eclectic community of artists including Arooj Aftab, Maggie Rogers, Tyler Childers, Reyna Tropical, Califone, and many more. Ushering in a new chapter of freedom and independence, comfort and consideration, expansive collaboration and complete control, new single “Hot Slob” follows Sylvan Esso’s choice to move their work to their own indie label Psychic Hotline this past fall – and previews much to come this summer."
     },
     {
       "event_type": "music",
@@ -1588,7 +1573,8 @@
       "room": null,
       "age_rating": "18+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Trixie Mattel and Katya Zamo features a pair of grizzled gay ghouls exploring the cultural boundaries of modern beauty through interviews with gorgeous guests who inhabit various facets of the beauty industry. From models, moguls, influencers, drag queens to adult performers, actors, and more, Trixie and Katya break down the beauty behind it all, live!"
     },
     {
       "event_type": "music",
@@ -1619,7 +1605,8 @@
       "room": null,
       "age_rating": "18+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Trixie Mattel and Katya Zamo features a pair of grizzled gay ghouls exploring the cultural boundaries of modern beauty through interviews with gorgeous guests who inhabit various facets of the beauty industry. From models, moguls, influencers, drag queens to adult performers, actors, and more, Trixie and Katya break down the beauty behind it all, live!"
     },
     {
       "event_type": "music",
@@ -1650,7 +1637,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Franco Escamilla regresa con todo a los escenarios para presentar su espectacular nuevo show \"El Juicio\". En esta ocasión, El Máximo Tribunal de la Comedia abre sus puertas y nadie se va a salvar. Franco pondrá sobre la mesa sus anécdotas más íntimas, sus secretos mejor guardados y los momentos más vergonzosos de su vida que por fin saldrán a la luz.Se presentarán pruebas contundentes y evidencias innegables de que la realidad muchas veces supera a la ficción! La gran pregunta es: entre secretos confesados y carcajadas, ¿quién se atreverá a juzgarlo? En El Juicio el único veredicto final e indiscutible es que las risas y la diversión están 100% garantizadas. El máximo Tribunal de la Comedia entra en sesión! Get ready for the funniest trial of your life! Franco Escamilla is back on stage with his spectacular new show, \"The Trial.\" This time, the Supreme Court of Comedy opens its doors, and no one is getting off easy. Franco will lay bare his most personal stories, his best-kept secrets, and the most embarrassing moments of his life—stories that will finally come to light. Compelling evidence and undeniable proof will be presented, showing that reality often surpasses fiction! The big question is: among confessed secrets and endless laughter, who will dare to judge him? In The Trial, the only final and unquestionable verdict is that laughter and entertainment are 100% guaranteed.The Supreme Court of Comedy is now in session!"
     },
     {
       "event_type": "music",
@@ -1692,7 +1680,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Ashe – the multi-Platinum-certified artist behind hit single “Moral of the Story” and one-half of The Favors, one of the most buzzed-about acts in indie-pop music last year – inks a new chapter in the storybook of her career with The Girl Of Your Dreams, an album of songs that are as ambitiously cinematic as they are grounded in the messiness of life. The album comes as Ashe continues to grow a rabid fanbase that has propelled her music to more than 3.5 billion global streams and seven million monthly listeners on Spotify. Her breakout hit “Moral of the Story” – which was featured on the soundtrack of 2020 hit Netflix film To All the Boys: P.S. I Still Love You – has accumulated more than two billion streams, including 114 million views on YouTube. In addition to her success on streaming platforms, Ashe has performed on multiple major network programing, including Good Morning America, TODAY, The Tonight Show Starring Jimmy Fallon, Jimmy Kimmel Live! and more.Her fourth studio full-length and debut on Atlantic Records, The Girl Of Your Dreams reunites Ashe with producer and collaborator Noah Conrad (Chappel Roan, BTS) – co-writer of “Moral Of The Story” and co-producer of her breakout debut album Ashlyn. For the 11 songs on The Girl Of Your Dreams, Ashe sheds the heaviness of 2024 LP Willson – an independent album produced in the aftermath of a mental breakdown that led her to temporarily leave music – to instead embrace inspiration from ABBA, The Beach Boys and Queen, artists that make up much of her musical foundation. Listeners hear the seeds of these inspirations throughout the adventurous collection, starting with album opener “Stop The Wedding!” – a feverous ode to time-tested pop theatrics and her biggest debut to date – and through cuts like the disco-laced “Lasso The Moon,” balladeering title track “The Girl Of Your Dreams,” show-stopping singalong “Swan Lake” and closing number “Funeral,” a stop-you-in-your-tracks love song about giving the last speech af…"
     },
     {
       "event_type": "music",
@@ -1723,7 +1712,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "A wonder.” — The Guardian “Kidd Pivot’s often astonishing Assembly Hall finds power in contrast: voice-overs counterpoint movement, time periods collide, and atmospheres dissolve.” — Intermission Magazine A group of medieval re-enactors have come together for an Annual General Meeting in their local community hall. As the Board of Directors, they oversee an event called \"Quest Fest\" that has fallen on hard times: membership is dwindling, debt is mounting, and the hall is falling apart. Unless something drastic happens, the Directors of this venerable order will be facing dissolution. As the meeting progresses, the line between real and re-enactment begins to blur, ancient forces are awoken, and it soon becomes clear that there is something much more at stake here than a mock-medieval tournament. From the team that brought you the ground-breaking, award-winning productions of Betroffenheit and Revisor, comes Kidd Pivot’s latest offering: a dance theatre hybrid that promises the company’s signature wit and invention. Fueling Kidd Pivot’s work is a fascination with story and the role of language as an animating force. Explore more Performing Arts Series programs"
     },
     {
       "event_type": "music",
@@ -1754,7 +1744,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1785,7 +1776,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "other",
@@ -1816,7 +1808,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "other",
@@ -1847,7 +1840,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "other",
@@ -1878,7 +1872,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "other",
@@ -1909,7 +1904,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "other",
@@ -1940,7 +1936,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "other",
@@ -1971,7 +1968,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "other",
@@ -2002,7 +2000,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "And now, it’s back in a dazzling all-new production that feels more relevant than ever. Myth and spectacle combine in this fresh reinvention that includes the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior. Tony Award-winning composer Pete Townshend and Tony Award-winning original director Des McAnuff find powerful resonance reexamining this classic story for today."
     },
     {
       "event_type": "music",
@@ -2033,7 +2032,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2064,7 +2064,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Starbucks Hot Java Cool Jazz! Celebrate one incredible night of music with performances by five of the best Seattle-area high school jazz bands. As part of Starbucks ongoing commitment to supporting local youth, 100% of tickets sales will directly benefit the participating school's music programs."
     },
     {
       "event_type": "music",
@@ -2095,7 +2096,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Relive the magic of Twilight (2008) with Twilight in Concert! A stunning 12-piece ensemble will perform the unforgettable film score live, synchronized with the movie on a full-size cinema screen. Surrounded by the glow of over a thousand candles, this cinematic live-to-film concert experience will take you back toForks like never before. Don’t miss this extraordinary night of music and romance. Secure your tickets now!"
     },
     {
       "event_type": "music",
@@ -2126,7 +2128,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "When a band decides to venture back to the studio where it all began, it can be often tempting to frame it as an act of nostalgia. There is, after all, an almost poetic symmetry in a group returning to the same barn in Banbury that they recorded their self-titled debut over a decade ago. But for Nothing But Thieves – vocalist Conor Mason, guitarists Joe Langridge-Brown and Dominic Craik, bassist Philip Blake, and drummer James Price – the reality of returning to the historic Angelic Studios to record new music was less sentimental. “Walking in, you almost remember it being bigger,” Dominic Craik muses. “We’d never been to a residential studio back then… we just thought we’d won the lottery. We were like, ‘This will be the first and last album we ever made, so just enjoy the ride.’ To go back there and do your fifth album was this kind of full-circle moment.” If the 20-somethings that first walked through those doors were focused on experimentation as a means of self-discovery, this iteration of Nothing But Thieves arrived with a sense of clarity, bolstered by the road-tested skills of a global headline act. Since forming in 2012, the five-piece have amassed a fiercely dedicated global fanbase, translating into billions of streams, 1.2 million album sales and multiple gold and platinum records around the world. 2025 marked a decade since the release of their self-titled debut, and with four top-ten albums under their belt, including their first UK Number One with 2023’s Dead Club City, their live footprint has grown to match their chart momentum. Having played thousands of shows globally, their last UK tour saw them cement their arena status, culminating in two landmark, sold-out nights at Wembley Arena and Amsterdam’s Ziggo Dome. Stepping into Angelic Studios, the intention was to apply that same technical mastery that they had honed on arena stages in a space that they finally understood. “A lot of the way we write is very reactionary to what we’ve just done,” exp…"
     },
     {
       "event_type": "music",
@@ -2157,7 +2160,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2188,7 +2192,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Paige DeSorbo and Hannah Berner bring their top comedy podcast on the road with their new show “Gehls Gehl”. This comedic duo will make fun of everything, especially themselves. Giggles are guaranteed."
     },
     {
       "event_type": "comedy",
@@ -2219,7 +2224,8 @@
       "room": null,
       "age_rating": "13+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "After Alex in Wonderland and Alexperience, Alex returns to the global stages with ALLEXCITED, his third musical stand-up special. A three-hour experience that brings together comedy, music, personal stories and social observations, ALLEXCITED takes audiences through the many sounds and stories that have shaped our lives. Through timeless Tamil film melodies, the show explores music, culture and changing times. For the first time, Alex takes to the piano on stage, adding a new dimension to his musical storytelling. At its heart, ALLEXCITED is an invitation to stay curious, keep an open mind, find common ground in the many things that bring us together, and celebrate our shared humanity. Strictly for audiences aged 13 and above, please!"
     },
     {
       "event_type": "music",
@@ -2250,7 +2256,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Tyler Pattison Foley Sound: Paul Hansen LIVE ACCOMPANIMENT ON THE MIGHTY WURLITZER ORGAN BY DONNA PARKER F.W. Murnau's Sunrise is a landmark of silent cinema and one of the most visually poetic films ever made. The story follows a farmer seduced by a woman from the city into a plot to murder his devoted wife — a plan he cannot bring himself to carry out. What follows is a quietly devastating, ultimately redemptive journey as the couple travels to the city and slowly rediscovers their love for one another. Murnau's fluid, roving camera work and dreamlike visual style broke new ground for the medium, earning the film the very first Academy Award for Unique and Artistic Production. Equal parts tragedy and tender romance, Sunrise remains a touchstone for filmmakers nearly a century later. Sunrise is unrated. The film contains mature themes including attempted violence and marital betrayal; parental discretion advised for younger viewers.35mm from San Francisco Film Preserve. Run time: 95 mins Donna Parker, a native of Los Angeles, CA, began her organ studies at the age of seven. Four years later she was introduced to the theatre organ and, at 13, began her classical organ instruction with Richard Purvis, Organist and Master of Choristers Emeritus and Honorary Canon of San Francisco’s famed Grace Cathedral. Donna quickly established a name for herself on the concert circuit as a very capable performer for one so young. She made her first recording at 15, was appointed the first Official Organist for the Los Angeles Dodgers baseball team, and toured Southern California in concert as a product specialist for Conn Organ Company. Through arrangements made by George Wright, Donna began studying harmony and arranging with Gordon Kibbee while also studying theatre organ stylings with Lyn Larsen. Donna maintains an active concert and recording schedule, besides private teaching and playing for church. She currently serves as the Membership Secretary for the American Theatre Org…"
     },
     {
       "event_type": "music",
@@ -2281,7 +2288,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Jesse & Joy are one of the most recognized and influential duos in Spanish-language music. Siblings Jesseand Joy Huerta have captivated millions of fans across Latin America, the U.S., and beyond with their signature blend of pop, heartfelt ballads, and emotionally driven storytelling. Winners of multiple GRAMMY and Latin GRAMMY Awards, the duo has built an enduring career with a catalog that continues to resonate across generations. As Jesse takes a break from touring, Joy is stepping into an exciting new chapter, bringing their beloved music to audiences on her own while continuing to celebrate the songs and legacy they have built together."
     },
     {
       "event_type": "music",
@@ -2333,7 +2341,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2395,7 +2404,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -2426,7 +2436,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "other",
@@ -2457,7 +2468,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "other",
@@ -2488,7 +2500,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "other",
@@ -2519,7 +2532,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "other",
@@ -2550,7 +2564,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "other",
@@ -2581,7 +2596,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "other",
@@ -2612,7 +2628,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "other",
@@ -2643,7 +2660,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This new original musical is the global sensation that everyone is losing their head over! The New York Times says SIX “TOTALLY RULES!” (Critic's Pick) and The Washington Post hails SIX as “Exactly the kind of energizing, inspirational illumination this town aches for!\" The SIX: LIVE ON OPENING NIGHT Broadway album debuted at Number 1 on the Billboard cast album charts and surpassed one billion streams worldwide!"
     },
     {
       "event_type": "music",
@@ -2674,7 +2692,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2705,7 +2724,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2736,7 +2756,40 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Thorn",
+          "apple_music": "https://music.apple.com/us/artist/the-thorn/1840711195",
+          "spotify": "https://open.spotify.com/artist/0R4Q6gTKFZ5rwD7ViHlAP6",
+          "confidence": 1.0,
+          "matched": "The Thorn",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "May 2 &amp; 3, 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-02",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/the-thorn/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/the-thorn/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "The Thorn tells the epic story of God's love for the world and the spiritual battle for all humanity. The story of Christ is presented in an immersive show with music, drama, aerial acts, movement arts, modern dance, and special effects. Witnessed live by more than 1 million people over 30 years, The Thorn will engage audiences in the definitive story of love, sacrifice and redemption like never before."
     },
     {
       "event_type": "music",
@@ -2753,8 +2806,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Coco &amp; Clair Clair",
+          "apple_music": "https://music.apple.com/us/artist/coco-clair-clair/1314781132",
+          "spotify": "https://open.spotify.com/artist/5FkMS3KgG0cjiRm250NFTJ",
+          "confidence": 0.8,
+          "matched": "Coco & Clair Clair",
+          "apple_label": "close match: Coco & Clair Clair",
+          "spotify_label": "close match: Coco & Clair Clair",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "ESTRUS TOUR",
       "presenters": [],
       "set_format": null,
@@ -2767,7 +2831,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Few artists have redefined the emotional possibilities of modern pop as completely as Tove Lo. Emerging from Stockholm with a diaristic style and a defiant openness around sex, addiction, and vulnerability, she quickly became both a pop outlier and a generational touchstone, earning global hits, critical acclaim, and a devoted audience drawn to her unfiltered perspective. Beyond her own catalog, she has shaped the sound of contemporary pop as a sought-after songwriter, bringing that same emotional complexity to artists across the pop spectrum. Here is a singular artist who has never flinched from the uncomfortable, and who has continually evolved her sound to match the emotional stakes of her writing. After years of locating truth somewhere between hedonism and vulnerability, her sixth album ESTRUS (meaning female mammal in heat, of course) dives into an even deeper, uncharted level of honesty. It is a record full of thrashy emo chic rooted in instinct that feels like both a reinvention and a return to the core of Tove Lo’s mission statement: making people feel everything all at once. Fans will notice that this is the longest Lo has ever taken between albums. Her last album, Dirt Femme (2022), documented many life-altering changes: she acted in her first film, went independent, and got married. After the dust settled, Lo was unsure where to head next. In these intervening years, she was filled with questions she had no idea how to resolve, let alone transmute into pop music. She searched for some kind of clarity with longtime collaborator Ludvig Söderberg. After a couple of years, she realized that not having the answer “was the answer in itself.” “I’ve got a lot of feelings but no solutions,” she sings over the opener’s dirty, metallic production. It sets the defining manifesto of this album, which can be summed up in a few words: contradictions that cannot be resolved. On ESTRUS, Lo draws a finer line across the opposites that have always existed in her work: hap…"
     },
     {
       "event_type": "music",
@@ -2809,7 +2874,8 @@
       "room": null,
       "age_rating": "18+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2851,7 +2917,8 @@
       "room": null,
       "age_rating": "18+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2882,7 +2949,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2913,7 +2981,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Tinashe is a multi-platinum-certified disruptor singer, writer, and dancer - but she also produces, mixes, engineers, creative directs, and edits. She is one of music’s most compelling artists, fusing innovative sounds from pop, R&B, hip-hop and dance that has generated a global cross-genre fanbase of over 13 million social media followers. Tinashe has headlined two world tours and accrued over 5.5 billion global streams all time. Her first album, Aquarius, came out in 2014 and debuted in the top 20 on the Billboard 200. Tinashe now welcomes a new era as she prepares to release her 8th studio album, Popstar. With Popstar, Tinashe immerses her fans into her current era: one filled with defiant and unapologetic anthems, paired with high-energy, choreography filled visuals to match that continue to show off her innate ability to flawlessly blend genres and pave her own path. In 2024, Tinashe released her seventh studio album, Quantum Baby which includes the hit track “Nasty,” which has been streamed over 500 million times worldwide since its release. Following the viral dance trend, the track has become a certified hit, reaching #1 at Rhythm radio, and was lauded as a “Song of Summer” by many. Last year, Tinashe teamed up with Disco Lines to release a new collaboration, “No Broke Boys.” The song blew up before its official release when Disco Lines teased the collaboration on TikTok. The song has over 1 billion worldwide streams and reached #1 on Billboard’s Hot Dance and Electric songs. “No Broke Boys” won Dance Song of the Year at the 2026 iHeart Radio Music Awards. It was also nominated at this year's BRIT Awards for “International Song of the Year” and the 2026 American Music Awards for “Social Song of the Year.” Tinashe’s list of collaborators is extensive, including Britney Spears, A$AP Rocky, Charli XCX, Usher, Tyga, Chlöe, Chance the Rapper, Travis Scott, Blood Orange, and Calvin Harris."
     },
     {
       "event_type": "other",
@@ -2944,7 +3013,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "An extraordinary symphonic celebration of music with the global icon A.R. Rahman. A Grammy and two-time academy award winner, Rahman is one of the world’s most prolific music composers and the musical genius behind the soul-stirring music of Slumdog Millionaire. Experience a magnificent evening as the orchestra joins Rahman to bring his genre-spanning compositions—ranging from Eastern classical, pop, world music, and rap—to breathtaking new heights."
     },
     {
       "event_type": "other",
@@ -2975,7 +3045,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "An extraordinary symphonic celebration of music with the global icon A.R. Rahman. A Grammy and two-time academy award winner, Rahman is one of the world’s most prolific music composers and the musical genius behind the soul-stirring music of Slumdog Millionaire. Experience a magnificent evening as the orchestra joins Rahman to bring his genre-spanning compositions—ranging from Eastern classical, pop, world music, and rap—to breathtaking new heights."
     },
     {
       "event_type": "music",
@@ -3006,7 +3077,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3037,7 +3109,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3068,7 +3141,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "The Basement Yard is back with a brand new live show that’s bigger, bolder, and more interactive than ever. Joe Santagato and Frank Alvarez bring their unfiltered hot takes, heated debates, and hilarious crowd participation to the stage, turning each night into an unforgettable experience."
     },
     {
       "event_type": "music",
@@ -3099,7 +3173,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -3130,7 +3205,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "other",
@@ -3161,7 +3237,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "other",
@@ -3192,7 +3269,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "other",
@@ -3223,7 +3301,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "other",
@@ -3254,7 +3333,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "other",
@@ -3285,7 +3365,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "other",
@@ -3316,7 +3397,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "other",
@@ -3347,7 +3429,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Now, a critically acclaimed North American tour brings the cherished musical to stages across the country to teach a new generation to sing. Directed by three-time Tony Award® winner Jack O’Brien (Hairspray), this vibrant and romantic tale of Maria and the von Trapp family will captivate audiences with its universal themes of love, resilience and the power of music. Featuring beloved songs like “Do-Re-Mi,” “Sixteen Going on Seventeen” and “Edelweiss,” THE SOUND OF MUSIC is the iconic tale of a spirited nun who chooses not to live behind closed doors - and, by following her heart, learns to climb every mountain. THE SOUND OF MUSIC features music by Richard Rodgers, lyrics by Oscar Hammerstein II, and book by Howard Lindsay and Russel Crouse, suggested by The Trapp Family Singers by Maria Augusta Trapp. The 1965 Oscar®-winning film recently celebrated its 60th anniversary and continues to be one of the most successful movie musicals of all time."
     },
     {
       "event_type": "music",
@@ -3378,7 +3461,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Stewart Copeland’s Police Deranged for Orchestra is a high energy orchestral evening celebrating the work of legendary rock star and composer, Stewart Copeland and focuses on the epic rise of his career in music that has spanned over four decades. Copeland is a unique figure in world music: renowned as the founder of The Police, a band that became a defining force in rock music from the ​‘80s through to the present day; he is also a seasoned and prolific composer in opera, ballet and orchestral music. This concert will be an evening bursting with The Police’s biggest hits including ​‘Roxanne’, ​‘Don’t Stand To Close To Me’ and ​‘Message in a Bottle’. With Copeland on drums, three singers, a guest guitarist and orchestra."
     },
     {
       "event_type": "comedy",
@@ -3409,7 +3493,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This event will be a phone-free experience. Use of phones, smart watches and accessories, will not be permitted in the performance space. Upon arrival at the venue, all phones, smart watches and accessories will be secured in individual Yondr pouches that will be opened at the end of the event. Guests maintain possession of their devices at all times and can access them throughout the event only in designated Phone Use Areas within the venue. All devices will be re-secured in Yondr pouches before returning to the performance space. Anyone seen using a device (phone, smart watch or accessories) during the performance will be escorted out of the venue. Sarah Silverman is a two-time Emmy Award-winning comedian, actress, writer, and producer. Her recent special PostMortem is streaming on Netflix. It was nominated for a Golden Globe, Critics Choice Award, two Emmys, and a 2026 Grammy Award for Best Comedy Album. Her previous special Sarah Silverman: Someone You Love is streaming on Max and the album is available on vinyl and all streaming platforms. She also continues to host her critically acclaimed, weekly podcast, The Sarah Silverman Podcast through Lemonada on all platforms. Sarah also appeared in Netflix’s Oscar-nominated Maestro, a biopic on the life of composer Leonard Bernstein, where she portrayed Bernstein’s sister Shirley. In Spring 2022, Silverman’s off-Broadway musical adaptation of her 2010 New York Times Bestselling memoir “The Bedwetter: Stories of Courage, Redemption, and Pee” had a sold-out run with the Atlantic Theatre Company. The Bedwetter played at Arena Stage in D.C in February 2025. She was on Broadway in All Out: Comedy About Ambition from January 20 through February 15, 2026, making her Broadway debut. Silverman previously hosted TBS’ Stupid Pet Tricks, an expansion of the famous David Letterman late night segment and the Emmy & Writers Guild-nominated Hulu series I Love You, America. She continues to lend her voice to several animated series,…"
     },
     {
       "event_type": "comedy",
@@ -3440,7 +3525,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Comedians Adam Ray & Andrew Santino transform into 60 year old Stepdads for a national comedy tour you haven’t seen before! In a wild 90 mins interactive show, newly widowed and divorced Bob Kawasaki and Stu Greenberg learn about new cities, their audience, and hopefully find love."
     },
     {
       "event_type": "other",
@@ -3471,7 +3557,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "other",
@@ -3502,7 +3589,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "other",
@@ -3533,7 +3621,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "other",
@@ -3564,7 +3653,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "other",
@@ -3595,7 +3685,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "other",
@@ -3626,7 +3717,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "other",
@@ -3657,7 +3749,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "other",
@@ -3688,7 +3781,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Through its fascinatingly nuanced characters – driven by complex inner lives, erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it comes to life across North American stages, with a grand, Tony Award-winning production design befitting the 21st century. Through an electrifying jazz and pop-infused score, the epic story has landed on the Broadway musical stage for the first time ever, transporting sold-out audiences to an “extravaganza that explodes with life and energy” (Entertainment Weekly). THE GREAT GATSBY is winner of the 2024 Tony Award® for Best Costume Design, winner of the 2024 Broadway.com Audience Choice Award for Favorite New Musical, and winner of nine top awards for BroadwayWorld’s 2024 Theater Fan's Choice awards, including Best Musical. “This production is a big, bold, Broadway version of The Great Gatsby. It’s thrilling to see these indelible characters and iconic moments from the novel come to life on stage. This stage production, which honors the novel and its history while also speaking clearly to today’s audiences, is a terrific new iteration of this classic work.” - The Estate of F. Scott Fitzgerald"
     },
     {
       "event_type": "music",
@@ -3719,7 +3813,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Ken Double Guest Speaker: Anita Monga LIVE ACCOMPANIMENT ON THE MIGHTY WURLITZER ORGAN BY KEN DOUBLE We close the season with a true rarity: the oldest surviving feature-length animated film in the world. Made by German animator Lotte Reiniger using intricately cut silhouette figures animated frame by frame against luminous backgrounds, The Adventures of Prince Achmed weaves together tales from the One Thousand and One Nights into a sweeping story of magic, romance, and adventure. Prince Achmed is tricked onto an enchanted flying horse and swept into a world of witches, demons, and a beautiful princess he must win and rescue. Reiniger's silhouette animation technique — a painstaking, handmade art form — produced images of extraordinary beauty that still enchant audiences today, nearly a century on. The Adventures of Prince Achmed is unrated. Suitable for general audiences, including families.Print source: 35mm from Kino Lorber. Run time: 65 mins A 34-year former radio and television sportscaster, who at age 8 started taking organ lessons in his hometown, Chicago, KEN DOUBLE has enjoyed a second career focused on his love of the music of the theatre pipe organ. As a sportscaster, Ken broadcast NBA and major college basketball, NHL, IHL and AHL hockey, the worldwide broadcast of the Indy 500, and more. His experience on the air was a plus on stage in his \"second\" career, making music on the mighty theatre pipe organ.Now retired from broadcasting, Ken has performed concerts on the great theatre pipe organs around the world including 8 tours of Australia; spent ten years as the national President of the American Theatre Organ Society; and since 2016, has performed on Mighty Mo, the iconic Möller pipe organ at the Atlanta Fox Theatre. Ken is currently a consultant for the Balboa Theatre in San Diego and its series of Monday Night Silents, silent film presentations featuring the great Wonder Morton pipe organ.Ken has fond memories of broadcasting NBA games from Seattle;…"
     },
     {
       "event_type": "music",
@@ -3750,7 +3845,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3781,7 +3877,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "In comedy, 'killing' is a good thing. Everywhere else, it's frowned upon. Jimmy has confirmed kills in over 50 countries and on 13 specials. Eyewitnesses describe it as 'a brutal, hilarious, life affirming night out’. The brand-new show is packed with fast, dark one-liners about all kinds of terrible things. But they are just jokes. They're not the terrible things. Jokes are like magnets. They attract some people and repel others. You can joke about anything, but not with anyone. If you’re attracted to Jimmy's brand of comedy and think you can take the jokes, then by all means come out and play. If you think you'd be offended, then stay away. At this point, being offended at a Jimmy Carr show is like buying a ticket to a horror movie and complaining you got scared. Don’t be a dummy. Look, if you’ve read this far, we know you want to come. So hurry up and buy a ticket. It’ll sell out, so don’t miss out."
     }
   ],
   "stats": {
@@ -3792,18 +3889,18 @@
       "other": 61
     },
     "apple_music": {
-      "unique_artists": 69,
-      "found": 51,
-      "exact": 44,
+      "unique_artists": 67,
+      "found": 49,
+      "exact": 41,
       "close": 1,
-      "flagged": 6,
+      "flagged": 7,
       "not_found": 18
     },
     "spotify": {
-      "unique_artists": 69,
-      "linked": 52,
+      "unique_artists": 67,
+      "linked": 50,
       "venue": 0,
-      "api": 52,
+      "api": 50,
       "feed": 0,
       "shows_with_link": 92
     }

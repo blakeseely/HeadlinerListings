@@ -7,7 +7,7 @@
   "metro": "San Francisco",
   "neighborhood": "SoMa",
   "address": "982 Market St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 24,
   "shows": [
     {
@@ -111,7 +112,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -142,7 +144,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information SAN FRANCISCO, IT’S YOUR TURN! XLOV is bringing their electrifying energy to San Francisco for an unforgettable night of music, performance, and connection. Get ready to experience XLOV live as the stage, the crowd, and the city come together as one. Don’t miss it — 15 December 2026 Feel the energy. Join the crowd. Let’s make this night unforgettable"
+      "description": "Event Information SAN FRANCISCO, IT’S YOUR TURN! XLOV is bringing their electrifying energy to San Francisco for an unforgettable night of music, performance, and connection. Get ready to experience XLOV live as the stage, the crowd, and the city come together as one. Don’t miss it — 15 December 2026 Feel the energy. Join the crowd. Let’s make this night unforgettable",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -196,7 +199,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. This event has a tiered pricing structure in the General Admission Floor area. All General Admission Floor tiers have the same access. Once a price level sells out it may no longer be visible or available for selection"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. This event has a tiered pricing structure in the General Admission Floor area. All General Admission Floor tiers have the same access. Once a price level sells out it may no longer be visible or available for selection",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -250,7 +254,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -281,7 +286,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information On June 29, 2026, Beijing singer-songwriter Song Dongye released Take Another Moment, his second album and his first full-length release in thirteen years. On this world tour, the new songs will be presented alongside the old favorites that have stayed with listeners all these years. Between 2017 and 2018, Song Dongye released three pivotal singles—“Empty Harbor Song,” “Guo Yuan Chao,” and “To Know”—each quietly expanding the boundaries of folk music and reshaping the industry’s perception of him. Now, thirteen years after his landmark debut Anhe Bridge North, arrives his long-awaited second album, Take Another Moment. Entirely self-conceived, arranged, and produced, it stands as a work that, even now, surpasses all expectations upon listening. Over the years, he has lost weight. He fishes. He takes photographs. He plays with beads. And he has completed Take Another Moment, an album astonishing in both its lyrical scope and sonic depth. He remains the songwriter, arranger, and producer at the center of his work. Alongside him are more than twenty instruments and sound sources, leading lights of China’s jazz world such as Wen Zhiyong, Xia Jia, and Nathaniel Gao, and independent spirits as subtle and reclusive as Xing Jiangbo He is still occasionally playful, perhaps as a way of balancing his absolute seriousness and devotion to music—once even letting his cat's backside appear on an album cover. His photographs, too, remain quietly meaningful gazes upon the w"
+      "description": "Event Information On June 29, 2026, Beijing singer-songwriter Song Dongye released Take Another Moment, his second album and his first full-length release in thirteen years. On this world tour, the new songs will be presented alongside the old favorites that have stayed with listeners all these years. Between 2017 and 2018, Song Dongye released three pivotal singles—“Empty Harbor Song,” “Guo Yuan Chao,” and “To Know”—each quietly expanding the boundaries of folk music and reshaping the industry’s perception of him. Now, thirteen years after his landmark debut Anhe Bridge North, arrives his long-awaited second album, Take Another Moment. Entirely self-conceived, arranged, and produced, it stands as a work that, even now, surpasses all expectations upon listening. Over the years, he has lost weight. He fishes. He takes photographs. He plays with beads. And he has completed Take Another Moment, an album astonishing in both its lyrical scope and sonic depth. He remains the songwriter, arranger, and producer at the center of his work. Alongside him are more than twenty instruments and sound sources, leading lights of China’s jazz world such as Wen Zhiyong, Xia Jia, and Nathaniel Gao, and independent spirits as subtle and reclusive as Xing Jiangbo He is still occasionally playful, perhaps as a way of balancing his absolute seriousness and devotion to music—once even letting his cat's backside appear on an album cover. His photographs, too, remain quietly meaningful gazes upon the w",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -314,7 +320,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. Artist Presale: Tuesday, August 25th at 10am PT. Register at drop.cobrand.com/d/fakemink/usa-oct-2026"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. Artist Presale: Tuesday, August 25th at 10am PT. Register at drop.cobrand.com/d/fakemink/usa-oct-2026",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -408,7 +415,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. A $0.50 charity fee per ticket will be donated for Jerry Day"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. A $0.50 charity fee per ticket will be donated for Jerry Day",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -441,7 +449,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -474,7 +483,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. This just in! The world is chaotic, the news is exhausting, and the queens of RuPaul’s Drag Race are here to report it their way. To celebrate its 10-year anniversary, RuPaul’s Drag Race Werq The World Tourreturns with WTWN 10: Werq The World News, a high-camp global broadcast hosted by your Anchorma’am, Asia O’Hara. Featuring live reports in weather, sports, entertainment, breaking news and more from Vanessa Vanjie, Jorgeous, Latrice Royale, Daya Betty, and Shannel, with surprise guests from Season 19. It's the biggest stories of the year delivered through drag, spectacle, comedy, and world-class performances, only on WTWN 10. Presented by Voss Events in collaboration with World of Wonder and MTV. Line-up subject to change"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. This just in! The world is chaotic, the news is exhausting, and the queens of RuPaul’s Drag Race are here to report it their way. To celebrate its 10-year anniversary, RuPaul’s Drag Race Werq The World Tourreturns with WTWN 10: Werq The World News, a high-camp global broadcast hosted by your Anchorma’am, Asia O’Hara. Featuring live reports in weather, sports, entertainment, breaking news and more from Vanessa Vanjie, Jorgeous, Latrice Royale, Daya Betty, and Shannel, with surprise guests from Season 19. It's the biggest stories of the year delivered through drag, spectacle, comedy, and world-class performances, only on WTWN 10. Presented by Voss Events in collaboration with World of Wonder and MTV. Line-up subject to change",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -507,7 +517,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -540,7 +551,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -584,7 +596,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -617,7 +630,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information Please note, there is a strict limit of 6 tickets per customer/household for this event. Orders in violation of the published ticket limit are subject to cancellation without notice. If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 72 hours prior to event. Resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information"
+      "description": "Event Information Please note, there is a strict limit of 6 tickets per customer/household for this event. Orders in violation of the published ticket limit are subject to cancellation without notice. If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 72 hours prior to event. Resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -650,7 +664,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 2 weeks prior to event. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information. Multiple General Admission price levels are available for this event. All General Admission price levels provide the same access and benefits. Prices may increase as lower-priced inventory sells out"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 2 weeks prior to event. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information. Multiple General Admission price levels are available for this event. All General Admission price levels provide the same access and benefits. Prices may increase as lower-priced inventory sells out",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -683,7 +698,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 2 weeks prior to event. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information. Multiple General Admission price levels are available for this event. All General Admission price levels provide the same access and benefits. Prices may increase as lower-priced inventory sells out"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 2 weeks prior to event. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information. Multiple General Admission price levels are available for this event. All General Admission price levels provide the same access and benefits. Prices may increase as lower-priced inventory sells out",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -727,7 +743,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -760,7 +777,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -793,7 +811,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -826,7 +845,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -859,7 +879,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information After the sold-out anniversary world tour, one of the most beloved voices of our time – Valery Meladze – returns to the US in 2027. On May 16, 2027, San Francisco will experience an unforgettable evening as Valery Meladze takes The Warfield stage. Audiences can expect deep emotions, meaningful lyrics, and iconic melodies – featuring the timeless hits loved by millions. Above all, it’s the exceptional atmosphere that makes every concert truly special – once you’ve experienced it, you can’t stop talking about it. Valery Meladze’s music bridges generations, and his songs are recognized from the very first note. Each performance is deeply personal and emotionally charged, as he gives his all on stage – delivering passion, energy, and an unforgettable connection with every audience. San Francisco, May 16, 2027 – save the date for the incredible memories!The show will be performed in Russian language"
+      "description": "Event Information After the sold-out anniversary world tour, one of the most beloved voices of our time – Valery Meladze – returns to the US in 2027. On May 16, 2027, San Francisco will experience an unforgettable evening as Valery Meladze takes The Warfield stage. Audiences can expect deep emotions, meaningful lyrics, and iconic melodies – featuring the timeless hits loved by millions. Above all, it’s the exceptional atmosphere that makes every concert truly special – once you’ve experienced it, you can’t stop talking about it. Valery Meladze’s music bridges generations, and his songs are recognized from the very first note. Each performance is deeply personal and emotionally charged, as he gives his all on stage – delivering passion, energy, and an unforgettable connection with every audience. San Francisco, May 16, 2027 – save the date for the incredible memories!The show will be performed in Russian language",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -892,7 +913,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand.. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available one week prior to event. Resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand.. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available one week prior to event. Resale of tickets on AXS Resale will not be immediately available for this event but may become available at a later date. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -946,7 +968,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1010,7 +1033,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1074,7 +1098,8 @@
       "room": null,
       "age_rating": "6+",
       "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 2 weeks prior to event. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information"
+      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. The event organizer has decided that ticket transfer will be delayed for this event. Ticket transfer will be available 2 weeks prior to event. Please review the terms of AXS’s Purchase Agreement (axs.com/purchaseagreement) for more information",
+      "artist_bio": null
     }
   ],
   "stats": {

@@ -7,7 +7,7 @@
   "metro": "Portland",
   "neighborhood": "Buckman",
   "address": "1001 SE Morrison St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,55 +37,22 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 53,
   "shows": [
     {
       "event_type": "music",
-      "needs_review": false,
+      "needs_review": true,
       "headline_artists": [
         {
-          "name": "Salo // Psychic Guilt // Mourning Service",
+          "name": "POSTPONED: daine",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Psychic Ills @ 42%)",
+          "spotify_label": "no confident match (closest: DRAIN @ 38%)",
           "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "Holocene Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/83125422/salo-psychic-guilt-mourning-service-21-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2026-12-09-salo-psychic-guilt-mourning-service",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "daine",
-          "apple_music": "https://music.apple.com/us/artist/daine/1512838237",
-          "spotify": "https://open.spotify.com/artist/4lyCoxLN0aW7nJy5rec0tG",
-          "confidence": 1.0,
-          "matched": "daine",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
         }
       ],
       "support_artists": [
@@ -108,13 +76,14 @@
       "date": "2026-12-10",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/90460512/sold-out-daine-w-eilish-constance-all-ages-portland-holocene?partner_id=100",
+      "ticket_link": "https://www.etix.com/ticket/p/90460512/postponed-daine-w-eilish-constance-all-ages-portland-holocene?partner_id=100",
       "ticket_status": "sold out",
-      "event_page": "https://www.holocene.org/events/2026-12-10-sold-out-daine-w-eilish-constance",
+      "event_page": "https://www.holocene.org/events/2026-12-10-postponed-daine-w-eilish-constance",
       "room": null,
       "age_rating": "All Ages",
-      "note": null,
-      "description": null
+      "note": "venue JSON-LD eventStatus: EventPostponed",
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -147,7 +116,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -178,7 +148,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -211,7 +182,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -242,7 +214,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -275,7 +248,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -306,7 +280,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -337,7 +312,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -368,7 +344,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -399,7 +376,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -430,7 +408,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -461,7 +440,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -492,7 +472,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -525,7 +506,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -558,7 +540,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -591,7 +574,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -622,7 +606,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -653,7 +638,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -686,7 +672,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -719,7 +706,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -752,7 +740,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -783,7 +772,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -814,7 +804,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -847,7 +838,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -891,7 +883,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -922,7 +915,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -955,7 +949,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -999,7 +994,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1032,7 +1028,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1086,7 +1083,40 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "CLUB CARTER: JAY-Z & BEYONCÉ CLUB NIGHT 👑 Feat. DJ Timothy Bee",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: JAŸ-Z @ 15%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-06",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/98796240/club-carter-jay-z-beyonc-club-night-feat-dj-timothy-bee-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-02-06-club-carter-jay-z-beyonce-club-night-feat-dj-timothy-bee",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1119,7 +1149,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1150,7 +1181,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1192,7 +1224,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1225,7 +1258,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1258,7 +1292,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1312,7 +1347,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1345,7 +1381,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1376,7 +1413,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1409,7 +1447,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1442,7 +1481,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1475,7 +1515,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1508,7 +1549,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1541,7 +1583,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1572,7 +1615,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1605,7 +1649,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1649,7 +1694,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1682,7 +1728,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1715,7 +1762,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1748,7 +1796,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1781,7 +1830,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1814,7 +1864,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1847,7 +1898,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
@@ -1859,17 +1911,17 @@
     },
     "apple_music": {
       "unique_artists": 62,
-      "found": 26,
-      "exact": 25,
+      "found": 25,
+      "exact": 24,
       "close": 0,
       "flagged": 1,
-      "not_found": 36
+      "not_found": 37
     },
     "spotify": {
       "unique_artists": 62,
-      "linked": 26,
+      "linked": 25,
       "venue": 0,
-      "api": 26,
+      "api": 25,
       "feed": 0,
       "shows_with_link": 21
     }

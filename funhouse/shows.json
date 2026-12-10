@@ -7,7 +7,7 @@
   "metro": "Seattle",
   "neighborhood": "South Lake Union",
   "address": "109 E Eastlake Ave",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,161 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 24,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Gila Monster Tour",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Monster Rally @ 53%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Dela Preme",
-          "apple_music": "https://music.apple.com/us/artist/dela-preme/1099991044",
-          "spotify": "https://open.spotify.com/artist/2AuzgKA7PKbiHVmVQIsesa",
-          "confidence": 1.0,
-          "matched": "Dela Preme",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Full Speed Family",
-          "apple_music": "https://music.apple.com/us/artist/the-full-speed-family/1856792134",
-          "spotify": "https://open.spotify.com/artist/0bk5a6STq486SIZRQBBf1j",
-          "confidence": 0.9,
-          "matched": "The Full Speed Family",
-          "apple_label": "close match: The Full Speed Family",
-          "spotify_label": "close match: The Full Speed Family",
-          "spotify_source": "api"
-        },
-        {
-          "name": "Black Cat Bill",
-          "apple_music": "https://music.apple.com/us/artist/black-cat-bill/1612466710",
-          "spotify": "https://open.spotify.com/artist/1C6Fz5P8Mlvn1sQvb4GNFk",
-          "confidence": 1.0,
-          "matched": "Black Cat Bill",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Big Steele",
-          "apple_music": "https://music.apple.com/us/artist/big-steele/79031221",
-          "spotify": "https://open.spotify.com/artist/0KoyHsfkO3C4RBDltkoBrR",
-          "confidence": 1.0,
-          "matched": "Big Steele",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "C. Leach",
-          "apple_music": "https://music.apple.com/us/artist/c-leach/1473756513",
-          "spotify": "https://open.spotify.com/artist/5WvLDg7bJne3xc1MMkYAJs",
-          "confidence": 1.0,
-          "matched": "C. Leach",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "DJ HMD",
-          "apple_music": "https://music.apple.com/us/artist/dj-hmd/433428848",
-          "spotify": "https://open.spotify.com/artist/2Sy9s2OTqOKQwPzsWUYT4h",
-          "confidence": 1.0,
-          "matched": "DJ HMD",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "DJ Da Iceman",
-          "apple_music": "https://music.apple.com/us/artist/dj-iceman/1821391401",
-          "spotify": "https://open.spotify.com/artist/1PchH7PDmSpjsgheUSJ56j",
-          "confidence": 0.8,
-          "matched": "DJ Iceman",
-          "apple_label": "close match: DJ Iceman",
-          "spotify_label": "close match: DJ Danceman",
-          "spotify_source": "api"
-        },
-        {
-          "name": "Emmitt Dupree",
-          "apple_music": "https://music.apple.com/us/artist/emmitt-dupree/1100477294",
-          "spotify": "https://open.spotify.com/artist/79MziQbpN1acq1nd6ixrkd",
-          "confidence": 1.0,
-          "matched": "Emmitt Dupree",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Lize",
-          "apple_music": "https://music.apple.com/us/artist/liz%C3%A9/1759620916",
-          "spotify": null,
-          "confidence": 1.0,
-          "matched": "LiZÉ",
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Lizette @ 73%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Ma$termind",
-          "apple_music": "https://music.apple.com/us/artist/ma%24termind/1339273808",
-          "spotify": "https://open.spotify.com/artist/61tomP1ifoHEkIOY6h6DbO",
-          "confidence": 1.0,
-          "matched": "Ma$termind",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Mateo Haze",
-          "apple_music": "https://music.apple.com/us/artist/mateo-haze/1722324940",
-          "spotify": "https://open.spotify.com/artist/5WUwQUhKipSb3JMGgBVGk8",
-          "confidence": 1.0,
-          "matched": "Mateo Haze",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Tra3 Donezz",
-          "apple_music": "https://music.apple.com/us/artist/tra3-donezz/1863595762",
-          "spotify": "https://open.spotify.com/artist/1rHedqQvej059OuSCHzmzO",
-          "confidence": 1.0,
-          "matched": "TRA3 DONEZZ",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/the-gila-monster-tour-09-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -220,7 +69,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -282,7 +132,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -334,7 +185,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -365,7 +217,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -396,7 +249,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -427,7 +281,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -458,7 +313,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -520,7 +376,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -551,7 +408,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -613,7 +471,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -644,7 +503,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -736,7 +596,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -788,7 +649,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -840,7 +702,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -902,7 +765,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -954,7 +818,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1016,7 +881,71 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Chamber",
+          "apple_music": "https://music.apple.com/us/artist/chamber/1470425407",
+          "spotify": "https://open.spotify.com/artist/0Iv7bsODzqbmMkC6pylYYN",
+          "confidence": 1.0,
+          "matched": "Chamber",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Concealer",
+          "apple_music": "https://music.apple.com/us/artist/concealer/1771948240",
+          "spotify": "https://open.spotify.com/artist/79LTGWeq9cmSPxfU5UCkDG",
+          "confidence": 1.0,
+          "matched": "CONCEALER",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Dream Fatigue",
+          "apple_music": "https://music.apple.com/us/artist/dream-fatigue/1786325892",
+          "spotify": "https://open.spotify.com/artist/50Z9jYEPCXAMiPw2lcAEbu",
+          "confidence": 1.0,
+          "matched": "dream fatigue",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Forced To Watch",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.095,
+          "matched": null,
+          "apple_label": "no confident match (closest: Staind @ 10%)",
+          "spotify_label": "no confident match (closest: Fordo @ 50%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-14",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/chamber-14-mar",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1047,7 +976,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1089,7 +1019,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1131,7 +1062,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1162,7 +1094,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1193,7 +1126,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1224,7 +1158,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
@@ -1235,18 +1170,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 65,
-      "found": 58,
-      "exact": 56,
+      "unique_artists": 56,
+      "found": 49,
+      "exact": 49,
       "close": 0,
-      "flagged": 2,
+      "flagged": 0,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 65,
-      "linked": 57,
+      "unique_artists": 56,
+      "linked": 49,
       "venue": 0,
-      "api": 57,
+      "api": 49,
       "feed": 0,
       "shows_with_link": 21
     }

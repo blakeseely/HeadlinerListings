@@ -7,7 +7,7 @@
   "metro": "Portland",
   "neighborhood": "Grand Ave / Cultural District",
   "address": "222 SW Clay St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 58,
+  "scraped_at": "2026-12-10",
+  "count": 60,
   "shows": [
     {
       "event_type": "other",
@@ -68,7 +69,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -99,7 +101,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -130,7 +133,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -161,7 +165,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -192,7 +197,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -223,7 +229,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -254,7 +261,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -285,7 +293,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -316,7 +325,8 @@
       "room": null,
       "age_rating": "Recommended for ages 6 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -347,7 +357,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -378,7 +389,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -409,7 +421,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -440,7 +453,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -471,7 +485,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -502,7 +517,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -533,7 +549,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -564,7 +581,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -595,7 +613,8 @@
       "room": null,
       "age_rating": "Recommended for ages 8 and up (under 5 not admitted)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -626,7 +645,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -657,7 +677,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -688,7 +709,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -719,7 +741,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -750,7 +773,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -781,7 +805,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -812,7 +837,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -843,7 +869,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -874,7 +901,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -905,7 +933,8 @@
       "room": null,
       "age_rating": "Suitable for ages 5 and up (under 3 not allowed)",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -936,7 +965,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -967,7 +997,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -998,7 +1029,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1029,7 +1061,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1060,7 +1093,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1091,7 +1125,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1122,7 +1157,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1153,7 +1189,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1184,7 +1221,8 @@
       "room": null,
       "age_rating": "Recommended for ages 12 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1215,7 +1253,8 @@
       "room": null,
       "age_rating": "Children under 5 are not admitted",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1246,7 +1285,8 @@
       "room": null,
       "age_rating": "Children under 5 are not admitted",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1277,7 +1317,8 @@
       "room": null,
       "age_rating": "Children under 5 are not admitted",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1308,7 +1349,8 @@
       "room": null,
       "age_rating": "Ages 18+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1339,7 +1381,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1370,7 +1413,72 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "other",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Thorn",
+          "apple_music": "https://music.apple.com/us/artist/the-thorn/1840711195",
+          "spotify": "https://open.spotify.com/artist/0R4Q6gTKFZ5rwD7ViHlAP6",
+          "confidence": 1.0,
+          "matched": "The Thorn",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-17",
+      "doors": "1 hour prior to start",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://portland5.evenue.net/cgi-bin/ncommerce3/SEGetEventList?groupCode=THORN&linkID=pcpa&shopperContext=&caller=&appCode=",
+      "ticket_status": "on sale",
+      "event_page": "https://www.portland5.com/event/thorn",
+      "room": null,
+      "age_rating": "Recommended for ages 12 and older",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "other",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Thorn",
+          "apple_music": "https://music.apple.com/us/artist/the-thorn/1840711195",
+          "spotify": "https://open.spotify.com/artist/0R4Q6gTKFZ5rwD7ViHlAP6",
+          "confidence": 1.0,
+          "matched": "The Thorn",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-18",
+      "doors": "1 hour prior to start",
+      "show_time": "1:00 pm",
+      "ticket_link": "https://portland5.evenue.net/cgi-bin/ncommerce3/SEGetEventList?groupCode=THORN&linkID=pcpa&shopperContext=&caller=&appCode=",
+      "ticket_status": "on sale",
+      "event_page": "https://www.portland5.com/event/thorn",
+      "room": null,
+      "age_rating": "Recommended for ages 12 and older",
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1401,7 +1509,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1432,7 +1541,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1463,7 +1573,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1494,7 +1605,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1525,7 +1637,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1556,7 +1669,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1587,7 +1701,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1618,7 +1733,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1649,7 +1765,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1680,7 +1797,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1711,7 +1829,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "other",
@@ -1742,7 +1861,8 @@
       "room": null,
       "age_rating": "Recommended for ages 7 and up",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1773,7 +1893,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1804,7 +1925,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1835,7 +1957,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
@@ -1843,23 +1966,23 @@
       "music": 12,
       "comedy": 6,
       "film": 0,
-      "other": 40
+      "other": 42
     },
     "apple_music": {
-      "unique_artists": 16,
-      "found": 8,
-      "exact": 6,
+      "unique_artists": 17,
+      "found": 9,
+      "exact": 7,
       "close": 1,
       "flagged": 1,
       "not_found": 8
     },
     "spotify": {
-      "unique_artists": 16,
-      "linked": 7,
+      "unique_artists": 17,
+      "linked": 8,
       "venue": 0,
-      "api": 7,
+      "api": 8,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 30
     }
   }
 }

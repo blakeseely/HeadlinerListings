@@ -7,7 +7,7 @@
   "metro": "San Francisco",
   "neighborhood": "Mission District",
   "address": "1710 Mission St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,40 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Father Of Peace",
-          "apple_music": "https://music.apple.com/us/artist/father-of-peace/1747590941",
-          "spotify": "https://open.spotify.com/artist/27nYMwQ6QyHV76mzwXarkO",
-          "confidence": 1.0,
-          "matched": "Father Of Peace",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/father-of-peace-brick-and-mortar-music-hall-tickets/14206324?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "sold out",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/father-of-peace/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -109,7 +79,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -140,7 +111,8 @@
       "room": null,
       "age_rating": "Ages 21 and up",
       "note": null,
-      "description": "Welcome to San Francisco SantaCon 2026, the ultimate holiday celebration! 🌟 This year, thousands of Santas, elves, and holiday enthusiasts from all over the city will gather for an unforgettable event. Join us in the lively Mission District, where the official SantaCon pub crawl will feature some of San Francisco’s best bars and venues."
+      "description": null,
+      "artist_bio": "Welcome to San Francisco SantaCon 2026, the ultimate holiday celebration! 🌟 This year, thousands of Santas, elves, and holiday enthusiasts from all over the city will gather for an unforgettable event. Join us in the lively Mission District, where the official SantaCon pub crawl will feature some of San Francisco’s best bars and venues."
     },
     {
       "event_type": "music",
@@ -171,7 +143,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -222,7 +195,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -253,7 +227,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -284,7 +259,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -315,7 +291,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -361,12 +338,13 @@
       "doors": "7:30 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/torpedo-wharf-otoliths-brick-and-mortar-music-hall-tickets/15067973?theme=bnm&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/torpedo-wharf-otoliths-send-for-help/",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Join us at Brick & Mortar Music Hall on Tuesday, December 22 for a special night of live music with Torpedo Wharf, Otoliths, and Send for Help, supporting the SF-Marin Food Bank. A portion of all ticket proceeds will be donated to the food bank, and we're encouraging everyone attending to bring canned goods or nonperishable pantry items for our food drive. As a thank-you to everyone who comes out, we'll be holding a special holiday raffle before the Torpedo Wharf set. Join us for a night of music, and help feed our neighbors this holiday season."
+      "description": null,
+      "artist_bio": "Join us at Brick & Mortar Music Hall on Tuesday, December 22 for a special night of live music with Torpedo Wharf, Otoliths, and Send for Help, supporting the SF-Marin Food Bank. A portion of all ticket proceeds will be donated to the food bank, and we're encouraging everyone attending to bring canned goods or nonperishable pantry items for our food drive. As a thank-you to everyone who comes out, we'll be holding a special holiday raffle before the Torpedo Wharf set. Join us for a night of music, and help feed our neighbors this holiday season."
     },
     {
       "event_type": "music",
@@ -418,7 +396,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -449,7 +428,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "The name Full Circle represents the humble beginning of each member and how they’ve taking on the journey of reaching higher peaks together — since they knew each other from other projects before the idea of the group even came up —, so when the band was formed it became a full circle moment for all of them. In 2014, James Herron and Sean Garrity met each other joining the same dance team in their hometown of Temecula, California. Adjacently, Jagger Moon and Dossan Bell met the same year at their dance studio in Ogden, Utah. Oliver Hincy later joined the Ogden crew in 2018. The two worlds collided when Jagger and Sean booked the same dance job becoming friends."
+      "description": null,
+      "artist_bio": "The name Full Circle represents the humble beginning of each member and how they’ve taking on the journey of reaching higher peaks together — since they knew each other from other projects before the idea of the group even came up —, so when the band was formed it became a full circle moment for all of them. In 2014, James Herron and Sean Garrity met each other joining the same dance team in their hometown of Temecula, California. Adjacently, Jagger Moon and Dossan Bell met the same year at their dance studio in Ogden, Utah. Oliver Hincy later joined the Ogden crew in 2018. The two worlds collided when Jagger and Sean booked the same dance job becoming friends."
     },
     {
       "event_type": "music",
@@ -480,7 +460,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -511,7 +492,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "44phantom is an anomaly. Raised in rural Oklahoma, the one-time All-District high schoolquarterback became a major label alt-pop wunderkind by age 19. MGK tapped him for acollaboration that generated over 45M streams and the two artists toured European and USarenas together. He'd lived most people's version of the rock and roll dream by the time hecould legally buy a beer.Now just 24 years old, 44 has released the most timeless record of his career,INRETROSPECT. There's still all his signature angst and overdrive, but these are anthems full ofself-reflection at the cross-section of adolescence and adulthood. On project opener\"BLUEBERRY COFFEE\" 44 croons, \"Let’s key a car, just for the fuck of it, and complain aboutour distrust of the government. My grandfather died at his childhood residence, now I take it outon the Applebee’s management.\"This isn't his magnum opus, it's just the beginning of a new era - and one we're fortunate towitness. 44phantom will tour the West Coast in January of 2027, with a brand new project dueSpring / Summer ‘27."
+      "description": null,
+      "artist_bio": "44phantom is an anomaly. Raised in rural Oklahoma, the one-time All-District high schoolquarterback became a major label alt-pop wunderkind by age 19. MGK tapped him for acollaboration that generated over 45M streams and the two artists toured European and USarenas together. He'd lived most people's version of the rock and roll dream by the time hecould legally buy a beer.Now just 24 years old, 44 has released the most timeless record of his career,INRETROSPECT. There's still all his signature angst and overdrive, but these are anthems full ofself-reflection at the cross-section of adolescence and adulthood. On project opener\"BLUEBERRY COFFEE\" 44 croons, \"Let’s key a car, just for the fuck of it, and complain aboutour distrust of the government. My grandfather died at his childhood residence, now I take it outon the Applebee’s management.\"This isn't his magnum opus, it's just the beginning of a new era - and one we're fortunate towitness. 44phantom will tour the West Coast in January of 2027, with a brand new project dueSpring / Summer ‘27."
     },
     {
       "event_type": "music",
@@ -542,7 +524,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -573,7 +556,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -615,7 +599,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -646,7 +631,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -677,7 +663,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -708,7 +695,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Now a key member of the Vada Vada collective alongside The Garden, Cowgirl Clue, and more, 3L3D3P has built her reputation with a steady stream of singles and hyper-chaotic, batshit live performances. Fresh off a world tour with stops in Tokyo, Berlin, Paris, London, and NY, she capped it off in LA by opening for The Garden to a sold-out Shrine Auditorium."
+      "description": null,
+      "artist_bio": "Now a key member of the Vada Vada collective alongside The Garden, Cowgirl Clue, and more, 3L3D3P has built her reputation with a steady stream of singles and hyper-chaotic, batshit live performances. Fresh off a world tour with stops in Tokyo, Berlin, Paris, London, and NY, she capped it off in LA by opening for The Garden to a sold-out Shrine Auditorium."
     },
     {
       "event_type": "music",
@@ -739,7 +727,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     },
     {
       "event_type": "music",
@@ -770,7 +759,40 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Computer Kill & Future Nobodies",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/3u50Zfk1E0uxAbFwDIEqof",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-14",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/computer-kill-future-nobodies-brick-and-mortar-music-hall-tickets/15087033?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/computer-kill-future-nobodies/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -782,11 +804,11 @@
     },
     "apple_music": {
       "unique_artists": 27,
-      "found": 23,
-      "exact": 23,
+      "found": 22,
+      "exact": 22,
       "close": 0,
       "flagged": 0,
-      "not_found": 4
+      "not_found": 5
     },
     "spotify": {
       "unique_artists": 27,

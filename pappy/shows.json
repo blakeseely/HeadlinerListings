@@ -7,7 +7,7 @@
   "metro": "Los Angeles",
   "neighborhood": null,
   "address": "53688 Pioneertown Rd",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 65,
   "shows": [
     {
@@ -70,7 +71,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -103,7 +105,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -136,7 +139,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -190,7 +194,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -234,7 +239,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -267,7 +273,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -331,7 +338,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -375,7 +383,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -429,7 +438,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -473,7 +483,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -527,7 +538,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -581,7 +593,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -614,7 +627,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -658,7 +672,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -702,7 +717,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -735,7 +751,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -768,7 +785,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -812,7 +830,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -876,7 +895,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -909,7 +929,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -942,7 +963,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -975,7 +997,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1008,7 +1031,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1041,7 +1065,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1095,7 +1120,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1128,7 +1154,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1143,7 +1170,9 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
+        }
+      ],
+      "support_artists": [
         {
           "name": "Abbie McAllister",
           "apple_music": "https://music.apple.com/us/artist/abbie-mcallister/1870712660",
@@ -1165,7 +1194,6 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
       "show_title": null,
       "presenters": [
@@ -1175,13 +1203,14 @@
       "date": "2027-01-29",
       "doors": "8:30 am",
       "show_time": "9:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/angela-autumn-pappy-harriets-tickets/14444874?theme=PappyandHarriets",
+      "ticket_link": "https://www.ticketweb.com/event/angela-autumn-abbie-mcallister-ac-pappy-harriets-tickets/14444874?theme=PappyandHarriets",
       "ticket_status": "on sale",
-      "event_page": "https://www.ticketweb.com/event/angela-autumn-pappy-harriets-tickets/14444874?theme=PappyandHarriets",
+      "event_page": "https://www.ticketweb.com/event/angela-autumn-abbie-mcallister-ac-pappy-harriets-tickets/14444874?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1214,7 +1243,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1268,7 +1298,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1312,7 +1343,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1345,7 +1377,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1378,7 +1411,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1411,7 +1445,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1455,7 +1490,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1488,7 +1524,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1532,7 +1569,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1576,7 +1614,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1630,14 +1669,15 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Rose’s Pawn Shop",
+          "name": "Rose's Pawn Shop",
           "apple_music": "https://music.apple.com/us/artist/roses-pawn-shop/164553447",
           "spotify": "https://open.spotify.com/artist/1LJtIL5oefyNjM2r2FomZ3",
           "confidence": 1.0,
@@ -1674,7 +1714,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1707,7 +1748,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1740,7 +1782,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1773,7 +1816,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1806,7 +1850,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1850,7 +1895,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1883,7 +1929,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1916,7 +1963,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1960,7 +2008,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2004,7 +2053,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2048,7 +2098,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2092,7 +2143,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2136,7 +2188,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2210,7 +2263,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2243,7 +2297,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2287,7 +2342,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2331,7 +2387,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2364,7 +2421,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2397,7 +2455,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2441,7 +2500,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2474,7 +2534,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2528,7 +2589,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2561,7 +2623,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2594,7 +2657,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2627,7 +2691,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2671,7 +2736,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2704,7 +2770,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {

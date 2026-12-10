@@ -7,7 +7,7 @@
   "metro": "San Francisco",
   "neighborhood": "SoMa",
   "address": "859 O'Farrell St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,40 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-10",
   "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Strike",
-          "apple_music": "https://music.apple.com/us/artist/the-strike/632957415",
-          "spotify": "https://open.spotify.com/artist/6VB4TqEl0yfaF88LYHH4wj",
-          "confidence": 1.0,
-          "matched": "The Strike",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": null,
-      "show_time": null,
-      "ticket_link": "https://www.tenderloinmusichall.com/events/the-strike-09-december-2026/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.tenderloinmusichall.com/events/the-strike-09-december-2026/",
-      "room": null,
-      "age_rating": null,
-      "note": "From $47",
-      "description": "Experience a night packed full of alt-pop energy as The Strike bring their No Time..."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -99,7 +69,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $44",
-      "description": "Los Angeles based singer-songwriter and illustrious rising star Matt Hansen embarks on his global tour..."
+      "description": "Los Angeles based singer-songwriter and illustrious rising star Matt Hansen embarks on his global tour...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -130,7 +101,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $59",
-      "description": "Get ready to have folk go dark when Amigo the Devil brings his murderfolk songbook..."
+      "description": "Get ready to have folk go dark when Amigo the Devil brings his murderfolk songbook...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -161,7 +133,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $112",
-      "description": "If you're looking for a terrific live music party, you better come check out this..."
+      "description": "If you're looking for a terrific live music party, you better come check out this...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -192,7 +165,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "The Mother Hips Annual Holiday Show - 3 Day Pass at Great American Music Hall on Friday 18th December 2026 in San Francisco..."
+      "description": "The Mother Hips Annual Holiday Show - 3 Day Pass at Great American Music Hall on Friday 18th December 2026 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -223,7 +197,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $59",
-      "description": "Join us for a night of holiday roots rock as The Mother Hips perform their..."
+      "description": "Join us for a night of holiday roots rock as The Mother Hips perform their...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -254,7 +229,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $67",
-      "description": "The Mother Hips Annual Holiday Show at Great American Music Hall on Saturday 19th December 2026 in San Francisco..."
+      "description": "The Mother Hips Annual Holiday Show at Great American Music Hall on Saturday 19th December 2026 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -285,7 +261,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $188",
-      "description": "The Mother Hips Annual Holiday Show at Great American Music Hall on Sunday 20th December 2026 in San Francisco..."
+      "description": "The Mother Hips Annual Holiday Show at Great American Music Hall on Sunday 20th December 2026 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -316,7 +293,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $37",
-      "description": "The most inspiring live music experience you will ever see is officially coming to you..."
+      "description": "The most inspiring live music experience you will ever see is officially coming to you...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -347,7 +325,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $54",
-      "description": "Get ready to experience a night of pure unadulterated Grateful Dead tribute music when Jerry's..."
+      "description": "Get ready to experience a night of pure unadulterated Grateful Dead tribute music when Jerry's...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -378,7 +357,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $55",
-      "description": "Jerry's Middle Finger returns to San Francisco on December 27, 2026 at The Great American..."
+      "description": "Jerry's Middle Finger returns to San Francisco on December 27, 2026 at The Great American...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -409,7 +389,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $84",
-      "description": "The Mom Dance Party at Great American Music Hall on Friday 8th January 2027 in San Francisco..."
+      "description": "The Mom Dance Party at Great American Music Hall on Friday 8th January 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -440,7 +421,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $43",
-      "description": "SWEDISH MASTERPIECE: Swedish experimental organ master Anna Von Hausswolff brings her Iconoclasts Tour to the..."
+      "description": "SWEDISH MASTERPIECE: Swedish experimental organ master Anna Von Hausswolff brings her Iconoclasts Tour to the...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -471,7 +453,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $78",
-      "description": "LSD and the Search for God at Great American Music Hall on Thursday 14th January 2027 in San Francisco..."
+      "description": "LSD and the Search for God at Great American Music Hall on Thursday 14th January 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -502,7 +485,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Bowie Bash - 2 Day Pass at Great American Music Hall on Friday 15th January 2027 in San Francisco..."
+      "description": "Bowie Bash - 2 Day Pass at Great American Music Hall on Friday 15th January 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -533,7 +517,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $41",
-      "description": "Bowie Bash at Great American Music Hall on Friday 15th January 2027 in San Francisco..."
+      "description": "Bowie Bash at Great American Music Hall on Friday 15th January 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -564,7 +549,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $51",
-      "description": "Bowie Bash at Great American Music Hall on Saturday 16th January 2027 in San Francisco..."
+      "description": "Bowie Bash at Great American Music Hall on Saturday 16th January 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -595,7 +581,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $44",
-      "description": "True Widow at Great American Music Hall on Tuesday 19th January 2027 in San Francisco..."
+      "description": "True Widow at Great American Music Hall on Tuesday 19th January 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -626,7 +613,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $56",
-      "description": "Hold you horses, AJJ's \"Dirty Old Power Tour\" is set to make a stop over..."
+      "description": "Hold you horses, AJJ's \"Dirty Old Power Tour\" is set to make a stop over...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -657,7 +645,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $192",
-      "description": "Edwardian Ball at Great American Music Hall on Friday 5th February 2027 in San Francisco..."
+      "description": "Edwardian Ball at Great American Music Hall on Friday 5th February 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -688,7 +677,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Edwardian Ball at Great American Music Hall on Saturday 6th February 2027 in San Francisco..."
+      "description": "Edwardian Ball at Great American Music Hall on Saturday 6th February 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -719,7 +709,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $58",
-      "description": "This show is going to be beautiful! We have Wolves In The Throne Room's latest..."
+      "description": "This show is going to be beautiful! We have Wolves In The Throne Room's latest...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -750,7 +741,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $64",
-      "description": "Ciaran - Artist at Great American Music Hall on Wednesday 17th February 2027 in San Francisco..."
+      "description": "Ciaran - Artist at Great American Music Hall on Wednesday 17th February 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -781,7 +773,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $54",
-      "description": "Got you boots and country hats ready for the night?  Well, even if you're..."
+      "description": "Got you boots and country hats ready for the night?  Well, even if you're...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -812,7 +805,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $137",
-      "description": "They hardly produce them like this anymore! Yet, Dumpstaphunk is still out to show that..."
+      "description": "They hardly produce them like this anymore! Yet, Dumpstaphunk is still out to show that...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -843,7 +837,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $57",
-      "description": "Into It. Over It. at Great American Music Hall on Sunday 21st February 2027 in San Francisco..."
+      "description": "Into It. Over It. at Great American Music Hall on Sunday 21st February 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -874,7 +869,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $49",
-      "description": "Is your voice going to be able to last trying to sing along to some..."
+      "description": "Is your voice going to be able to last trying to sing along to some...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -905,7 +901,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $55",
-      "description": "Here We Go Magic at Great American Music Hall on Friday 26th February 2027 in San Francisco..."
+      "description": "Here We Go Magic at Great American Music Hall on Friday 26th February 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -936,7 +933,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $72",
-      "description": "Gibby Haynes at Great American Music Hall on Saturday 27th February 2027 in San Francisco..."
+      "description": "Gibby Haynes at Great American Music Hall on Saturday 27th February 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -967,7 +965,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $59",
-      "description": "Gibby Haynes at Great American Music Hall on Sunday 28th February 2027 in San Francisco..."
+      "description": "Gibby Haynes at Great American Music Hall on Sunday 28th February 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -998,7 +997,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $141",
-      "description": "Misfit Cabaret: Grimm at Great American Music Hall on Saturday 6th March 2027 in San Francisco..."
+      "description": "Misfit Cabaret: Grimm at Great American Music Hall on Saturday 6th March 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1029,7 +1029,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $58",
-      "description": "Noah Gundersen brings his Spring 2027 tour to the historic Great American Music Hall in..."
+      "description": "Noah Gundersen brings his Spring 2027 tour to the historic Great American Music Hall in...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1070,7 +1071,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $116",
-      "description": "Underworld Dissonance returns to the Great American Music Hall in San Francisco on Thursday, March..."
+      "description": "Underworld Dissonance returns to the Great American Music Hall in San Francisco on Thursday, March...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1101,7 +1103,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Teenage Fanclub at Great American Music Hall on Friday 19th March 2027 in San Francisco..."
+      "description": "Teenage Fanclub at Great American Music Hall on Friday 19th March 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1132,7 +1135,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $41",
-      "description": "With that said, if you live in San Francisco grab hold of something because this..."
+      "description": "With that said, if you live in San Francisco grab hold of something because this...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1173,7 +1177,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $63",
-      "description": "Charlotte Adigéry & Bolis Pupul bring their unique brand of celebration to The Great American..."
+      "description": "Charlotte Adigéry & Bolis Pupul bring their unique brand of celebration to The Great American...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1204,7 +1209,50 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Gang of Youths at Great American Music Hall on Monday 5th April 2027 in San Francisco..."
+      "description": "Gang of Youths at Great American Music Hall on Monday 5th April 2027 in San Francisco...",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Gorilla Biscuits",
+          "apple_music": "https://music.apple.com/us/artist/gorilla-biscuits/90254185",
+          "spotify": "https://open.spotify.com/artist/4dJX4iJ0qbB4gjkeenbK2N",
+          "confidence": 1.0,
+          "matched": "Gorilla Biscuits",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Terror",
+          "apple_music": "https://music.apple.com/us/artist/terror/19123484",
+          "spotify": "https://open.spotify.com/artist/1GVRgPtEC6sZFqvItIk3eg",
+          "confidence": 1.0,
+          "matched": "Terror",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-11",
+      "doors": null,
+      "show_time": null,
+      "ticket_link": "https://www.ticketsqueeze.com/tickets/8411117/buy-tickets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketsqueeze.com/tickets/8411117/buy-tickets",
+      "room": null,
+      "age_rating": null,
+      "note": "From $126",
+      "description": "Gorilla Biscuits & Terror at Great American Music Hall on Sunday 11th April 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1235,7 +1283,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Elder at Great American Music Hall on Tuesday 20th April 2027 in San Francisco..."
+      "description": "Elder at Great American Music Hall on Tuesday 20th April 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1266,7 +1315,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $84",
-      "description": "Faun at Great American Music Hall on Tuesday 27th April 2027 in San Francisco..."
+      "description": "Faun at Great American Music Hall on Tuesday 27th April 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1297,7 +1347,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $63",
-      "description": "The Chameleons at Great American Music Hall on Thursday 6th May 2027 in San Francisco..."
+      "description": "The Chameleons at Great American Music Hall on Thursday 6th May 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1328,7 +1379,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $63",
-      "description": "The Chameleons at Great American Music Hall on Friday 7th May 2027 in San Francisco..."
+      "description": "The Chameleons at Great American Music Hall on Friday 7th May 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1359,7 +1411,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $55",
-      "description": "Is your voice going to be able to keep going trying to sing along to..."
+      "description": "Is your voice going to be able to keep going trying to sing along to...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1390,7 +1443,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $47",
-      "description": "Sampa The Great at Great American Music Hall on Wednesday 8th September 2027 in San Francisco..."
+      "description": "Sampa The Great at Great American Music Hall on Wednesday 8th September 2027 in San Francisco...",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1431,7 +1485,8 @@
       "room": null,
       "age_rating": null,
       "note": "From $53",
-      "description": "Windhand & Early Moods at Great American Music Hall on Saturday 11th September 2027 in San Francisco..."
+      "description": "Windhand & Early Moods at Great American Music Hall on Saturday 11th September 2027 in San Francisco...",
+      "artist_bio": null
     }
   ],
   "stats": {
@@ -1442,18 +1497,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 40,
-      "found": 32,
-      "exact": 31,
+      "unique_artists": 41,
+      "found": 33,
+      "exact": 32,
       "close": 0,
       "flagged": 1,
       "not_found": 8
     },
     "spotify": {
-      "unique_artists": 40,
-      "linked": 32,
+      "unique_artists": 41,
+      "linked": 33,
       "venue": 0,
-      "api": 32,
+      "api": 33,
       "feed": 0,
       "shows_with_link": 32
     }

@@ -7,7 +7,7 @@
   "metro": "Portland",
   "neighborhood": "West End",
   "address": "1332 W Burnside",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 52,
+  "scraped_at": "2026-12-10",
+  "count": 51,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Spike and the Gimme Gimmes",
-          "apple_music": "https://music.apple.com/us/artist/spike-and-the-gimme-gimmes/1851589000",
-          "spotify": "https://open.spotify.com/artist/3aNYAdtAmRjvpNpIA9f3hx",
-          "confidence": 1.0,
-          "matched": "Spike and the Gimme Gimmes",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Riverboat Gamblers",
-          "apple_music": "https://music.apple.com/us/artist/riverboat-gamblers/14333350",
-          "spotify": "https://open.spotify.com/artist/70IS631hJba0OuAbmhZNOq",
-          "confidence": 1.0,
-          "matched": "Riverboat Gamblers",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Monqui Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/89912179/spike-and-the-gimme-gimmes-portland-wonder-ballroom",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/278878-spike-and-the-gimme-gimmes/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "This performance has been Moved to the Wonder Ballroom – 128 NE Russell Street, Portland, OR 97212. All previously purchased Spike and the Gimme Gimmes tickets purchased at the Crystal Ballroom will remain valid at the new location. If you purchased a 21+ Reserved Seat Balcony ticket , please be patient as we work to reassign your new seats at Wonder Ballroom. Expect to receive an email from Etix with your new seat assignment within the next few days. We look forward to seeing you at the show! Questions about your tickets? Head HERE"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -123,7 +81,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ‘n’ roll. ABOUT Vol. 2 Repetition. Isn’t that the very essence of loop-based music? Hell no! A brisk, high-voltage album, Vol. 2 stretches the boundaries of the genre with even bolder, more dynamic structures. Its humor lies in the details, waiting to be decoded! Once again, three essential forces fuel the inspiration of the duo: acid techno, disco, and rock. ABOUT Mata Zyklek Driven by the rumble of the fifth and a breakneck tempo that exudes urgency, Mata Zyklek delivers a wild ride full of twists and turns. It unfolds like the parody of a low-budget Hollywood"
+      "description": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ‘n’ roll. ABOUT Vol. 2 Repetition. Isn’t that the very essence of loop-based music? Hell no! A brisk, high-voltage album, Vol. 2 stretches the boundaries of the genre with even bolder, more dynamic structures. Its humor lies in the details, waiting to be decoded! Once again, three essential forces fuel the inspiration of the duo: acid techno, disco, and rock. ABOUT Mata Zyklek Driven by the rumble of the fifth and a breakneck tempo that exudes urgency, Mata Zyklek delivers a wild ride full of twists and turns. It unfolds like the parody of a low-budget Hollywood",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -166,7 +125,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ‘n’ roll. ABOUT Vol. 2 Repetition. Isn’t that the very essence of loop-based music? Hell no! A brisk, high-voltage album, Vol. 2 stretches the boundaries of the genre with even bolder, more dynamic structures. Its humor lies in the details, waiting to be decoded! Once again, three essential forces fuel the inspiration of the duo: acid techno, disco, and rock. ABOUT Mata Zyklek Driven by the rumble of the fifth and a breakneck tempo that exudes urgency, Mata Zyklek delivers a wild ride full of twists and turns. It unfolds like the parody of a low-budget Hollywood"
+      "description": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ‘n’ roll. ABOUT Vol. 2 Repetition. Isn’t that the very essence of loop-based music? Hell no! A brisk, high-voltage album, Vol. 2 stretches the boundaries of the genre with even bolder, more dynamic structures. Its humor lies in the details, waiting to be decoded! Once again, three essential forces fuel the inspiration of the duo: acid techno, disco, and rock. ABOUT Mata Zyklek Driven by the rumble of the fifth and a breakneck tempo that exudes urgency, Mata Zyklek delivers a wild ride full of twists and turns. It unfolds like the parody of a low-budget Hollywood",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -209,7 +169,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Young the Giant’s Victory Garden is an ode to radical empathy. Over the past fifteen years, the multi-platinum Southern California band has flourished through distinct sonic eras, progressively solidifying itself as one of the most consistent and influential rock bands of the 21st century. On their sixth full-length album and Fearless Records debut, Victory Garden, Young the Giant reconnects with the core experience of 100% band collaboration, writing and recording together as a unit in one room. Written largely during writing retreats in Idyllwild and Joshua Tree and produced by Brendan O’Brien (Springsteen, Pearl Jam, Soundgarden) at Henson Studios in Hollywood, Victory Garden is a cohesive album experience that both inspires and enthralls. Lyrically, the album is rooted in radical empathy, showcasing the band’s songwriting instincts at its most immediate and heartfelt. Musically, Victory Garden showcases the seasoned artist’s collective performances at their intuitive height. The result is a prolific record that beckons a new season of creative fertility for the band and presents Young the Giant as confident, refined, and fully inhabiting its voice."
+      "description": "Young the Giant’s Victory Garden is an ode to radical empathy. Over the past fifteen years, the multi-platinum Southern California band has flourished through distinct sonic eras, progressively solidifying itself as one of the most consistent and influential rock bands of the 21st century. On their sixth full-length album and Fearless Records debut, Victory Garden, Young the Giant reconnects with the core experience of 100% band collaboration, writing and recording together as a unit in one room. Written largely during writing retreats in Idyllwild and Joshua Tree and produced by Brendan O’Brien (Springsteen, Pearl Jam, Soundgarden) at Henson Studios in Hollywood, Victory Garden is a cohesive album experience that both inspires and enthralls. Lyrically, the album is rooted in radical empathy, showcasing the band’s songwriting instincts at its most immediate and heartfelt. Musically, Victory Garden showcases the seasoned artist’s collective performances at their intuitive height. The result is a prolific record that beckons a new season of creative fertility for the band and presents Young the Giant as confident, refined, and fully inhabiting its voice.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -262,7 +223,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "almost monday is the definition of a California state of mind. For the band, it all started in a San Diego surf shop, where three friends- Dawson Daugherty (vocals), Cole Clisby (guitar) and Luke Fabry (bass)-began shaping a sound that feels coastal without feeling cliché. Their early breakout “broken people” quietly snowballed into wider attention, earning a Sofi Tukker remix and setting the stage for a run of alternative radio momentum with the release of “ sun keeps on shining ” and culminating in a Billboard Alternative Airplay #1 with “ can’t slow down .” As the band’s cultural footprint continues to grow, their music has become a fixture across lifestyle and sports, racking up 50+ syncs spanning everything from ESPN and MLB broadcasts to March Madness, and the Vans US Open. The band kicked off the year with “ leaving is easy ,”an emotionally resonant track reflecting their continued growth as songwriters, followed by “ no more regrets ,” an upbeat track built for connection and movement and most recently “ skinny dip ,” which captures fleeting, youthful connection with a subtle emotional edge. The momentum continued with a 2026 iHeart Music Awards nomination for Best New Alternative Artist . The band recently performed at BottleRock in May and are currently on tour with Young the Giant and Cold War Kids, with the run wrapping June 27 in Nashville. Onstage, almost monday have built a reputation for high-voltage performances and a kinetic, sun-soaked energy. The band has"
+      "description": "almost monday is the definition of a California state of mind. For the band, it all started in a San Diego surf shop, where three friends- Dawson Daugherty (vocals), Cole Clisby (guitar) and Luke Fabry (bass)-began shaping a sound that feels coastal without feeling cliché. Their early breakout “broken people” quietly snowballed into wider attention, earning a Sofi Tukker remix and setting the stage for a run of alternative radio momentum with the release of “ sun keeps on shining ” and culminating in a Billboard Alternative Airplay #1 with “ can’t slow down .” As the band’s cultural footprint continues to grow, their music has become a fixture across lifestyle and sports, racking up 50+ syncs spanning everything from ESPN and MLB broadcasts to March Madness, and the Vans US Open. The band kicked off the year with “ leaving is easy ,”an emotionally resonant track reflecting their continued growth as songwriters, followed by “ no more regrets ,” an upbeat track built for connection and movement and most recently “ skinny dip ,” which captures fleeting, youthful connection with a subtle emotional edge. The momentum continued with a 2026 iHeart Music Awards nomination for Best New Alternative Artist . The band recently performed at BottleRock in May and are currently on tour with Young the Giant and Cold War Kids, with the run wrapping June 27 in Nashville. Onstage, almost monday have built a reputation for high-voltage performances and a kinetic, sun-soaked energy. The band has",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -295,7 +257,8 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "Dance Flashback presents the 2000s Y2k Ball, this New Years Eve at the Crystal Ballroom! Come ring in 2027 with a two floor, massive dance party. Midnight countdown, champagne, drink specials, photo station, mirror ball and special surprises will help us celebrate the new year with a bang. There’ll be all your favorite music videos of the 2000s on the big screen upstairs and all your favorite bangers of the 2010s, on five screens in Lola’s down below. Dance the night away and countdown to 2027 with us at this epic bash!"
+      "description": "Dance Flashback presents the 2000s Y2k Ball, this New Years Eve at the Crystal Ballroom! Come ring in 2027 with a two floor, massive dance party. Midnight countdown, champagne, drink specials, photo station, mirror ball and special surprises will help us celebrate the new year with a bang. There’ll be all your favorite music videos of the 2000s on the big screen upstairs and all your favorite bangers of the 2010s, on five screens in Lola’s down below. Dance the night away and countdown to 2027 with us at this epic bash!",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -336,7 +299,8 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and a few THC products for those experimenting with ‘California sobriety.’ Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Board games Live music Camp Crush * 2-4pm Matt Mitchell Music Co. * 4-6pm"
+      "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and a few THC products for those experimenting with ‘California sobriety.’ Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Board games Live music Camp Crush * 2-4pm Matt Mitchell Music Co. * 4-6pm",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -379,7 +343,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Ninajirachi is raising the flag for a new generation of Australian artists on the international stage. From festival appearances at Coachella, Lollapalooza, Laneway, and Spilt Milk to sold-out headline shows on both sides of the Pacific, she has quickly become one of electronic music’s most electrifying new voices. With a sound and style “simultaneously garnering respect from the experimental underground and the mainstream” (Rolling Stone), Nina has been tapped by Nike, Sega, and even Ableton, who selected her to produce the official demo project for Ableton Live. Following the acclaim of 2024’s girl edm (disc 1), Ninajirachi entered 2025 with extraordinary momentum. Within the first six weeks of the year, she toured Australia with Porter Robinson, returned with Laneway Festival, and embarked on a sold-out US co-headline tour with PC Music’s umru. During this whirlwind period, she also released the anthemic ‘All I Am’, which soared to the top of triple j’s most-played list and marked her debut on the ARIA Singles Chart. A longtime’ fan-favourite from her live set, ‘All I Am’ offered the first glimpse of her debut album, I Love My Computer. Led by the singles ‘All I Am’, ‘iPod Touch’, ‘Fuck My Computer’, ‘Infohazard’, and ‘Delete’, I Love My Computer debuted at #1 on the ARIA Dance Albums Chart. Propelled by her fast-growing online community and a series of sold-out headline shows across Australia, New Zealand, and North America, the album became a cultural moment – earning an"
+      "description": "Ninajirachi is raising the flag for a new generation of Australian artists on the international stage. From festival appearances at Coachella, Lollapalooza, Laneway, and Spilt Milk to sold-out headline shows on both sides of the Pacific, she has quickly become one of electronic music’s most electrifying new voices. With a sound and style “simultaneously garnering respect from the experimental underground and the mainstream” (Rolling Stone), Nina has been tapped by Nike, Sega, and even Ableton, who selected her to produce the official demo project for Ableton Live. Following the acclaim of 2024’s girl edm (disc 1), Ninajirachi entered 2025 with extraordinary momentum. Within the first six weeks of the year, she toured Australia with Porter Robinson, returned with Laneway Festival, and embarked on a sold-out US co-headline tour with PC Music’s umru. During this whirlwind period, she also released the anthemic ‘All I Am’, which soared to the top of triple j’s most-played list and marked her debut on the ARIA Singles Chart. A longtime’ fan-favourite from her live set, ‘All I Am’ offered the first glimpse of her debut album, I Love My Computer. Led by the singles ‘All I Am’, ‘iPod Touch’, ‘Fuck My Computer’, ‘Infohazard’, and ‘Delete’, I Love My Computer debuted at #1 on the ARIA Dance Albums Chart. Propelled by her fast-growing online community and a series of sold-out headline shows across Australia, New Zealand, and North America, the album became a cultural moment – earning an",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -423,7 +388,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Friday, January 8th at Crystal Ballroom in Portland, OR"
+      "description": "Friday, January 8th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -466,7 +432,8 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "MEREDITH MARKS IS AN INTERNATIONAL DJ, ENTERTAINMENT MOGUL, AND ENTREPRENEUR, CELEBRATED FOR HER HIGH-ENERGY SETS THAT BLEND HOUSE, POP, AND UNEXPECTED, CROWD-IGNITING TWISTS. A CULTURAL FORCE THROUGH BRAVO TV’S THE REAL HOUSEWIVES OF SALT LAKE CITY, SHE BRINGS EFFORTLESS GLAMOUR, MODERN STYLE, AND A REFINED MUSICAL AESTHETIC TO EVERY PERFORMANCE. MEREDITH’S WORK SPANS CONCERT HALLS, LUXURY HOTELS, NIGHTLIFE DESTINATIONS, PRIVATE CELEBRATIONS, AND HIGH-IMPACT BRAND ACTIVATIONS, SOLIDIFYING HER STATUS AS A SOUGHT-AFTER PRESENCE FOR EXPERIENCE-DRIVEN EVENTS. A CHAMPION OF INCLUSIVITY, MEREDITH REGULARLY HEADLINES PRIDE-AFFILIATED EVENTS, CURATING SPACES THAT FEEL WELCOMING, CELEBRATORY, AND ELECTRIC. HER COMMITMENT TO COMMUNITY-COMBINED WITH HER DISTINCTIVE SOUND-HAS MADE HER A FAVORITE WITH DIVERSE AUDIENCES AROUND THE WORLD. RENOWNED FOR HER EDITORIAL EDGE AND IMPECCABLE TASTE, MEREDITH CREATES IMMERSIVE, HIGH-GLOSS MOMENTS THAT REFLECT HER ICONIC PERSONAL STYLE. AS SHE CONTINUES TO GROW HER GLOBAL DJ PORTFOLIO, MEREDITH DELIVERS A UNIQUELY POWERFUL FUSION OF STYLE, ENERGY, INCLUSIVITY, AND LUXURY-REDEFINING WHAT MODERN DJ CULTURE CAN BE."
+      "description": "MEREDITH MARKS IS AN INTERNATIONAL DJ, ENTERTAINMENT MOGUL, AND ENTREPRENEUR, CELEBRATED FOR HER HIGH-ENERGY SETS THAT BLEND HOUSE, POP, AND UNEXPECTED, CROWD-IGNITING TWISTS. A CULTURAL FORCE THROUGH BRAVO TV’S THE REAL HOUSEWIVES OF SALT LAKE CITY, SHE BRINGS EFFORTLESS GLAMOUR, MODERN STYLE, AND A REFINED MUSICAL AESTHETIC TO EVERY PERFORMANCE. MEREDITH’S WORK SPANS CONCERT HALLS, LUXURY HOTELS, NIGHTLIFE DESTINATIONS, PRIVATE CELEBRATIONS, AND HIGH-IMPACT BRAND ACTIVATIONS, SOLIDIFYING HER STATUS AS A SOUGHT-AFTER PRESENCE FOR EXPERIENCE-DRIVEN EVENTS. A CHAMPION OF INCLUSIVITY, MEREDITH REGULARLY HEADLINES PRIDE-AFFILIATED EVENTS, CURATING SPACES THAT FEEL WELCOMING, CELEBRATORY, AND ELECTRIC. HER COMMITMENT TO COMMUNITY-COMBINED WITH HER DISTINCTIVE SOUND-HAS MADE HER A FAVORITE WITH DIVERSE AUDIENCES AROUND THE WORLD. RENOWNED FOR HER EDITORIAL EDGE AND IMPECCABLE TASTE, MEREDITH CREATES IMMERSIVE, HIGH-GLOSS MOMENTS THAT REFLECT HER ICONIC PERSONAL STYLE. AS SHE CONTINUES TO GROW HER GLOBAL DJ PORTFOLIO, MEREDITH DELIVERS A UNIQUELY POWERFUL FUSION OF STYLE, ENERGY, INCLUSIVITY, AND LUXURY-REDEFINING WHAT MODERN DJ CULTURE CAN BE.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -499,7 +466,8 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "An uncanny tribute to beloved master singer/songwriter/performer, American pop icon Neil Diamond – Super Diamond has appeared on The Late Show with David Letterman, CNN, VH1, Fox News, and Comedy Central, and has been featured in publications such as Rolling Stone Magazine, The New York Times, and the San Francisco Chronicle For three decades, San Francisco’s Super Diamond has become one of the most popular live shows at major nightclubs, theaters, ballrooms, festivals, and public events throughout the United States. Super Diamond delivers a glittering, powerful show that performs Neil Diamond’s hits with a rock edge and unrestrained enthusiasm. It is pure entertainment-classic music combined with fun, energy, and passion! Neil Diamond (the man himself) has sung his songs on stage with Super Diamond at their shows. Don’t let anyone tell you Neil Diamond doesn’t “ROCK!” Website: http://www.superdiamond.com"
+      "description": "An uncanny tribute to beloved master singer/songwriter/performer, American pop icon Neil Diamond – Super Diamond has appeared on The Late Show with David Letterman, CNN, VH1, Fox News, and Comedy Central, and has been featured in publications such as Rolling Stone Magazine, The New York Times, and the San Francisco Chronicle For three decades, San Francisco’s Super Diamond has become one of the most popular live shows at major nightclubs, theaters, ballrooms, festivals, and public events throughout the United States. Super Diamond delivers a glittering, powerful show that performs Neil Diamond’s hits with a rock edge and unrestrained enthusiasm. It is pure entertainment-classic music combined with fun, energy, and passion! Neil Diamond (the man himself) has sung his songs on stage with Super Diamond at their shows. Don’t let anyone tell you Neil Diamond doesn’t “ROCK!” Website: http://www.superdiamond.com",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -542,7 +510,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "As Fruition releases its eighth studio album, Something More, via Bloodshot Records, the acclaimed Americana band is also announcing plans to step away from touring following the scheduled tour dates, which now extend through January 2027. More than 15 years together, building a grassroots audience with stacked vocal harmonies and collaborative, song-driven Americana, this is American roots music at its broadest and boldest – a melting pot of rock, soul, folk, and pop. Produced by Grammy winner Tucker Martine (The Decemberists. My Morning Jacket), “this album is the culmination of almost two decades of making music as Fruition,” explains Jay Cobb Anderson. Asked about the mission behind Something More, Kellen Asebroek shares: “We set out to show the world what we’ve learned along the way, both musically and personally, but perhaps more importantly, this album makes a point to be honest about the things we’ve had to UNLEARN. The truth of this album is found in kicking old habits, letting go of control, interrogating our motives, and approaching each session with fearless, open hearts.” Website: http://www.fruitionstringband.com/ Facebook: https://www.facebook.com/pg/fruitionpdx/"
+      "description": "As Fruition releases its eighth studio album, Something More, via Bloodshot Records, the acclaimed Americana band is also announcing plans to step away from touring following the scheduled tour dates, which now extend through January 2027. More than 15 years together, building a grassroots audience with stacked vocal harmonies and collaborative, song-driven Americana, this is American roots music at its broadest and boldest – a melting pot of rock, soul, folk, and pop. Produced by Grammy winner Tucker Martine (The Decemberists. My Morning Jacket), “this album is the culmination of almost two decades of making music as Fruition,” explains Jay Cobb Anderson. Asked about the mission behind Something More, Kellen Asebroek shares: “We set out to show the world what we’ve learned along the way, both musically and personally, but perhaps more importantly, this album makes a point to be honest about the things we’ve had to UNLEARN. The truth of this album is found in kicking old habits, letting go of control, interrogating our motives, and approaching each session with fearless, open hearts.” Website: http://www.fruitionstringband.com/ Facebook: https://www.facebook.com/pg/fruitionpdx/",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -572,18 +541,21 @@
       "support_artists": [],
       "multi_artist": true,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "Portland Folk Fest Presents"
+      ],
       "set_format": null,
       "date": "2027-01-29",
       "doors": "5:00 pm",
       "show_time": "6:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/e/1058813/pff-2027-portland-mcmenamins-crystal-ballroom-hotel-portlandor",
+      "ticket_link": "https://www.etix.com/ticket/c/01CE65AB4308AAC93E5AFBB66EBAFB08/portland-folk-fest-2027",
       "ticket_status": "on sale",
       "event_page": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "An annual celebration of folk and Americana music showcasing 30 local and national artists hosted by the historic Crystal Ballroom. More information on Portland’s Folk Festival’s website! Portland’s Folk Festival at Crystal Ballroom through the years Website: https://portlandsfolkfestival.com/"
+      "description": "An annual celebration of folk and Americana music showcasing 30 local and national artists hosted by the historic Crystal Ballroom. More information on Portland’s Folk Festival’s website! Portland’s Folk Festival at Crystal Ballroom through the years Website: https://portlandsfolkfestival.com/",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -618,13 +590,14 @@
       "date": "2027-01-30",
       "doors": "2:00 pm",
       "show_time": "3:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/e/1058813/pff-2027-portland-mcmenamins-crystal-ballroom-hotel-portlandor",
+      "ticket_link": "https://www.etix.com/ticket/c/01CE65AB4308AAC93E5AFBB66EBAFB08/portland-folk-fest-2027",
       "ticket_status": "on sale",
       "event_page": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/",
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "An annual celebration of folk and Americana music showcasing 30 local and national artists hosted by the historic Crystal Ballroom. More information on Portland’s Folk Festival’s website! Portland’s Folk Festival at Crystal Ballroom through the years Website: https://portlandsfolkfestival.com/"
+      "description": "An annual celebration of folk and Americana music showcasing 30 local and national artists hosted by the historic Crystal Ballroom. More information on Portland’s Folk Festival’s website! Portland’s Folk Festival at Crystal Ballroom through the years Website: https://portlandsfolkfestival.com/",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -666,7 +639,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Saturday, February 6th at Crystal Ballroom in Portland, OR"
+      "description": "Saturday, February 6th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -697,7 +671,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Friday, February 12th at Crystal Ballroom in Portland, OR"
+      "description": "Friday, February 12th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -728,7 +703,8 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "Cupids Ball is back! This Valentine’s Day weekend we are celebrating by throwing an enormous 2000’s party… UPSTAIRS in a decorated Crystal Ballroom! Come dance to a special set of 2000s bangers, with a few “lovers slow jams” on the hour, sprinkled in! So bring that special someone or come ready to meet a future valentine. Or just come dance & people watch what’s going to be the best Valentine’s party in Portland."
+      "description": "Cupids Ball is back! This Valentine’s Day weekend we are celebrating by throwing an enormous 2000’s party… UPSTAIRS in a decorated Crystal Ballroom! Come dance to a special set of 2000s bangers, with a few “lovers slow jams” on the hour, sprinkled in! So bring that special someone or come ready to meet a future valentine. Or just come dance & people watch what’s going to be the best Valentine’s party in Portland.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -769,7 +745,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Tuesday, February 16th at Crystal Ballroom in Portland, OR"
+      "description": "Tuesday, February 16th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -800,7 +777,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Trampled by Turtles are from Duluth, Minnesota, where frontman Dave Simonett initially formed the group as a side project in 2003. At the time, Simonett had lost most of his music gear, thanks to a group of enterprising car thieves who’d ransacked his vehicle while he played a show with his previous band. Left with nothing more than an acoustic guitar, he began piecing together a new band, this time taking inspiration from bluegrass, folk, and other genres that didn’t rely on amplification. Simonett hadn’t played any bluegrass music before, and he filled his lineup with other newcomers to the genre, including fiddler Ryan Young (who’d previously played drums in a speed metal act) and bassist Tim Saxhaug. Along with mandolinist Erik Berry and banjo player Dave Carroll, the group began carving out a fast, frenetic sound that owed as much to rock & roll as bluegrass. There crossover appeal has landed them on the #1 spot of Billboard’s Bluegrass Charts on every record they’ve released while playing marquee festivals like Coachella, ACL Fest, and Lollapalooza. Countless tours with diverse artists ranging Shakey Graves, Zach Bryan, Wilco, Caamp, Mt Joy, Willie Nelson, Avett Brothers, Lord Huron and many more have followed solidifying a loyal fanbase. Their last full length album Alpenglow was produced by Wilco’s Jeﬀ Tweedy. 2025 began with the band releasing a cover of Bon Iver’s “ From Emma ” with Caamp’s Taylor Meier (aka Sumbuck) on lead vocals. A few new collaborations are set"
+      "description": "Trampled by Turtles are from Duluth, Minnesota, where frontman Dave Simonett initially formed the group as a side project in 2003. At the time, Simonett had lost most of his music gear, thanks to a group of enterprising car thieves who’d ransacked his vehicle while he played a show with his previous band. Left with nothing more than an acoustic guitar, he began piecing together a new band, this time taking inspiration from bluegrass, folk, and other genres that didn’t rely on amplification. Simonett hadn’t played any bluegrass music before, and he filled his lineup with other newcomers to the genre, including fiddler Ryan Young (who’d previously played drums in a speed metal act) and bassist Tim Saxhaug. Along with mandolinist Erik Berry and banjo player Dave Carroll, the group began carving out a fast, frenetic sound that owed as much to rock & roll as bluegrass. There crossover appeal has landed them on the #1 spot of Billboard’s Bluegrass Charts on every record they’ve released while playing marquee festivals like Coachella, ACL Fest, and Lollapalooza. Countless tours with diverse artists ranging Shakey Graves, Zach Bryan, Wilco, Caamp, Mt Joy, Willie Nelson, Avett Brothers, Lord Huron and many more have followed solidifying a loyal fanbase. Their last full length album Alpenglow was produced by Wilco’s Jeﬀ Tweedy. 2025 began with the band releasing a cover of Bon Iver’s “ From Emma ” with Caamp’s Taylor Meier (aka Sumbuck) on lead vocals. A few new collaborations are set",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -831,7 +809,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Mike Gordon (bassist and co-founder of the seminal improvisational rock band Phish) returns to the road with a live show that’s filled with constant and wildly hypnotic movement animated by unexpected sounds that morph and expand and spin off into their own strange orbits, revealing entirely new dimensions of the kaleidoscopic musicianship he’s displayed as a bassist for the last four decades. Website: http://mike-gordon.com/"
+      "description": "Mike Gordon (bassist and co-founder of the seminal improvisational rock band Phish) returns to the road with a live show that’s filled with constant and wildly hypnotic movement animated by unexpected sounds that morph and expand and spin off into their own strange orbits, revealing entirely new dimensions of the kaleidoscopic musicianship he’s displayed as a bassist for the last four decades. Website: http://mike-gordon.com/",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -862,7 +841,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Sylvan Esso announce their first new album in four years, and their first to be released on their own, on their own record label. Arriving September 11th via Psychic Hotline, Ow ∞ is a trust fall into our dystopian present, past and future: arms wide open, embracing and absorbing the pain of cities under water or on fire, and piecing oneself back together as a tactile, scotch-taped collage of memories, ephemera, Y2K-era burned CDs and backseat makeouts. Produced by Sylvan Esso’s Amelia Meath and Nick Sanborn, Ow ∞ is also the longest the band has ever spent writing a record, yet it arrives with an intense immediacy that is messy, hellish and free, metabolizing a life of making music with people into making art that you just love. Website: http://www.sylvanesso.com/ Instagram: https://www.instagram.com/sylvanesso/?hl=en Facebook: https://www.facebook.com/SylvanEsso/?fref=ts YouTube: https://www.youtube.com/channel/UCb8sEm2FC4V0bM2p4Gg7oNA"
+      "description": "Sylvan Esso announce their first new album in four years, and their first to be released on their own, on their own record label. Arriving September 11th via Psychic Hotline, Ow ∞ is a trust fall into our dystopian present, past and future: arms wide open, embracing and absorbing the pain of cities under water or on fire, and piecing oneself back together as a tactile, scotch-taped collage of memories, ephemera, Y2K-era burned CDs and backseat makeouts. Produced by Sylvan Esso’s Amelia Meath and Nick Sanborn, Ow ∞ is also the longest the band has ever spent writing a record, yet it arrives with an intense immediacy that is messy, hellish and free, metabolizing a life of making music with people into making art that you just love. Website: http://www.sylvanesso.com/ Instagram: https://www.instagram.com/sylvanesso/?hl=en Facebook: https://www.facebook.com/SylvanEsso/?fref=ts YouTube: https://www.youtube.com/channel/UCb8sEm2FC4V0bM2p4Gg7oNA",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -893,7 +873,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Sylvan Esso announce their first new album in four years, and their first to be released on their own, on their own record label. Arriving September 11th via Psychic Hotline, Ow ∞ is a trust fall into our dystopian present, past and future: arms wide open, embracing and absorbing the pain of cities under water or on fire, and piecing oneself back together as a tactile, scotch-taped collage of memories, ephemera, Y2K-era burned CDs and backseat makeouts. Produced by Sylvan Esso’s Amelia Meath and Nick Sanborn, Ow ∞ is also the longest the band has ever spent writing a record, yet it arrives with an intense immediacy that is messy, hellish and free, metabolizing a life of making music with people into making art that you just love. Website: http://www.sylvanesso.com/ Instagram: https://www.instagram.com/sylvanesso/?hl=en Facebook: https://www.facebook.com/SylvanEsso/?fref=ts YouTube: https://www.youtube.com/channel/UCb8sEm2FC4V0bM2p4Gg7oNA"
+      "description": "Sylvan Esso announce their first new album in four years, and their first to be released on their own, on their own record label. Arriving September 11th via Psychic Hotline, Ow ∞ is a trust fall into our dystopian present, past and future: arms wide open, embracing and absorbing the pain of cities under water or on fire, and piecing oneself back together as a tactile, scotch-taped collage of memories, ephemera, Y2K-era burned CDs and backseat makeouts. Produced by Sylvan Esso’s Amelia Meath and Nick Sanborn, Ow ∞ is also the longest the band has ever spent writing a record, yet it arrives with an intense immediacy that is messy, hellish and free, metabolizing a life of making music with people into making art that you just love. Website: http://www.sylvanesso.com/ Instagram: https://www.instagram.com/sylvanesso/?hl=en Facebook: https://www.facebook.com/SylvanEsso/?fref=ts YouTube: https://www.youtube.com/channel/UCb8sEm2FC4V0bM2p4Gg7oNA",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -924,7 +905,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Thursday, February 25th at Crystal Ballroom in Portland, OR"
+      "description": "Thursday, February 25th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -955,26 +937,27 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Live music by the Crystal Quartet and the History Salon Trio English Country Dancing with caller Laura Hatch Sword fighting demonstration by Academia Duellatoria Magic show by the Historical Conjurer, Professor DR Schreiber McMenamins cordially invites you to our third annual History Ball at the Crystal Ballroom, with two floors of live entertainment: the Crystal Ballroom main stage & Lola’s Room! This grand affair celebrates the historical costumes of the world before 1920 , inspired by The Gilded Age , Bridgerton , Jane Austen, and more! Whether you love Renaissance styles, decadent Rococo, Regency elegance, Victorian glamour, or the Edwardian age, don your chosen fashion and dance the night away to classical ballroom music spanning centuries, performed by two live ensembles: the Crystal Quartet and the History Salon Trio. Over the course of this magical evening, you’ll get the chance to learn traditional English Country Dancing with dance caller Laura Hatch, watch a sword fighting demonstration from Academia Duellatoria, experience a historical magic show by Professor DR Schreiber, and fill out your keepsake dance card. There will also be free dancing, partner dancing, a photo station, food and drink specials, and time for simply enjoying the music and the historical ambience. Have questions? We have answers! Visit our History Ball FAQ page for more details. Please note: While we take delight in the beautiful fashions and styles from history, we embrace and celebrate today"
+      "description": "Live music by the Crystal Quartet and the History Salon Trio English Country Dancing with caller Laura Hatch Sword fighting demonstration by Academia Duellatoria Magic show by the Historical Conjurer, Professor DR Schreiber McMenamins cordially invites you to our third annual History Ball at the Crystal Ballroom, with two floors of live entertainment: the Crystal Ballroom main stage & Lola’s Room! This grand affair celebrates the historical costumes of the world before 1920 , inspired by The Gilded Age , Bridgerton , Jane Austen, and more! Whether you love Renaissance styles, decadent Rococo, Regency elegance, Victorian glamour, or the Edwardian age, don your chosen fashion and dance the night away to classical ballroom music spanning centuries, performed by two live ensembles: the Crystal Quartet and the History Salon Trio. Over the course of this magical evening, you’ll get the chance to learn traditional English Country Dancing with dance caller Laura Hatch, watch a sword fighting demonstration from Academia Duellatoria, experience a historical magic show by Professor DR Schreiber, and fill out your keepsake dance card. There will also be free dancing, partner dancing, a photo station, food and drink specials, and time for simply enjoying the music and the historical ambience. Have questions? We have answers! Visit our History Ball FAQ page for more details. Please note: While we take delight in the beautiful fashions and styles from history, we embrace and celebrate today",
+      "artist_bio": null
     },
     {
       "event_type": "music",
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Stomptown",
-          "apple_music": "https://music.apple.com/us/artist/stomptown-revival/563263845",
-          "spotify": "https://open.spotify.com/artist/47dV2hVmB2LS0HCR8o5UeH",
-          "confidence": 0.95,
-          "matched": "Stomptown Revival",
-          "apple_label": null,
-          "spotify_label": null,
+          "name": "Line 'em Up",
+          "apple_music": "https://music.apple.com/us/artist/lineem-up/1409806806",
+          "spotify": "https://open.spotify.com/artist/6w0USyoHcmWTJghYy1miwI",
+          "confidence": 0.9,
+          "matched": "Line'em Up",
+          "apple_label": "close match: Line'em Up",
+          "spotify_label": "close match: Line Em Up",
           "spotify_source": "api"
         }
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": null,
+      "show_title": "Queer Line Dancing",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-27",
@@ -982,11 +965,12 @@
       "show_time": "7:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/76776413/line-em-up-queer-line-dancing-portland-mcmenamins-crystal-ballroom",
       "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/280683-stomptown/",
+      "event_page": "https://www.crystalballroompdx.com/events/280683-line-em-up-queer-line-dancing/",
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Join Stomptown, Portland’s LGBTQ+ Country Western dance hub, for an exhilarating night of non-stop line dancing. Multiple lessons throughout the night! All dance levels are welcome. Website: https://www.stomptown.org/"
+      "description": "Join Stomptown, Portland’s LGBTQ+ Country Western dance hub, for an exhilarating night of non-stop line dancing. Multiple lessons throughout the night! All dance levels are welcome. Website: https://www.stomptown.org/",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1017,7 +1001,8 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "Thursday, March 4th at Crystal Ballroom in Portland, OR"
+      "description": "Thursday, March 4th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1048,7 +1033,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Friday, March 5th at Crystal Ballroom in Portland, OR"
+      "description": "Friday, March 5th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1089,7 +1075,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Wednesday, March 10th at Crystal Ballroom in Portland, OR"
+      "description": "Wednesday, March 10th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1130,7 +1117,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Sunday, March 14th at Crystal Ballroom in Portland, OR"
+      "description": "Sunday, March 14th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1161,7 +1149,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "The world is ending, and NOGA EREZ has a few suggestions.Keep the deliveries coming. Reach for Prozac or chocolate. Find reassurance ina fortune cookie. On ‘People, I hope you know the world is ending.,’ the firstsingle from her fourth album, DUCK SEASON , she serves up familiarescape routes with a reassuring smile and a melody you can already hear a crowdsinging back to her. Shopping, chemical comforts, compulsory optimism:everything we reach for to make reality easier to ignore is available here. Andthe song keeps smiling as the picture gets darker, capturing the spirit of arecord where pleasure and unease share a beat, jokes land dangerously close tohome, and even the most swaggering voice can crack. With the ingenious hooks, mischievousproduction and irresistible rhythms that have become the signature of Erez andher longtime creative and life partner, songwriter and producer Ori Rousso, DUCK SEASON may be theirmost accessible album yet. But it’s also the most personal and confrontational,balancing sharp social commentary with moments of vulnerability and compassion.Where 2024’s THEVANDALIST embraced darker experimentation and the happy accidentsof the studio, DUCKSEASON takes on a more cinematic quality, with each song creatingits own vivid, sometimes unsettling world. Since Off The Radar , Erez’s2017 debut, her exhilarating, genre-transgressive approach has won her a longlist of high-profile fans, among them Missy Elliott, who appeared on 2022’s “Nails,”Billie Eilish, wh"
+      "description": "The world is ending, and NOGA EREZ has a few suggestions.Keep the deliveries coming. Reach for Prozac or chocolate. Find reassurance ina fortune cookie. On ‘People, I hope you know the world is ending.,’ the firstsingle from her fourth album, DUCK SEASON , she serves up familiarescape routes with a reassuring smile and a melody you can already hear a crowdsinging back to her. Shopping, chemical comforts, compulsory optimism:everything we reach for to make reality easier to ignore is available here. Andthe song keeps smiling as the picture gets darker, capturing the spirit of arecord where pleasure and unease share a beat, jokes land dangerously close tohome, and even the most swaggering voice can crack. With the ingenious hooks, mischievousproduction and irresistible rhythms that have become the signature of Erez andher longtime creative and life partner, songwriter and producer Ori Rousso, DUCK SEASON may be theirmost accessible album yet. But it’s also the most personal and confrontational,balancing sharp social commentary with moments of vulnerability and compassion.Where 2024’s THEVANDALIST embraced darker experimentation and the happy accidentsof the studio, DUCKSEASON takes on a more cinematic quality, with each song creatingits own vivid, sometimes unsettling world. Since Off The Radar , Erez’s2017 debut, her exhilarating, genre-transgressive approach has won her a longlist of high-profile fans, among them Missy Elliott, who appeared on 2022’s “Nails,”Billie Eilish, wh",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1202,7 +1191,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "With her new album Trespasser, Grace Potter introduces a beautifully unruly cast of characters who step into forbidden spaces with absolute abandon. As the spiritual sequel to 2023’s Mother Road, the four-time Grammy nominee’s seventh studio LP continues the kaleidoscopic storyline drawn from bi-coasal life between Topanga Canyon, CA and the her family farm in her native Vermont (a road-trip journey she’s made eight times in the last five years, usually on her own). But while Mother Road was born from a desperate need for solace in the midst of emotional freefall, Trespasser reveals an artist firmly anchored in her singular vision. The latest chapter in a career marked by endless transformation and elite recognition-including sharing stages with rock & roll icons like the Rolling Stones & Robert Plant and earning praise from legends like Bob Dylan and Bonnie Raitt-Trespasser ultimately lights the way toward a more unbound and expansive means of moving through the world. “I believe we need to challenge the way we’ve been told to navigate our lives, because so many of the boundaries we’ve set up aren’t working; we’re not living authentically,” says Potter. “I respect boundaries when they’re clear and meaningful, but when they feel arbitrary or put in place without question, I think we need to push against them. So many of those fences exist in our own minds-but when you step beyond them, it completely shifts your perspective. It can open everything up, like suddenly seeing the"
+      "description": "With her new album Trespasser, Grace Potter introduces a beautifully unruly cast of characters who step into forbidden spaces with absolute abandon. As the spiritual sequel to 2023’s Mother Road, the four-time Grammy nominee’s seventh studio LP continues the kaleidoscopic storyline drawn from bi-coasal life between Topanga Canyon, CA and the her family farm in her native Vermont (a road-trip journey she’s made eight times in the last five years, usually on her own). But while Mother Road was born from a desperate need for solace in the midst of emotional freefall, Trespasser reveals an artist firmly anchored in her singular vision. The latest chapter in a career marked by endless transformation and elite recognition-including sharing stages with rock & roll icons like the Rolling Stones & Robert Plant and earning praise from legends like Bob Dylan and Bonnie Raitt-Trespasser ultimately lights the way toward a more unbound and expansive means of moving through the world. “I believe we need to challenge the way we’ve been told to navigate our lives, because so many of the boundaries we’ve set up aren’t working; we’re not living authentically,” says Potter. “I respect boundaries when they’re clear and meaningful, but when they feel arbitrary or put in place without question, I think we need to push against them. So many of those fences exist in our own minds-but when you step beyond them, it completely shifts your perspective. It can open everything up, like suddenly seeing the",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1233,7 +1223,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "The Mary Wallopers have released a new track from their forthcoming third album Paddywhackery (due for release 18th September 2026), and announced their next headline tour of the US and Canada. Kit Kat Club rides in on the back of a primal guitar riff – think heavy rockabilly music built in Ireland specifically for the 21st century gig goer – and proceeds to tell the tale of a drinking mission that “sent them down to Hell”. That domain is a place full of “demons drinking pints of stout”, and somewhere the writer can proudly declare their own status as a socialist. Actually, it sounds more like Heaven from here. Kit Kat Club – like all of Paddywhackery – was produced by James Skelly (The Coral) at Kempston Street Studios in Liverpool. It follows the recently released tracks Crowns Of England – described as “sure to have Nigel Farage spitting his bitter out” by The Guardian – and the band’s pure and simple anti-gentry anthem Landlord’s Demise . Following summer festival performances across Europe, including second headliner on the main stage at Ireland’s huge All Together Now last weekend, and at Crystal Palace in London with Kneecap recently, The Mary Wallopers will play a huge series of dates in the autumn, including arena shows in the UK and Ireland, before heading to the US and Canada early next year."
+      "description": "The Mary Wallopers have released a new track from their forthcoming third album Paddywhackery (due for release 18th September 2026), and announced their next headline tour of the US and Canada. Kit Kat Club rides in on the back of a primal guitar riff – think heavy rockabilly music built in Ireland specifically for the 21st century gig goer – and proceeds to tell the tale of a drinking mission that “sent them down to Hell”. That domain is a place full of “demons drinking pints of stout”, and somewhere the writer can proudly declare their own status as a socialist. Actually, it sounds more like Heaven from here. Kit Kat Club – like all of Paddywhackery – was produced by James Skelly (The Coral) at Kempston Street Studios in Liverpool. It follows the recently released tracks Crowns Of England – described as “sure to have Nigel Farage spitting his bitter out” by The Guardian – and the band’s pure and simple anti-gentry anthem Landlord’s Demise . Following summer festival performances across Europe, including second headliner on the main stage at Ireland’s huge All Together Now last weekend, and at Crystal Palace in London with Kneecap recently, The Mary Wallopers will play a huge series of dates in the autumn, including arena shows in the UK and Ireland, before heading to the US and Canada early next year.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1264,7 +1255,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Thursday, April 1st at Crystal Ballroom in Portland, OR"
+      "description": "Thursday, April 1st at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1295,7 +1287,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Friday, April 2nd at Crystal Ballroom in Portland, OR"
+      "description": "Friday, April 2nd at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1336,7 +1329,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "When Lambrini Girls roared out of the traps at the start of the decade, cultivating a no-nonsense message of rightful anger purpose-built to galvanise the Left and piss off the Right, Phoebe Lunny and Selin Macieira-Boşgelmez announced themselves as the band that some people (internet trolls, transphobes, most -ists) might not have wanted but we all needed. With 2025 debut album ‘Who Let The Dogs Out’, the Brighton-formed duo watched their music grow bigger and travel further than they could have imagined: to a UK Top 20 album chart placing, magazine covers from Kerrang! to NME, and sold out tours across the globe. Fighting the good fight with guts, wit and an unmissably carnage-filled live show, it felt like Lambrini Girls had reached a climax – infuriating all the right people, and watching their crowds swell in tandem – at exactly the right time for a world gone mad. And then, the world got even worse. Enter ‘No Refunds’: a darker, even more direct and radical record for a moment in history where little else would make sense. Its contents reads like a litany of modern horrors: genocide, fascism, the rise of AI and the descent into the grubby basement of the ‘manosphere’. That all of these separately terrifying ideas are happening concurrently, in the small window of time since Lambrini Girls’ debut not-two years ago, speaks to how necessary its writing became for the pair. The album arrives as a leap forward for the band – both in the confidence and maturity of their lyric"
+      "description": "When Lambrini Girls roared out of the traps at the start of the decade, cultivating a no-nonsense message of rightful anger purpose-built to galvanise the Left and piss off the Right, Phoebe Lunny and Selin Macieira-Boşgelmez announced themselves as the band that some people (internet trolls, transphobes, most -ists) might not have wanted but we all needed. With 2025 debut album ‘Who Let The Dogs Out’, the Brighton-formed duo watched their music grow bigger and travel further than they could have imagined: to a UK Top 20 album chart placing, magazine covers from Kerrang! to NME, and sold out tours across the globe. Fighting the good fight with guts, wit and an unmissably carnage-filled live show, it felt like Lambrini Girls had reached a climax – infuriating all the right people, and watching their crowds swell in tandem – at exactly the right time for a world gone mad. And then, the world got even worse. Enter ‘No Refunds’: a darker, even more direct and radical record for a moment in history where little else would make sense. Its contents reads like a litany of modern horrors: genocide, fascism, the rise of AI and the descent into the grubby basement of the ‘manosphere’. That all of these separately terrifying ideas are happening concurrently, in the small window of time since Lambrini Girls’ debut not-two years ago, speaks to how necessary its writing became for the pair. The album arrives as a leap forward for the band – both in the confidence and maturity of their lyric",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1367,7 +1361,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Calling all vinyl lovers, music fans, collectors, and crate diggers! Get ready for a day celebrating everything music at the Portland Record Show! Explore thousands of records spanning every genre and generation, from classic rock, jazz, soul, funk, hip-hop, punk, and metal to rare finds, vintage gems, and modern releases. Whether you’re hunting for that long-lost record, adding to your collection, or just discovering the magic of vinyl, there’s something for everyone. Shop incredible selections from local and regional record dealers, dig through crates, connect with fellow collectors, and discover your next favorite album. And we’re making a party out of it! Enjoy live DJ sets spinning great tunes throughout the event while grabbing a drink from the bar. Good music, cold drinks, great records, and even better company. Whether you’re a lifelong collector, a casual listener, or just looking for a fun day out, come experience Portland’s vibrant music community. Vinyl, DJs, drinks, and good vibes. What more could you ask for? Bring your friends, bring your love for music, and we’ll see you at the Portland Record Show!"
+      "description": "Calling all vinyl lovers, music fans, collectors, and crate diggers! Get ready for a day celebrating everything music at the Portland Record Show! Explore thousands of records spanning every genre and generation, from classic rock, jazz, soul, funk, hip-hop, punk, and metal to rare finds, vintage gems, and modern releases. Whether you’re hunting for that long-lost record, adding to your collection, or just discovering the magic of vinyl, there’s something for everyone. Shop incredible selections from local and regional record dealers, dig through crates, connect with fellow collectors, and discover your next favorite album. And we’re making a party out of it! Enjoy live DJ sets spinning great tunes throughout the event while grabbing a drink from the bar. Good music, cold drinks, great records, and even better company. Whether you’re a lifelong collector, a casual listener, or just looking for a fun day out, come experience Portland’s vibrant music community. Vinyl, DJs, drinks, and good vibes. What more could you ask for? Bring your friends, bring your love for music, and we’ll see you at the Portland Record Show!",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1398,7 +1393,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Sunday, April 18th at Crystal Ballroom in Portland, OR"
+      "description": "Sunday, April 18th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1429,7 +1425,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Tuesday, April 20th at Crystal Ballroom in Portland, OR"
+      "description": "Tuesday, April 20th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1470,7 +1467,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Tuesday, April 27th at Crystal Ballroom in Portland, OR"
+      "description": "Tuesday, April 27th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1501,7 +1499,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Ricky Montgomery has partnered with PLUS1 so that $1 from every ticket sold goes to KIND and their work ensuring every child has access to protection, justice, and opportunities to thrive. Music always lures Ricky Montgomery back. He blames the internet. First a devotee of the Vine underground, and now-nearly a decade and several jobs later-an unexpected hitmaker, the Los Angeles native has spent the last few years trying to reconcile with his artist self. He recently surpassed 1 billion global streams thanks to Platinum indie-pop hits “Mr. Loverman” and “Line Without a Hook.” But those songs, written when he was a teen, have come to feel like they were by a whole other person-at least to Ricky. In 2023, we got to meet Rick , a sophomore set that arrived seven years later, rich with electro-laced, emo-tinged alt-pop that spins stories about life in all its messy and mundane glory. Ricky’s journey fits the bill: a childhood in L.A. interrupted by divorce, an adolescence playing in the basement bands of suburban Missouri, a viral explosion on a soon-to-implode platform, and a brief music career back on the West Coast that sent his songs up the Rock and Alternative charts. That was in 2014, before ife intervened and he quit music for good… until the world discovered his sunny, sardonic songs. Now, with millions of social followers and a string of sold-out tours under his belt, Ricky sets out to document “my long, awkward path toward remembering myself as an artist,” he says. “It"
+      "description": "Ricky Montgomery has partnered with PLUS1 so that $1 from every ticket sold goes to KIND and their work ensuring every child has access to protection, justice, and opportunities to thrive. Music always lures Ricky Montgomery back. He blames the internet. First a devotee of the Vine underground, and now-nearly a decade and several jobs later-an unexpected hitmaker, the Los Angeles native has spent the last few years trying to reconcile with his artist self. He recently surpassed 1 billion global streams thanks to Platinum indie-pop hits “Mr. Loverman” and “Line Without a Hook.” But those songs, written when he was a teen, have come to feel like they were by a whole other person-at least to Ricky. In 2023, we got to meet Rick , a sophomore set that arrived seven years later, rich with electro-laced, emo-tinged alt-pop that spins stories about life in all its messy and mundane glory. Ricky’s journey fits the bill: a childhood in L.A. interrupted by divorce, an adolescence playing in the basement bands of suburban Missouri, a viral explosion on a soon-to-implode platform, and a brief music career back on the West Coast that sent his songs up the Rock and Alternative charts. That was in 2014, before ife intervened and he quit music for good… until the world discovered his sunny, sardonic songs. Now, with millions of social followers and a string of sold-out tours under his belt, Ricky sets out to document “my long, awkward path toward remembering myself as an artist,” he says. “It",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1542,7 +1541,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Marwan Abdelhamid, known professionally as Saint Levant, was born in Jerusalem during the second Intifada to a French-Algerian mother and a Serbian-Palestinian father. He spent seven defining years growing up in Gaza, an experience that would later inspire his debut EP, From Gaza, With Love. Drawing inspiration from his origins with influences that combine traditional Arabic music, R&B and hip-hop, Saint Levant embraces the plurality of his own cultural heritage, the Arab community worldwide and the Palestinian struggle abroad. His songs – written in Arabic, English and French – have captivated a global audience with their international appeal. This foundation culminated in DEIRA, his debut album – a project that laid the emotional and sonic groundwork for Saint Levant’s wider artistic world. Released on Valentine’s Day, Love Letters / رسائل حب marked a turning point in Saint Levant’s artistic evolution. The project explores different facets of his world – triumphant, reflective, hopeful and heartfelt – through an A-side rooted in Arab and North African musical traditions and a B-side inspired by Western ’80s funk and contemporary pop. Following its success, Saint Levant expanded the project with Love Letters / رسائل حب (Deluxe), featuring collaborations with Fares Sokar, NORDO and Babylone, further cementing his position as an artist whose work moves easily between cultures, geographies and genres. The AFANDI album marks a new chapter rooted in timeless elegance. Inspired by"
+      "description": "Marwan Abdelhamid, known professionally as Saint Levant, was born in Jerusalem during the second Intifada to a French-Algerian mother and a Serbian-Palestinian father. He spent seven defining years growing up in Gaza, an experience that would later inspire his debut EP, From Gaza, With Love. Drawing inspiration from his origins with influences that combine traditional Arabic music, R&B and hip-hop, Saint Levant embraces the plurality of his own cultural heritage, the Arab community worldwide and the Palestinian struggle abroad. His songs – written in Arabic, English and French – have captivated a global audience with their international appeal. This foundation culminated in DEIRA, his debut album – a project that laid the emotional and sonic groundwork for Saint Levant’s wider artistic world. Released on Valentine’s Day, Love Letters / رسائل حب marked a turning point in Saint Levant’s artistic evolution. The project explores different facets of his world – triumphant, reflective, hopeful and heartfelt – through an A-side rooted in Arab and North African musical traditions and a B-side inspired by Western ’80s funk and contemporary pop. Following its success, Saint Levant expanded the project with Love Letters / رسائل حب (Deluxe), featuring collaborations with Fares Sokar, NORDO and Babylone, further cementing his position as an artist whose work moves easily between cultures, geographies and genres. The AFANDI album marks a new chapter rooted in timeless elegance. Inspired by",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1583,7 +1583,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Wednesday, May 12th at Crystal Ballroom in Portland, OR"
+      "description": "Wednesday, May 12th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1614,7 +1615,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "The latest album from three-time Grammy winner Tori Kelly, God Must Really Love Me captures her in a moment of near-magical harmony between inner life and artistic impulse. Within two months of giving birth to her first child, the Southern California-bred singer/songwriter found herself gripped by a rush of inspiration that reshaped her creative instincts in real time, stripping away any tendency to overthink. As a flood of new songs spilled out with an urgency she’d never experienced, Tori locked into the songwriting process with full-hearted conviction, frequently recording voice memos while nursing her son. The sixth studio LP from a generational vocal talent, God Must Really Love Me ultimately offers a wildly joyful and richly textured meditation on love, identity, and the quiet work of protecting your peace amid the constant noise of the outside world. “Before the baby was born I’d tried to work on as many songs as possible, because I thought maybe I wouldn’t want to write once I was in mom mode,” reveals Tori, whose son, Zayden, arrived in November 2025. “But then everything just hit me at once, which I think had to do with feeling so overwhelmed with love in this new chapter of my life. Right away I knew what I needed to say and exactly how I wanted it to sound, and by January the whole record was done.” The follow-up to 2024’s TORI. , God Must Really Love Me marks her most intimate work yet in a critically celebrated catalog that began with 2015’s Unbreakable Smile (a"
+      "description": "The latest album from three-time Grammy winner Tori Kelly, God Must Really Love Me captures her in a moment of near-magical harmony between inner life and artistic impulse. Within two months of giving birth to her first child, the Southern California-bred singer/songwriter found herself gripped by a rush of inspiration that reshaped her creative instincts in real time, stripping away any tendency to overthink. As a flood of new songs spilled out with an urgency she’d never experienced, Tori locked into the songwriting process with full-hearted conviction, frequently recording voice memos while nursing her son. The sixth studio LP from a generational vocal talent, God Must Really Love Me ultimately offers a wildly joyful and richly textured meditation on love, identity, and the quiet work of protecting your peace amid the constant noise of the outside world. “Before the baby was born I’d tried to work on as many songs as possible, because I thought maybe I wouldn’t want to write once I was in mom mode,” reveals Tori, whose son, Zayden, arrived in November 2025. “But then everything just hit me at once, which I think had to do with feeling so overwhelmed with love in this new chapter of my life. Right away I knew what I needed to say and exactly how I wanted it to sound, and by January the whole record was done.” The follow-up to 2024’s TORI. , God Must Really Love Me marks her most intimate work yet in a critically celebrated catalog that began with 2015’s Unbreakable Smile (a",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1645,7 +1647,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Fresh off sold-out stadium run in México City and landmark festival appearances, acclaimed Mexican rock band Enjambre has officially announced their 2027 U.S. Tour, kicking off on April 30th, 2027, in Atlanta, GA. Ahead of the tour rollout, the band will perform in Boston on October 29th at Symphony Hall headlining the Boston Pops’ third annual Day of the Dead (Día de Muertos) concert, marking their debut appearance at the landmark event. The newly announced U.S. headlining tour spans 21 major dates across the U.S. & Canada, kicking-off on April 30th in Atlanta, GA at Masquerade with a final tour stop on June 1st in Austin, TX. The nationwide trek carries the momentum of the band’s massive Daños Luz tour in México, a landmark run highlighted by a historic, two-night sold-out shows at Mexico City’s Estadio GNP Seguros alongside tour stops across Tabasco, Durango, Monterrey, and Torreón. Following their Boston Pops performance in the U.S., Enjambre will return to Mexico for a massive presentation at the historic Zócalo in Mexico City on November 8th, headlining Vitae Fest 2026. The festival brings together a genre-spanning lineup alongside Banda Los Recoditos, Mau y Ricky, and Alexander Acha to amplify messages of unity, peace, and community. Tras una serie de conciertos con localidades agotadas en estadios de la Ciudad de México y participar en festivals emblemáticos, la aclamada banda mexicana de rock Enjambre anunció oficialmente su gira 2027 por Estados Unidos, que arrancar"
+      "description": "Fresh off sold-out stadium run in México City and landmark festival appearances, acclaimed Mexican rock band Enjambre has officially announced their 2027 U.S. Tour, kicking off on April 30th, 2027, in Atlanta, GA. Ahead of the tour rollout, the band will perform in Boston on October 29th at Symphony Hall headlining the Boston Pops’ third annual Day of the Dead (Día de Muertos) concert, marking their debut appearance at the landmark event. The newly announced U.S. headlining tour spans 21 major dates across the U.S. & Canada, kicking-off on April 30th in Atlanta, GA at Masquerade with a final tour stop on June 1st in Austin, TX. The nationwide trek carries the momentum of the band’s massive Daños Luz tour in México, a landmark run highlighted by a historic, two-night sold-out shows at Mexico City’s Estadio GNP Seguros alongside tour stops across Tabasco, Durango, Monterrey, and Torreón. Following their Boston Pops performance in the U.S., Enjambre will return to Mexico for a massive presentation at the historic Zócalo in Mexico City on November 8th, headlining Vitae Fest 2026. The festival brings together a genre-spanning lineup alongside Banda Los Recoditos, Mau y Ricky, and Alexander Acha to amplify messages of unity, peace, and community. Tras una serie de conciertos con localidades agotadas en estadios de la Ciudad de México y participar en festivals emblemáticos, la aclamada banda mexicana de rock Enjambre anunció oficialmente su gira 2027 por Estados Unidos, que arrancar",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1676,7 +1679,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Tuesday, May 18th at Crystal Ballroom in Portland, OR"
+      "description": "Tuesday, May 18th at Crystal Ballroom in Portland, OR",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1707,7 +1711,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Instagram: https://www.instagram.com/hauteandfreddy/ Facebook: https://www.facebook.com/p/Haute-Freddy-61575042550975/ TikTok: https://www.tiktok.com/@hauteandfreddy YouTube: https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw Spotify: https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR?si=AubLTey5R1GtdzGmG4fybQ"
+      "description": "Instagram: https://www.instagram.com/hauteandfreddy/ Facebook: https://www.facebook.com/p/Haute-Freddy-61575042550975/ TikTok: https://www.tiktok.com/@hauteandfreddy YouTube: https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw Spotify: https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR?si=AubLTey5R1GtdzGmG4fybQ",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1738,7 +1743,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Instagram: https://www.instagram.com/hauteandfreddy/ Facebook: https://www.facebook.com/p/Haute-Freddy-61575042550975/ TikTok: https://www.tiktok.com/@hauteandfreddy YouTube: https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw Spotify: https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR?si=AubLTey5R1GtdzGmG4fybQ"
+      "description": "Instagram: https://www.instagram.com/hauteandfreddy/ Facebook: https://www.facebook.com/p/Haute-Freddy-61575042550975/ TikTok: https://www.tiktok.com/@hauteandfreddy YouTube: https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw Spotify: https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR?si=AubLTey5R1GtdzGmG4fybQ",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1769,7 +1775,8 @@
       "room": null,
       "age_rating": "16+",
       "note": null,
-      "description": "THREE NIGHTS WITH THEY MIGHT BE GIANTS The Bigger Show Tour. Only 2026 area appearances! Ages 16+ 3 very different shows. 3 “Evening with” performances. 8-piece band. 3 horns. 2 sets. 0 openers. Starts early. Gets loud. Renowned for their infamous live shows, They Might Be Giants has now expanded to an eight-piece band, including a three-piece horn section. Audiences can expect a spontaneous, sprawling, and utterly enthralling musical event unlike any other. Yes, TMBG is in top form and back on the road with a show that is truly ever-evolving. The first set of each night spotlights a different album, while the second set will draw from every era of their career – from the earliest days of Dial-A-Song and the platinum album Flood to their brand new 2026 releases. With all the favorites, remarkable deep cuts, and dazzling musical improvisations, each performance is a distinct celebration of the band’s singular songbook. These shows, along with their stand-alone EP, Eyeball, and all-new album The World Is to Dig, are all testament to the fact that this band will not slow down. A limited number of multi-night ticket packages are available for purchase – that means reduced ticketing fees!"
+      "description": "THREE NIGHTS WITH THEY MIGHT BE GIANTS The Bigger Show Tour. Only 2026 area appearances! Ages 16+ 3 very different shows. 3 “Evening with” performances. 8-piece band. 3 horns. 2 sets. 0 openers. Starts early. Gets loud. Renowned for their infamous live shows, They Might Be Giants has now expanded to an eight-piece band, including a three-piece horn section. Audiences can expect a spontaneous, sprawling, and utterly enthralling musical event unlike any other. Yes, TMBG is in top form and back on the road with a show that is truly ever-evolving. The first set of each night spotlights a different album, while the second set will draw from every era of their career – from the earliest days of Dial-A-Song and the platinum album Flood to their brand new 2026 releases. With all the favorites, remarkable deep cuts, and dazzling musical improvisations, each performance is a distinct celebration of the band’s singular songbook. These shows, along with their stand-alone EP, Eyeball, and all-new album The World Is to Dig, are all testament to the fact that this band will not slow down. A limited number of multi-night ticket packages are available for purchase – that means reduced ticketing fees!",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1800,7 +1807,8 @@
       "room": null,
       "age_rating": "16+",
       "note": null,
-      "description": "THREE NIGHTS WITH THEY MIGHT BE GIANTS The Bigger Show Tour. Only 2026 area appearances! Ages 16+ 3 very different shows. 3 “Evening with” performances. 8-piece band. 3 horns. 2 sets. 0 openers. Starts early. Gets loud. Renowned for their infamous live shows, They Might Be Giants has now expanded to an eight-piece band, including a three-piece horn section. Audiences can expect a spontaneous, sprawling, and utterly enthralling musical event unlike any other. Yes, TMBG is in top form and back on the road with a show that is truly ever-evolving. The first set of each night spotlights a different album, while the second set will draw from every era of their career – from the earliest days of Dial-A-Song and the platinum album Flood to their brand new 2026 releases. With all the favorites, remarkable deep cuts, and dazzling musical improvisations, each performance is a distinct celebration of the band’s singular songbook. These shows, along with their stand-alone EP, Eyeball, and all-new album The World Is to Dig, are all testament to the fact that this band will not slow down. A limited number of multi-night ticket packages are available for purchase – that means reduced ticketing fees!"
+      "description": "THREE NIGHTS WITH THEY MIGHT BE GIANTS The Bigger Show Tour. Only 2026 area appearances! Ages 16+ 3 very different shows. 3 “Evening with” performances. 8-piece band. 3 horns. 2 sets. 0 openers. Starts early. Gets loud. Renowned for their infamous live shows, They Might Be Giants has now expanded to an eight-piece band, including a three-piece horn section. Audiences can expect a spontaneous, sprawling, and utterly enthralling musical event unlike any other. Yes, TMBG is in top form and back on the road with a show that is truly ever-evolving. The first set of each night spotlights a different album, while the second set will draw from every era of their career – from the earliest days of Dial-A-Song and the platinum album Flood to their brand new 2026 releases. With all the favorites, remarkable deep cuts, and dazzling musical improvisations, each performance is a distinct celebration of the band’s singular songbook. These shows, along with their stand-alone EP, Eyeball, and all-new album The World Is to Dig, are all testament to the fact that this band will not slow down. A limited number of multi-night ticket packages are available for purchase – that means reduced ticketing fees!",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1831,7 +1839,8 @@
       "room": null,
       "age_rating": "16+",
       "note": null,
-      "description": "THREE NIGHTS WITH THEY MIGHT BE GIANTS The Bigger Show Tour. Only 2026 area appearances! Ages 16+ 3 very different shows. 3 “Evening with” performances. 8-piece band. 3 horns. 2 sets. 0 openers. Starts early. Gets loud. Renowned for their infamous live shows, They Might Be Giants has now expanded to an eight-piece band, including a three-piece horn section. Audiences can expect a spontaneous, sprawling, and utterly enthralling musical event unlike any other. Yes, TMBG is in top form and back on the road with a show that is truly ever-evolving. The first set of each night spotlights a different album, while the second set will draw from every era of their career – from the earliest days of Dial-A-Song and the platinum album Flood to their brand new 2026 releases. With all the favorites, remarkable deep cuts, and dazzling musical improvisations, each performance is a distinct celebration of the band’s singular songbook. These shows, along with their stand-alone EP, Eyeball, and all-new album The World Is to Dig, are all testament to the fact that this band will not slow down. A limited number of multi-night ticket packages are available for purchase – that means reduced ticketing fees!"
+      "description": "THREE NIGHTS WITH THEY MIGHT BE GIANTS The Bigger Show Tour. Only 2026 area appearances! Ages 16+ 3 very different shows. 3 “Evening with” performances. 8-piece band. 3 horns. 2 sets. 0 openers. Starts early. Gets loud. Renowned for their infamous live shows, They Might Be Giants has now expanded to an eight-piece band, including a three-piece horn section. Audiences can expect a spontaneous, sprawling, and utterly enthralling musical event unlike any other. Yes, TMBG is in top form and back on the road with a show that is truly ever-evolving. The first set of each night spotlights a different album, while the second set will draw from every era of their career – from the earliest days of Dial-A-Song and the platinum album Flood to their brand new 2026 releases. With all the favorites, remarkable deep cuts, and dazzling musical improvisations, each performance is a distinct celebration of the band’s singular songbook. These shows, along with their stand-alone EP, Eyeball, and all-new album The World Is to Dig, are all testament to the fact that this band will not slow down. A limited number of multi-night ticket packages are available for purchase – that means reduced ticketing fees!",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1872,7 +1881,8 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Joshua Slone, from Paintsville, KY."
+      "description": "Joshua Slone, from Paintsville, KY.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1903,31 +1913,32 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "PORTLAND EROTIC BALL – THE 27TH ANNUAL! One night. Three levels. Thousands of outrageous possibilities! Portland’s legendary Halloween tradition returns to the historic Crystal Ballroom for its 27th Anniversary, bringing together 1,800 guests for one of the city’s most anticipated and unconventional nights of the year! Portland Erotic Ball is more than a Halloween party – it’s an experience! Expect jaw-dropping costumes, live music, outrageous performances, creative expression and a crowd that knows how to make Halloween unforgettable. Featuring Dance Hall Days, with Emmy-nominated Drag Superstar Sasha Scarlett hosting the festivities! Think you’ve got what it takes to steal the show? Our $10,000 Costume Contest celebrates the boldest, sexiest, funniest and most creative costumes in Portland, with categories including Most Original, Best Group and Sexiest Couple! Plus, experience burlesque, aerialists, circus acts, dancers, performance art and plenty of surprises throughout all three levels of the historic Crystal Ballroom. A Portland institution, the Erotic Ball is the longest-running recurring event in the Crystal Ballroom’s 112-year history and one of the last great large-scale celebrations of Portland’s famously creative, unconventional and keep-Portland-weird spirit. Come dressed to impress, prepared to party, and ready for a Halloween night unlike any other! YOU ARE THE PARTY. SO DRESS TO THRILL! Website: https://www.portlanderoticball.com/"
+      "description": "PORTLAND EROTIC BALL – THE 27TH ANNUAL! One night. Three levels. Thousands of outrageous possibilities! Portland’s legendary Halloween tradition returns to the historic Crystal Ballroom for its 27th Anniversary, bringing together 1,800 guests for one of the city’s most anticipated and unconventional nights of the year! Portland Erotic Ball is more than a Halloween party – it’s an experience! Expect jaw-dropping costumes, live music, outrageous performances, creative expression and a crowd that knows how to make Halloween unforgettable. Featuring Dance Hall Days, with Emmy-nominated Drag Superstar Sasha Scarlett hosting the festivities! Think you’ve got what it takes to steal the show? Our $10,000 Costume Contest celebrates the boldest, sexiest, funniest and most creative costumes in Portland, with categories including Most Original, Best Group and Sexiest Couple! Plus, experience burlesque, aerialists, circus acts, dancers, performance art and plenty of surprises throughout all three levels of the historic Crystal Ballroom. A Portland institution, the Erotic Ball is the longest-running recurring event in the Crystal Ballroom’s 112-year history and one of the last great large-scale celebrations of Portland’s famously creative, unconventional and keep-Portland-weird spirit. Come dressed to impress, prepared to party, and ready for a Halloween night unlike any other! YOU ARE THE PARTY. SO DRESS TO THRILL! Website: https://www.portlanderoticball.com/",
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 52,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 67,
-      "found": 45,
-      "exact": 43,
-      "close": 2,
-      "flagged": 0,
+      "unique_artists": 65,
+      "found": 43,
+      "exact": 41,
+      "close": 1,
+      "flagged": 1,
       "not_found": 22
     },
     "spotify": {
-      "unique_artists": 67,
-      "linked": 47,
+      "unique_artists": 65,
+      "linked": 45,
       "venue": 0,
-      "api": 47,
+      "api": 45,
       "feed": 0,
-      "shows_with_link": 40
+      "shows_with_link": 39
     }
   }
 }

@@ -7,7 +7,7 @@
   "metro": "Seattle",
   "neighborhood": "South Lake Union",
   "address": "109 E Eastlake Ave",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 35,
+  "scraped_at": "2026-12-10",
+  "count": 37,
   "shows": [
     {
       "event_type": "music",
@@ -56,11 +57,11 @@
       ],
       "support_artists": [
         {
-          "name": "Ryan Oakes",
-          "apple_music": "https://music.apple.com/us/artist/ryan-oakes/670168334",
-          "spotify": "https://open.spotify.com/artist/4l43uAIHyF5VzgonMKVkg7",
+          "name": "Kent Osborne",
+          "apple_music": "https://music.apple.com/us/artist/kent-osborne/1311023061",
+          "spotify": "https://open.spotify.com/artist/7A15q1iSA5BitDh0WeK7ta",
           "confidence": 1.0,
-          "matched": "Ryan Oakes",
+          "matched": "Kent Osborne",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -89,7 +90,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -120,7 +122,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -182,7 +185,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -331,16 +335,6 @@
           "spotify_source": "api"
         },
         {
-          "name": "Wizzerd",
-          "apple_music": "https://music.apple.com/us/artist/wizzerd/1130657899",
-          "spotify": "https://open.spotify.com/artist/4EqSAAt3mo3Y7A43A9hlsP",
-          "confidence": 1.0,
-          "matched": "Wizzerd",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
           "name": "Vacancy Floor",
           "apple_music": "https://music.apple.com/us/artist/vacancy-floor/1831414423",
           "spotify": "https://open.spotify.com/artist/43CElP48t7Qij3g1KEbrHA",
@@ -379,6 +373,16 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Bonney Rubble",
+          "apple_music": "https://music.apple.com/us/artist/bonney-rubble/1772380333",
+          "spotify": "https://open.spotify.com/artist/3Ca6EDNpBaDFDjgwjn02wq",
+          "confidence": 1.0,
+          "matched": "Bonney Rubble",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "multi_artist": true,
@@ -394,7 +398,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -526,7 +531,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -568,7 +574,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -599,7 +606,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -661,7 +669,40 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Preacher’s Daughters – Lisbeth vs. Ethel Night",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Ethel Cain @ 25%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-16",
+      "doors": "8:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/preacher-s-daughters-lisbeth-vs-ethel-night-16-jan",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -692,7 +733,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -744,7 +786,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -766,7 +809,7 @@
       "show_title": null,
       "presenters": [],
       "set_format": null,
-      "date": "2027-02-07",
+      "date": "2027-02-06",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": null,
@@ -775,7 +818,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -806,7 +850,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -837,7 +882,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -899,7 +945,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -940,7 +987,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -992,7 +1040,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1034,7 +1083,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1086,7 +1136,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1138,7 +1189,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1190,7 +1242,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1252,7 +1305,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1294,7 +1348,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1346,7 +1401,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1398,7 +1454,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1470,7 +1527,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1522,7 +1580,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1564,7 +1623,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1626,7 +1686,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1657,7 +1718,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1688,7 +1750,40 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Aurelio Voltaire",
+          "apple_music": "https://music.apple.com/us/artist/aurelio-voltaire/2066186",
+          "spotify": "https://open.spotify.com/artist/2ZCG1aukcb5fjBDgizvDbD",
+          "confidence": 1.0,
+          "matched": "Aurelio Voltaire",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "The Music For Monsters Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-23",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/aurelio-voltaire-the-music-for-monsters-tour-23-apr",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1750,7 +1845,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1802,7 +1898,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1833,7 +1930,8 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1875,7 +1973,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1937,31 +2036,32 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 37,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 104,
-      "found": 92,
-      "exact": 90,
+      "unique_artists": 106,
+      "found": 93,
+      "exact": 91,
       "close": 0,
       "flagged": 2,
-      "not_found": 12
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 104,
-      "linked": 90,
+      "unique_artists": 106,
+      "linked": 91,
       "venue": 0,
-      "api": 90,
+      "api": 91,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 31
     }
   }
 }

@@ -7,7 +7,7 @@
   "metro": "San Francisco",
   "neighborhood": "Castro",
   "address": "2170 Market St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,42 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 46,
+  "scraped_at": "2026-12-10",
+  "count": 45,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Big Brain Lectures - SF",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Brain Floss @ 53%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "Cafe du Nord presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/talking-ourselves-into-and-out-swedish-american-hall-tickets/15066223?pl=cdn&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://cafedunord.com/shows/2026-12-09-big-brain-lectures-sf",
-      "room": "Swedish American Hall (upstairs)",
-      "age_rating": null,
-      "note": null,
-      "description": "💬 What is actually happening beneath the surface of an ordinary conversation? We talk to people every day, but research reveals surprising blindspots in our conversational awareness. We don't realize that we're quietly calculating the end of another person's sentence, actively building a shared sense of reality, or leaning on well-worn paths to make others laugh. In this talk, Zachary Reese…"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -114,7 +82,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Josie Edwards is a rising folk-pop singer-songwriter based in Nashville, TN, whose sharp storytelling and unmistakable voice have earned her more than 100 million streams and a fast-growing audience online."
+      "description": "Josie Edwards is a rising folk-pop singer-songwriter based in Nashville, TN, whose sharp storytelling and unmistakable voice have earned her more than 100 million streams and a fast-growing audience online.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -158,7 +127,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Trestles is a surf/psych outfit from Santa Cruz, California. Formed in 2021, the band is centered in 1960’s west coast garage rock tradition. With their own take on a psychedelic surf/garage revival sound, Trestles’ cultural influence is the byproduct of shared time studying…"
+      "description": "Trestles is a surf/psych outfit from Santa Cruz, California. Formed in 2021, the band is centered in 1960’s west coast garage rock tradition. With their own take on a psychedelic surf/garage revival sound, Trestles’ cultural influence is the byproduct of shared time studying…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -191,7 +161,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "first come first served open seating Atsuko Okatsuka is an award-winning comedian, actor, and writer. She performs to sold-out shows worldwide and will tape her third stand-up special for Netflix in January 2027. Her first two specials have won many accolades, with HBO’s \"\"The Intruder\"\" (2022) winning a Gracie Award for Best Comedy Special and being named the Best Debut Special of 2022 by The…"
+      "description": "first come first served open seating Atsuko Okatsuka is an award-winning comedian, actor, and writer. She performs to sold-out shows worldwide and will tape her third stand-up special for Netflix in January 2027. Her first two specials have won many accolades, with HBO’s \"\"The Intruder\"\" (2022) winning a Gracie Award for Best Comedy Special and being named the Best Debut Special of 2022 by The…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -224,7 +195,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "first come first served open seating Atsuko Okatsuka is an award-winning comedian, actor, and writer. She performs to sold-out shows worldwide and will tape her third stand-up special for Netflix in January 2027. Her first two specials have won many accolades, with HBO’s \"\"The Intruder\"\" (2022) winning a Gracie Award for Best Comedy Special and being named the Best Debut Special of 2022 by The…"
+      "description": "first come first served open seating Atsuko Okatsuka is an award-winning comedian, actor, and writer. She performs to sold-out shows worldwide and will tape her third stand-up special for Netflix in January 2027. Her first two specials have won many accolades, with HBO’s \"\"The Intruder\"\" (2022) winning a Gracie Award for Best Comedy Special and being named the Best Debut Special of 2022 by The…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -257,7 +229,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Madeline Edwards is a genre-defying singer-songwriter whose music seamlessly blends country, jazz, soul, and rock influences into a sound that is uniquely her own. With a voice that carries both power and vulnerability, she has captivated audiences with her authenticity…"
+      "description": "Madeline Edwards is a genre-defying singer-songwriter whose music seamlessly blends country, jazz, soul, and rock influences into a sound that is uniquely her own. With a voice that carries both power and vulnerability, she has captivated audiences with her authenticity…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -301,7 +274,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Since 2018, Youth Fountain have carved out a lasting presence within the pop-punk and emo/hardcore scenes. The project is led by singer/songwriter Tyler Zanon, whose emotionally raw songwriting blends classic emo with modern sensibilities, a gut-punch of sincerity, equal parts…"
+      "description": "Since 2018, Youth Fountain have carved out a lasting presence within the pop-punk and emo/hardcore scenes. The project is led by singer/songwriter Tyler Zanon, whose emotionally raw songwriting blends classic emo with modern sensibilities, a gut-punch of sincerity, equal parts…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -334,7 +308,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Canadian indie-folk singer-songwriter Jon Bryant blends warm acoustic melodies, soulful vocals, and deeply personal storytelling into music that feels both intimate and timeless. With five albums under his belt, his forthcoming release Harbour marks a return to his folk roots…"
+      "description": "Canadian indie-folk singer-songwriter Jon Bryant blends warm acoustic melodies, soulful vocals, and deeply personal storytelling into music that feels both intimate and timeless. With five albums under his belt, his forthcoming release Harbour marks a return to his folk roots…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -378,7 +353,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Zach Seabaugh is a singer-songwriter crafting introspective, quietly powerful songs rooted in honesty and restraint."
+      "description": "Zach Seabaugh is a singer-songwriter crafting introspective, quietly powerful songs rooted in honesty and restraint.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -422,7 +398,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "The Arcadian Wild is an indie folk/pop group from Nashville, TN, led by songwriters Isaac Horn, Lincoln Mick and Bailey Warren, The Arcadian Wild confidently inhabits and explores an intersection of genre, blending the traditional with the contemporary."
+      "description": "The Arcadian Wild is an indie folk/pop group from Nashville, TN, led by songwriters Isaac Horn, Lincoln Mick and Bailey Warren, The Arcadian Wild confidently inhabits and explores an intersection of genre, blending the traditional with the contemporary.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -455,7 +432,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Los Angeles-based dance rock band Where's West? channels the spirit of the California coast through a vibrant blend of rock, indie, dance and funk."
+      "description": "Los Angeles-based dance rock band Where's West? channels the spirit of the California coast through a vibrant blend of rock, indie, dance and funk.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -499,7 +477,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "The Sways are a rising indie trio from the mountains of Northern Arizona, crafting music rooted in friendship, fatherhood, and a deep appreciation for the beauty of everyday life."
+      "description": "The Sways are a rising indie trio from the mountains of Northern Arizona, crafting music rooted in friendship, fatherhood, and a deep appreciation for the beauty of everyday life.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -532,7 +511,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "From a blue-collar steel-mill town in Illinois to Nashville, Aubory has turned her journey of identity, independence, and finding where she belongs into deeply personal songwriting."
+      "description": "From a blue-collar steel-mill town in Illinois to Nashville, Aubory has turned her journey of identity, independence, and finding where she belongs into deeply personal songwriting.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -576,7 +556,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "A formidable live act, the band have made their name with a relentless touring schedule, and an ever-expanding catalogue of reggae, soul, rock & funk-inspired tunes which create a sound all their own. The band released five studio albums in five consecutive years, whilst…"
+      "description": "A formidable live act, the band have made their name with a relentless touring schedule, and an ever-expanding catalogue of reggae, soul, rock & funk-inspired tunes which create a sound all their own. The band released five studio albums in five consecutive years, whilst…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -609,7 +590,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "The Criticals are a Nashville-based rock band led by Parker Forbes and Cole Shugart. Known for their high-energy live shows and bold, modern rock sound, their music blends the gritty energy of The Stone Roses with the sharp, hook-driven guitar work of early Kings of Leon…"
+      "description": "The Criticals are a Nashville-based rock band led by Parker Forbes and Cole Shugart. Known for their high-energy live shows and bold, modern rock sound, their music blends the gritty energy of The Stone Roses with the sharp, hook-driven guitar work of early Kings of Leon…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -642,7 +624,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Arkansas-born producer and artist Devvy Dub, now based in San Francisco, makes alternative music that pushes past traditional genre lines. Blending synths, guitars, and textured vocal effects, Devvy creates songs that feel both laid-back and slightly chaotic in the best way."
+      "description": "Arkansas-born producer and artist Devvy Dub, now based in San Francisco, makes alternative music that pushes past traditional genre lines. Blending synths, guitars, and textured vocal effects, Devvy creates songs that feel both laid-back and slightly chaotic in the best way.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -675,7 +658,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "Destroyer (solo) show Indie mainstay Destroyer returns with Dan Bejar dancing with the world instead of fighting it. Expect the unforgettable Dan on display with sharpest lyrics wrapped in a night of grooves and tension you won't want to miss."
+      "description": "Destroyer (solo) show Indie mainstay Destroyer returns with Dan Bejar dancing with the world instead of fighting it. Expect the unforgettable Dan on display with sharpest lyrics wrapped in a night of grooves and tension you won't want to miss.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -708,7 +692,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "Cut Worms (solo) NYC singer/songwriter Max Clarke’s self-titled project tells all the right stories of an eternal, American pop identity with the ease of an old-timer and the fresh eyes of a modernist"
+      "description": "Cut Worms (solo) NYC singer/songwriter Max Clarke’s self-titled project tells all the right stories of an eternal, American pop identity with the ease of an old-timer and the fresh eyes of a modernist",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -741,7 +726,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Alt Bloom and Doublecamp are bringing you the Camp Bloom tour! Experience high emotion, light energy, and a heartfelt performance."
+      "description": "Alt Bloom and Doublecamp are bringing you the Camp Bloom tour! Experience high emotion, light energy, and a heartfelt performance.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -774,7 +760,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Hot Freaks bring bright, danceable indie-pop with glossy disco sheen, heartfelt lyrics, and a playful sense of humor."
+      "description": "Hot Freaks bring bright, danceable indie-pop with glossy disco sheen, heartfelt lyrics, and a playful sense of humor.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -807,7 +794,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Brooke Alexx is reshaping modern pop with her infectious melodies, sharp wit, and deeply personal lyrics."
+      "description": "Brooke Alexx is reshaping modern pop with her infectious melodies, sharp wit, and deeply personal lyrics.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -840,7 +828,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Shannon and Spence Koehler are men of The West. Californians through and through, the brothers know that the Golden State encompasses two halves; abundance and pain. Fruit and fire. Their latest sound flaunts that dichotomy. It’s what they describe as “If Ennio Morricone and T…"
+      "description": "Shannon and Spence Koehler are men of The West. Californians through and through, the brothers know that the Golden State encompasses two halves; abundance and pain. Fruit and fire. Their latest sound flaunts that dichotomy. It’s what they describe as “If Ennio Morricone and T…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -873,7 +862,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "Jason Lytle of Grandaddy brings cinematic indie buzzing with analog warmth by performing The Sophtware Slump on a wooden piano"
+      "description": "Jason Lytle of Grandaddy brings cinematic indie buzzing with analog warmth by performing The Sophtware Slump on a wooden piano",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -917,7 +907,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "Matt “Mattie” Marr and Jake “Poodle” Anthony are two Southern queens with one sacred calling: judging the romantic disasters of reality TV. From the international train wrecks of 90 Day Fiancé to the matrimonial delusions of Love Is Blind, the Reality Gays are ready to dish…"
+      "description": "Matt “Mattie” Marr and Jake “Poodle” Anthony are two Southern queens with one sacred calling: judging the romantic disasters of reality TV. From the international train wrecks of 90 Day Fiancé to the matrimonial delusions of Love Is Blind, the Reality Gays are ready to dish…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -950,7 +941,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Toronto-born singer-songwriter Katherine Li brings rom-com magic to life with her infectious pop melodies, heartfelt lyrics, and stories of love, heartbreak, and growing up."
+      "description": "Toronto-born singer-songwriter Katherine Li brings rom-com magic to life with her infectious pop melodies, heartfelt lyrics, and stories of love, heartbreak, and growing up.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1004,7 +996,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Led by the magnetic Carter Reeves, former frontman of breakout hip-hop/pop outfit Aer, Surfer Girl delivers the soundtrack to a carefree, sun-soaked life. Hailing from Wayland, MA but deeply rooted in laid-back coastal culture, the band blends indie-pop, reggae, surf-rock, and…"
+      "description": "Led by the magnetic Carter Reeves, former frontman of breakout hip-hop/pop outfit Aer, Surfer Girl delivers the soundtrack to a carefree, sun-soaked life. Hailing from Wayland, MA but deeply rooted in laid-back coastal culture, the band blends indie-pop, reggae, surf-rock, and…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1048,7 +1041,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Bo has a very unique sound that blends the worlds of Americana, Country, Folk and Pop. He takes listeners on a wild journey through his extremely vivid storytelling capabilities."
+      "description": "Bo has a very unique sound that blends the worlds of Americana, Country, Folk and Pop. He takes listeners on a wild journey through his extremely vivid storytelling capabilities.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1081,7 +1075,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Brooklyn-by-way-of-London rockers The Backfires bring big, swaggering rock and roll with roots in the ’60s and ’70s. Their new album Stardust was recorded live to tape and tells the story of a magic train that matches you with your soulmate. Expect sharp guitars, big hooks, and…"
+      "description": "Brooklyn-by-way-of-London rockers The Backfires bring big, swaggering rock and roll with roots in the ’60s and ’70s. Their new album Stardust was recorded live to tape and tells the story of a magic train that matches you with your soulmate. Expect sharp guitars, big hooks, and…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1114,7 +1109,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Rowena Wise is a Naarm/Melbourne-based singer-songwriter whose work balances beauty and mess with rare emotional precision. Hailed as a \"lyrical assassin\" by the Australian triple j community, Wise writes songs that feel like intimate conversations-ruminations on love…"
+      "description": "Rowena Wise is a Naarm/Melbourne-based singer-songwriter whose work balances beauty and mess with rare emotional precision. Hailed as a \"lyrical assassin\" by the Australian triple j community, Wise writes songs that feel like intimate conversations-ruminations on love…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1158,7 +1154,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Wild Pink brings storied expedition that welcomes in the drifters and the kids kicking up dust; the brokenhearted and the cursed; the ones looking for an answer and the ones who simply couldn’t care less with music meant to be played loud, with your hand out the car window…"
+      "description": "Wild Pink brings storied expedition that welcomes in the drifters and the kids kicking up dust; the brokenhearted and the cursed; the ones looking for an answer and the ones who simply couldn’t care less with music meant to be played loud, with your hand out the car window…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1191,7 +1188,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Surfing for Daisy started on a porch in Asbury Park, NJ between new and old friends. Their sound is rooted in Alternative Folk Rock with hints of Psychedelia, but truly holds no bounds."
+      "description": "Surfing for Daisy started on a porch in Asbury Park, NJ between new and old friends. Their sound is rooted in Alternative Folk Rock with hints of Psychedelia, but truly holds no bounds.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1224,7 +1222,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
       "note": null,
-      "description": "Sarah Julia brings music pockmarked with heartbreak, resignation, longing, hope, and pain. Sarah Julia approach each with self-awareness, gazing inward and outward with equal intensity."
+      "description": "Sarah Julia brings music pockmarked with heartbreak, resignation, longing, hope, and pain. Sarah Julia approach each with self-awareness, gazing inward and outward with equal intensity.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1268,7 +1267,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Chicago indie-rock outfit The Braymores have spent the last three years quietly building one of the Midwest’s most promising grassroots success stories. With the release of their sophomore album When The Lights Went Out on the horizon and a milestone hometown appearance at…"
+      "description": "Chicago indie-rock outfit The Braymores have spent the last three years quietly building one of the Midwest’s most promising grassroots success stories. With the release of their sophomore album When The Lights Went Out on the horizon and a milestone hometown appearance at…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1312,7 +1312,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "After years of touring with Fall Out Boy, YUNGBLUD, All Time Low and more, Games We Play is back... and this time, Emmyn is doing it his way."
+      "description": "After years of touring with Fall Out Boy, YUNGBLUD, All Time Low and more, Games We Play is back... and this time, Emmyn is doing it his way.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1345,7 +1346,8 @@
       "room": "Swedish American Hall (upstairs)",
       "age_rating": "All ages",
       "note": null,
-      "description": "Meldrop at Swedish American Hall, San Francisco."
+      "description": "Meldrop at Swedish American Hall, San Francisco.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1378,7 +1380,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Will Linley writes songs that actually sound like love. You can practically feel the onset of new romance bubbling through the softly strummed acoustic chords, swirling around in the synths, and magnified by his impressive, expansive voice. The South African singer and…"
+      "description": "Will Linley writes songs that actually sound like love. You can practically feel the onset of new romance bubbling through the softly strummed acoustic chords, swirling around in the synths, and magnified by his impressive, expansive voice. The South African singer and…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1411,7 +1414,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Gotts Street Park draws on richly emotional folk and Americana, with Blaze Foley, Jessica Pratt and Big Thief on heavy rotation around the time of its recording. The result combines their production prowess with even greater warmth than before, as they draw on classic…"
+      "description": "Gotts Street Park draws on richly emotional folk and Americana, with Blaze Foley, Jessica Pratt and Big Thief on heavy rotation around the time of its recording. The result combines their production prowess with even greater warmth than before, as they draw on classic…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1444,7 +1448,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Victoryland brings triumphant, despondent, and ultimately fun experimental pop-rock with a creative and interesting edge."
+      "description": "Victoryland brings triumphant, despondent, and ultimately fun experimental pop-rock with a creative and interesting edge.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1477,7 +1482,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Arthur Hill has established himself as an artist in his own right. His two 2025 EPs, 'Missed Again' and 'In The Middle of Somewhere,' introduced his distinctive blend of witty lyricism, infectious pop and genuine emotional honesty, while his growing live presence has seen him…"
+      "description": "Arthur Hill has established himself as an artist in his own right. His two 2025 EPs, 'Missed Again' and 'In The Middle of Somewhere,' introduced his distinctive blend of witty lyricism, infectious pop and genuine emotional honesty, while his growing live presence has seen him…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1510,7 +1516,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Jack & Jack’s rise to success is rooted in the unbreakable bond between lifelong friends Jack Gilinsky and Jack Johnson. From viral sensations to Gold-certified artists, their journey has been defined by relentless passion, creative evolution, and a deep connection with their…"
+      "description": "Jack & Jack’s rise to success is rooted in the unbreakable bond between lifelong friends Jack Gilinsky and Jack Johnson. From viral sensations to Gold-certified artists, their journey has been defined by relentless passion, creative evolution, and a deep connection with their…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1543,7 +1550,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "With humble small-town beginnings, Canadian singer-songwriter, Alex Sampson knew he was born to perform at just nine years old when he entered a school talent show for the first time singing GOLD by Owl City."
+      "description": "With humble small-town beginnings, Canadian singer-songwriter, Alex Sampson knew he was born to perform at just nine years old when he entered a school talent show for the first time singing GOLD by Owl City.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1576,7 +1584,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Nashville-based alt-pop band VEAUX is on the rise — and they aren’t coming down any time soon."
+      "description": "Nashville-based alt-pop band VEAUX is on the rise — and they aren’t coming down any time soon.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1609,7 +1618,8 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "\"The Palms have shifted toward creating music that is as catchy as pop, yet melded with poignant elements of blues, hip-hop, rock, and reggae. Rothbard's distinct vocals also invite the listener into each track, allowing the duo's intended messages to come through while…"
+      "description": "\"The Palms have shifted toward creating music that is as catchy as pop, yet melded with poignant elements of blues, hip-hop, rock, and reggae. Rothbard's distinct vocals also invite the listener into each track, allowing the duo's intended messages to come through while…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1642,7 +1652,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Hailing from South Africa, Yellow House makes his long-awaited US live debut with a nationwide headlining tour."
+      "description": "Hailing from South Africa, Yellow House makes his long-awaited US live debut with a nationwide headlining tour.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1686,7 +1697,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "GHOSTDRAGON PRESENTS: COULD’VE BEEN US — 5 YEAR ANNIVERSARY LIVE SHOW Five years ago, could’ve been us told a story of love, heartbreak, letting go, and everything in between. To celebrate the fifth anniversary of the album, GhostDragon returns for a special anniversary live show dedicated to the project, the emotions behind it, and the memories it has created over the years. With special guest…"
+      "description": "GHOSTDRAGON PRESENTS: COULD’VE BEEN US — 5 YEAR ANNIVERSARY LIVE SHOW Five years ago, could’ve been us told a story of love, heartbreak, letting go, and everything in between. To celebrate the fifth anniversary of the album, GhostDragon returns for a special anniversary live show dedicated to the project, the emotions behind it, and the memories it has created over the years. With special guest…",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1719,26 +1731,27 @@
       "room": null,
       "age_rating": "All ages",
       "note": null,
-      "description": "Alfie Jukes is a born storyteller. This young singer-songwriter is on the cusp of something huge, destined to share his remarkable music with the world. His songs are a much-needed balm for our troubled times; songs of love and hope, of moving away from home and coming of age…"
+      "description": "Alfie Jukes is a born storyteller. This young singer-songwriter is on the cusp of something huge, destined to share his remarkable music with the world. His songs are a much-needed balm for our troubled times; songs of love and hope, of moving away from home and coming of age…",
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 46,
+      "music": 45,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "found": 58,
       "exact": 55,
       "close": 1,
       "flagged": 2,
-      "not_found": 2
+      "not_found": 1
     },
     "spotify": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "linked": 57,
       "venue": 0,
       "api": 57,

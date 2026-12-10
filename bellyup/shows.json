@@ -7,7 +7,7 @@
   "metro": "San Diego",
   "neighborhood": "Solana Beach",
   "address": "143 S Cedros Ave",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,40 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 123,
+  "scraped_at": "2026-12-10",
+  "count": 122,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Private Event",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Private Agenda @ 74%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": null,
-      "show_time": "6:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -110,7 +80,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -141,7 +112,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Join us for some seasonal JOY at our annual \"A Very Merry Groove-mas\" Dance Party Happy Hour! We'll gift each attendee with a free raffle. Win a FREE AG VIP 2027 Yearly Happy Hour Pass! (New, unwrapped, unused toys only, please). Holiday attire highly encouraged, the more the better... go with some Santa red, some Elf green, some Festivus sparkle, some Hanukkah blue, some candy cane stripes, the best Ugly Xmas Sweater...express your holiday vibe! We'll get you dancing merrily and singing along joyously, and will include some holiday surprises to delight your Groove-mas spirit. We'll feature our festive AG guests: our merry AG Conga Girl Monette, the return of our very jolly rocker vocalist Jeff Haight and our long time Sax-y Elfman Chuck Phillips. Performer Studentz from the CW Fitness/AG Fly Girlz Dance Class will take the stage for a few songs, presenting the gift of their continuous evolution. Atomic Girl Carrie, The AG Fly Santa Girlz and the entire AG band will deliver with their consistently upbeat celebratory experience they always provide at these Happy Hours, no matter the season, for the past 20+ years. Give yourself the gift of dance, no matter your dance level.... Come take an AG Fly Girlz Dance Class, taught by Atomic Girl Carrie of Carrie Weiland Fitness. Held at locally-owned boutique fitness facility MB Fit Studio in Solana Beach. Series #20 still in progress and continues through the beginning of January. Class is held every Tuesday at 630p, Select Saturdays 1230p and Special Edition Thursdays at 630p. All levels welcome, no dance experience needed."
+      "description": "Join us for some seasonal JOY at our annual \"A Very Merry Groove-mas\" Dance Party Happy Hour! We'll gift each attendee with a free raffle. Win a FREE AG VIP 2027 Yearly Happy Hour Pass! (New, unwrapped, unused toys only, please). Holiday attire highly encouraged, the more the better... go with some Santa red, some Elf green, some Festivus sparkle, some Hanukkah blue, some candy cane stripes, the best Ugly Xmas Sweater...express your holiday vibe! We'll get you dancing merrily and singing along joyously, and will include some holiday surprises to delight your Groove-mas spirit. We'll feature our festive AG guests: our merry AG Conga Girl Monette, the return of our very jolly rocker vocalist Jeff Haight and our long time Sax-y Elfman Chuck Phillips. Performer Studentz from the CW Fitness/AG Fly Girlz Dance Class will take the stage for a few songs, presenting the gift of their continuous evolution. Atomic Girl Carrie, The AG Fly Santa Girlz and the entire AG band will deliver with their consistently upbeat celebratory experience they always provide at these Happy Hours, no matter the season, for the past 20+ years. Give yourself the gift of dance, no matter your dance level.... Come take an AG Fly Girlz Dance Class, taught by Atomic Girl Carrie of Carrie Weiland Fitness. Held at locally-owned boutique fitness facility MB Fit Studio in Solana Beach. Series #20 still in progress and continues through the beginning of January. Class is held every Tuesday at 630p, Select Saturdays 1230p and Special Edition Thursdays at 630p. All levels welcome, no dance experience needed.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -183,7 +155,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -225,7 +198,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -276,7 +250,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -318,7 +293,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -349,7 +325,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -380,7 +357,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -422,7 +400,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -453,7 +432,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -484,7 +464,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -525,7 +506,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -567,7 +549,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -618,7 +601,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Holiday Honky-Tonk #8 Celebrate the season with Nancarrow, Brawley, and Matt Axton! There'll be loads of original country music and holiday tunes to get you in the spirit. Honky-tonk, two-step, or line-dance the night away and party for a great cause…San Diego Food Bank. Bring non-perishable food items (canned, dried, or boxed) to exchange for raffle tickets and win one of our great sponsored prizes."
+      "description": "Holiday Honky-Tonk #8 Celebrate the season with Nancarrow, Brawley, and Matt Axton! There'll be loads of original country music and holiday tunes to get you in the spirit. Honky-tonk, two-step, or line-dance the night away and party for a great cause…San Diego Food Bank. Bring non-perishable food items (canned, dried, or boxed) to exchange for raffle tickets and win one of our great sponsored prizes.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -649,7 +633,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -680,7 +665,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -722,7 +708,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -753,7 +740,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -784,7 +772,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -815,7 +804,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -846,7 +836,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -888,7 +879,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Party into the New Year with The Floozies at the Belly Up! To help prevent fraud and protect against scammers, your tickets will be emailed to you via TicketWeb 72 hours before the show."
+      "description": "Party into the New Year with The Floozies at the Belly Up! To help prevent fraud and protect against scammers, your tickets will be emailed to you via TicketWeb 72 hours before the show.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -919,7 +911,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -960,7 +953,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -991,7 +985,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1032,7 +1027,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1074,7 +1070,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "All purchased tickets for the original scheduled date will be honored for the new date."
+      "description": "All purchased tickets for the original scheduled date will be honored for the new date.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1226,7 +1223,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "One night only, the inaugural San Diego FolkFest will feature performances by a diverse and immensely talented group of Southern California songwriters and musicians."
+      "description": "One night only, the inaugural San Diego FolkFest will feature performances by a diverse and immensely talented group of Southern California songwriters and musicians.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1257,7 +1255,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1288,7 +1287,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1329,7 +1329,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1370,7 +1371,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1431,7 +1433,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1462,7 +1465,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1493,7 +1497,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1524,7 +1529,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1555,7 +1561,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1586,7 +1593,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1617,7 +1625,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1658,7 +1667,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1689,7 +1699,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1731,7 +1742,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Celebrate the timeless sounds of soul, R&B, and Motown this Martin Luther King Jr. Day as we present: A Tribute to Aretha Franklin and Motown . Featuring Grammy Award-winning producer and accomplished musician Michael Mindingall , this unforgettable evening of live music, dancing, and entertainment pays tribute to the Queen of Soul and the legendary artists who defined the Motown era. More than a concert, this special celebration honors Dr. King's legacy of service and community while supporting the San Diego Links Achiever Program. Sponsorship and more information: www.SDLinksMLK.org ."
+      "description": "Celebrate the timeless sounds of soul, R&B, and Motown this Martin Luther King Jr. Day as we present: A Tribute to Aretha Franklin and Motown . Featuring Grammy Award-winning producer and accomplished musician Michael Mindingall , this unforgettable evening of live music, dancing, and entertainment pays tribute to the Queen of Soul and the legendary artists who defined the Motown era. More than a concert, this special celebration honors Dr. King's legacy of service and community while supporting the San Diego Links Achiever Program. Sponsorship and more information: www.SDLinksMLK.org .",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1762,7 +1774,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1803,7 +1816,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1834,7 +1848,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1875,7 +1890,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1916,7 +1932,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1958,7 +1975,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2000,7 +2018,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2041,7 +2060,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2083,7 +2103,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2114,7 +2135,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2145,7 +2167,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2176,7 +2199,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2207,7 +2231,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2238,7 +2263,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2269,7 +2295,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2300,7 +2327,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2331,7 +2359,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2372,7 +2401,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2413,7 +2443,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2444,7 +2475,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2475,7 +2507,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2506,7 +2539,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2547,7 +2581,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2578,7 +2613,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2620,7 +2656,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2635,33 +2672,24 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
-        {
-          "name": "Black",
-          "apple_music": "https://music.apple.com/us/artist/black/6781449928",
-          "spotify": "https://open.spotify.com/artist/5M52tdBnJaKSvOpJGz8mfZ",
-          "confidence": 1.0,
-          "matched": "BLACK",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": true,
-      "show_title": "52s",
+      "multi_artist": false,
+      "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-02-13",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/dead-mans-party-black-52s-belly-up-tickets/14314214?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/dead-mans-party-belly-up-tickets/14314214?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2703,7 +2731,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2745,7 +2774,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2776,7 +2806,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2807,7 +2838,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2858,7 +2890,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2889,7 +2922,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2920,7 +2954,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2951,7 +2986,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2993,7 +3029,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3024,7 +3061,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3055,7 +3093,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3086,7 +3125,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3117,7 +3157,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3148,7 +3189,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3190,7 +3232,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3221,7 +3264,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3252,7 +3296,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "4th annual tribute of Dolly Parton hits from the 60's to today, featuring Nena Anderson, Brawley, and special guests, benefiting the Keep A Breast Foundation. Prizes for the best Dolly and Kenny Rogers look-a-likes, singles and couples. Dancing and singing along are highly encouraged. Special guests include: Whitney Shay, Jess Roberts, Tim Petersen, Faith Belle, Gayle Skidmore, Molly Jenson, Rheanna Downey, Laura Levenhagen, and MORE to be announced. nenaanderson.com @dollypartonvalentine"
+      "description": "4th annual tribute of Dolly Parton hits from the 60's to today, featuring Nena Anderson, Brawley, and special guests, benefiting the Keep A Breast Foundation. Prizes for the best Dolly and Kenny Rogers look-a-likes, singles and couples. Dancing and singing along are highly encouraged. Special guests include: Whitney Shay, Jess Roberts, Tim Petersen, Faith Belle, Gayle Skidmore, Molly Jenson, Rheanna Downey, Laura Levenhagen, and MORE to be announced. nenaanderson.com @dollypartonvalentine",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3293,7 +3338,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3335,7 +3381,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3366,7 +3413,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3397,7 +3445,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3428,7 +3477,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3470,7 +3520,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "Love Q&A session with G. Love's Pre-Show Pop Off is an ALL REQUEST storytellers solo acoustic performance by G. Love and a one of a kind merch package. Love, and early access to the merch booth."
+      "description": "Love Q&A session with G. Love's Pre-Show Pop Off is an ALL REQUEST storytellers solo acoustic performance by G. Love and a one of a kind merch package. Love, and early access to the merch booth.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3511,7 +3562,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3553,7 +3605,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3584,7 +3637,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3615,7 +3669,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3657,7 +3712,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3699,7 +3755,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3736,12 +3793,13 @@
       "doors": null,
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/an-evening-with-matisyahu-belly-up-tickets/14446784?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale soon",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3778,12 +3836,13 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/an-evening-with-matisyahu-belly-up-tickets/14446804?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale soon",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3814,7 +3873,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3855,7 +3915,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3886,7 +3947,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3938,7 +4000,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3969,7 +4032,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4000,7 +4064,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4031,7 +4096,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4062,7 +4128,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4093,7 +4160,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4124,7 +4192,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4155,7 +4224,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4186,7 +4256,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4217,7 +4288,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4259,7 +4331,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4290,7 +4363,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4321,7 +4395,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": "This package does not include a meet and greet with the artist."
+      "description": "This package does not include a meet and greet with the artist.",
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4363,7 +4438,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4405,7 +4481,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4436,7 +4513,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4478,7 +4556,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4509,7 +4588,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4540,7 +4620,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -4582,29 +4663,30 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 123,
+      "music": 122,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 169,
-      "found": 127,
-      "exact": 110,
+      "unique_artists": 168,
+      "found": 126,
+      "exact": 109,
       "close": 4,
       "flagged": 13,
       "not_found": 42
     },
     "spotify": {
-      "unique_artists": 169,
-      "linked": 133,
+      "unique_artists": 168,
+      "linked": 132,
       "venue": 0,
-      "api": 133,
+      "api": 132,
       "feed": 0,
       "shows_with_link": 93
     }

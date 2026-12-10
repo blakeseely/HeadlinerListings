@@ -7,7 +7,7 @@
   "metro": "San Francisco",
   "neighborhood": "South Beach",
   "address": "420 Mason St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,40 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 44,
+  "scraped_at": "2026-12-10",
+  "count": 42,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Pineapple Thief",
-          "apple_music": "https://music.apple.com/us/artist/the-pineapple-thief/278648772",
-          "spotify": "https://open.spotify.com/artist/4lrBMUSk8PiNnCEZfsmPAk",
-          "confidence": 1.0,
-          "matched": "The Pineapple Thief",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/the-pineapple-thief-san-francisco-california-12-09-2026/event/1C00648ADC5A5F27",
-      "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/the-pineapple-thief/",
-      "room": null,
-      "age_rating": "5 and Over",
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -99,7 +69,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -130,7 +101,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -161,7 +133,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -192,7 +165,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -223,7 +197,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -254,7 +229,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -285,7 +261,8 @@
       "room": null,
       "age_rating": "21 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -327,7 +304,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -358,7 +336,8 @@
       "room": null,
       "age_rating": "21 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -389,7 +368,8 @@
       "room": null,
       "age_rating": "18 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -420,7 +400,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -451,7 +432,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -482,7 +464,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -513,7 +496,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -544,7 +528,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -586,7 +571,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -617,7 +603,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -648,7 +635,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -679,7 +667,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -710,7 +699,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -741,7 +731,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -772,7 +763,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -803,7 +795,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -834,7 +827,8 @@
       "room": null,
       "age_rating": "21 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -865,7 +859,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -896,7 +891,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -927,7 +923,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -958,7 +955,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -989,7 +987,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1020,7 +1019,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1051,7 +1051,8 @@
       "room": null,
       "age_rating": "21 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1082,7 +1083,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1113,7 +1115,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1144,7 +1147,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1175,7 +1179,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1206,7 +1211,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1237,7 +1243,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1268,7 +1275,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1310,49 +1318,8 @@
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "SiM",
-          "apple_music": "https://music.apple.com/us/artist/sim/1124210967",
-          "spotify": null,
-          "confidence": 1.0,
-          "matched": "SiM",
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Simply Red @ 46%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Zero 9:36",
-          "apple_music": "https://music.apple.com/us/artist/zero-9-36/1479131967",
-          "spotify": "https://open.spotify.com/artist/1V599H9vfq6hWe2hGzyzI0",
-          "confidence": 1.0,
-          "matched": "Zero 9:36",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "HOOMAN WORLD TOUR,",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-04-18",
-      "doors": "6:30 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.ticketmaster.com/sim-hooman-after-all-world-tour-san-francisco-california-04-18-2027/event/1C0064AF09A75C9E",
-      "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/sim-hooman-world-tour/",
-      "room": null,
-      "age_rating": "5 and Over",
-      "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1383,7 +1350,8 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1414,24 +1382,13 @@
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
       "needs_review": false,
       "headline_artists": [
-        {
-          "name": "The Pre-Show Speakeasy",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: The Speakeasy Three @ 63%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
         {
           "name": "Hazlett",
           "apple_music": "https://music.apple.com/us/artist/hazlett/274443511",
@@ -1443,44 +1400,46 @@
           "spotify_source": "api"
         }
       ],
-      "multi_artist": true,
+      "support_artists": [],
+      "multi_artist": false,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-06-01",
-      "doors": "6:00 pm",
+      "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/the-preshow-speakeasy-with-hazlett-san-francisco-california-06-01-2027/event/1C0064F4ED409957",
+      "ticket_link": "https://www.ticketmaster.com/hazlett-san-francisco-california-06-01-2027/event/1C0064CBAD9F0CBD",
       "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/the-pre-show-speakeasy-with-hazlett/",
+      "event_page": "https://www.augusthallsf.com/tm-event/hazlett/",
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 44,
+      "music": 42,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 35,
-      "found": 27,
-      "exact": 26,
+      "unique_artists": 31,
+      "found": 24,
+      "exact": 23,
       "close": 0,
       "flagged": 1,
-      "not_found": 8
+      "not_found": 7
     },
     "spotify": {
-      "unique_artists": 35,
-      "linked": 27,
+      "unique_artists": 31,
+      "linked": 25,
       "venue": 0,
-      "api": 27,
+      "api": 25,
       "feed": 0,
-      "shows_with_link": 27
+      "shows_with_link": 25
     }
   }
 }

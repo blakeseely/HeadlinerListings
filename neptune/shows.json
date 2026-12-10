@@ -7,7 +7,7 @@
   "metro": "Seattle",
   "neighborhood": "University District",
   "address": "1312 NE 41st St",
-  "schema": 7,
+  "schema": 8,
   "field_hints": {
     "event_type": "controlled",
     "needs_review": "bool",
@@ -27,6 +27,7 @@
     "age_rating": "free_string",
     "note": "free_string",
     "description": "free_string",
+    "artist_bio": "free_string",
     "artist.name": "free_string",
     "artist.apple_music": "url",
     "artist.spotify": "url",
@@ -36,40 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-09",
-  "count": 98,
+  "scraped_at": "2026-12-10",
+  "count": 100,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Tiny Habits",
-          "apple_music": "https://music.apple.com/us/artist/tiny-habits/1643949763",
-          "spotify": "https://open.spotify.com/artist/2QYdqWGgRorVkA8cJMMdrn",
-          "confidence": 1.0,
-          "matched": "Tiny Habits",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "The Keepers Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-09",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/tiny-habits/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/tiny-habits/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -99,7 +69,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -130,7 +101,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -161,7 +133,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -192,7 +165,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "For two decades, Pokey LaFarge has walked his own effortlessly cool road as an exceptionally iconoclastic troubadour – forthright, genuine, and markedly keen to put it all out there. Rent Money now sees him pushing forward yet again in what can be safely declared his finest collection to date, both as an heartfelt expression of personal experience and as no-nonsense social commentary. With its twanging guitars, plucky rhythms, and undeniably captivating melodies, the album soars and swings, its joyous refrains belying the inescapable undercurrent of constant worry and angst that permeates these troubled times. As always, the Illinois native deftly traverses the genre boundaries, seamlessly integrating the myriad strains of 20th-century American music with a freewheeling command of earnest songcraft, inspired performance, and subversive creativity. Rent Money stands tall as an indisputable high-water mark for Pokey LaFarge – a defining collection from a one-of-a-kind artist of rare ingenuity and uncommon candor, now as ever, determinedly crafting a sure-footed brand of deeply human music all his own.“People are always going to tell you what they think you should play,” says Pokey LaFarge, “what you should sing about, how you should sound, how you should look, how you should act. And I’ve always just been like, nah. Nope. I’ve just completely gone my own way, and hopefully I’ve been honest and authentic in the process.“I’m just trying to make music that AI can’t replicate. Things are so homogenized right now. That’s what I’m really, really, really resistant to, especially when it comes to music. I’m not going to do it. I’m not going to conform.”"
     },
     {
       "event_type": "music",
@@ -234,7 +208,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "The premise of the podcast Criminal has always been to tell stories about people \"who’ve done wrong, been wronged, or gotten caught somewhere in the middle.\" In this all-new, intimate, and darkly funny show, host Phoebe Judge tells those stories about herself and the people she loves. Growing up in an eccentric, unpredictable family in Chicago, Judge began discovering family secrets. Judge shares how those secrets have shaped her life - including the work she does as a journalist and host of a true crime podcast.Phoebe Judge is the host and co-creator of Criminal, This is Love, and Phoebe Reads a Mystery. Criminal was named the “best true crime podcast of all time” by Entertainment Weekly, while The New York Times has called it a “venerated series” that has “grown only more impressive with time.” This Is Love has been named one of the year’s best podcasts by Time, which wrote that “listening can feel like a contact high,” and has been praised by The Guardian as “beautifully paced, with memorable details.” Previously, Phoebe was a host at WUNC North Carolina Public Radio, a producer for The Story with Dick Gordon, and a reporter based on the Mississippi Gulf Coast. She covered the BP oil spill and the aftermath of Hurricane Katrina for Mississippi Public Broadcasting and National Public Radio. Phoebe’s work has won multiple Edward R. Murrow and Associated Press awards."
     },
     {
       "event_type": "other",
@@ -265,7 +240,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Your beloved holi-gay tradition returns to the Pacific Northwest for THREE NIGHTS ONLY! In 2024, Kitten N’ Lou ushered in a bombastic new chapter of this iconic production at the glorious and historic Neptune Theatre…and are thrilled to return this December! JINGLE ALL THE GAY promises to deliver up a heaping helping of comfort and joy at a time when we need it most…laugh, cry and revel in the power of live theater and community! This deliciously queer and delectably extravagant confection is guaranteed to make even the most stubborn yuletides gay. Each year brings new surprises and this December we are excited to welcome some fabulous new icons to the stage! Described as \"UNAPOLOGETICALLY JOYFUL\" (The Stranger) and \"A HILARIOUS CELEBRATION OF CHOSEN FAMILY\" (EverOUT), Jingle All The Gay often sells out in advance, so we advise reserving your tickets early.Featuring an all-star cast of burlesque, cabaret, dance, drag, and musical luminaries:* KITTEN N' LOU (New Orleans)* CHERDONNA (Seattle) * JEEZ LOUEEZ (New Orleans)* LOLA VAN ELLA (New Orleans)* LAVEAU CONTRAIRE (New Orleans)* CÉSAR PINZON (Seattle)* REDBONE (San Francisco)* TITO BONITO (Los Angeles)* VICTORIA DEVILLE (Minneapolis)* KYLIE MOONCAKES (Seattle)* MARIA TOPCATT (NYC/NJ)Prices start from $40 (not including fees)Select a VIP seat ($105), and in addition to securing the best seats in the house, you’ll enjoy:-Access to a VIP ONLY bar line with a dedicated bartender offering up a fully stocked bar!-VIP ONLY bar line menu includes a Specialty Custom Cocktail for purchase! -Complimentary coat check for your festive frocks!-Complimentary popcorn to snack on!-A special gift from the Jingle All The Gay cast!Praise for Kitten N' Lou Productions:\"Jingle All the Gay's cast F*cking Sleighs!\" (The Stranger)\"Passion and camp that's otherwise missing in Seattle's theater scene...\" (The Stranger)“Continues to spark joy every season” (The Stranger)\"BRILLIANTLY DERANGED\" (TimeOut New York)“Icons!” (The Australian Times)“…"
     },
     {
       "event_type": "other",
@@ -296,7 +272,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Your beloved holi-gay tradition returns to the Pacific Northwest for THREE NIGHTS ONLY! In 2024, Kitten N’ Lou ushered in a bombastic new chapter of this iconic production at the glorious and historic Neptune Theatre…and are thrilled to return this December! JINGLE ALL THE GAY promises to deliver up a heaping helping of comfort and joy at a time when we need it most…laugh, cry and revel in the power of live theater and community! This deliciously queer and delectably extravagant confection is guaranteed to make even the most stubborn yuletides gay. Each year brings new surprises and this December we are excited to welcome some fabulous new icons to the stage! Described as \"UNAPOLOGETICALLY JOYFUL\" (The Stranger) and \"A HILARIOUS CELEBRATION OF CHOSEN FAMILY\" (EverOUT), Jingle All The Gay often sells out in advance, so we advise reserving your tickets early.Featuring an all-star cast of burlesque, cabaret, dance, drag, and musical luminaries:* KITTEN N' LOU (New Orleans)* CHERDONNA (Seattle) * JEEZ LOUEEZ (New Orleans)* LOLA VAN ELLA (New Orleans)* LAVEAU CONTRAIRE (New Orleans)* CÉSAR PINZON (Seattle)* REDBONE (San Francisco)* TITO BONITO (Los Angeles)* VICTORIA DEVILLE (Minneapolis)* KYLIE MOONCAKES (Seattle)* MARIA TOPCATT (NYC/NJ)Prices start from $40 (not including fees)Select a VIP seat ($105), and in addition to securing the best seats in the house, you’ll enjoy:-Access to a VIP ONLY bar line with a dedicated bartender offering up a fully stocked bar!-VIP ONLY bar line menu includes a Specialty Custom Cocktail for purchase! -Complimentary coat check for your festive frocks!-Complimentary popcorn to snack on!-A special gift from the Jingle All The Gay cast!Praise for Kitten N' Lou Productions:\"Jingle All the Gay's cast F*cking Sleighs!\" (The Stranger)\"Passion and camp that's otherwise missing in Seattle's theater scene...\" (The Stranger)“Continues to spark joy every season” (The Stranger)\"BRILLIANTLY DERANGED\" (TimeOut New York)“Icons!” (The Australian Times)“…"
     },
     {
       "event_type": "other",
@@ -327,7 +304,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Your beloved holi-gay tradition returns to the Pacific Northwest for THREE NIGHTS ONLY! In 2024, Kitten N’ Lou ushered in a bombastic new chapter of this iconic production at the glorious and historic Neptune Theatre…and are thrilled to return this December! JINGLE ALL THE GAY promises to deliver up a heaping helping of comfort and joy at a time when we need it most…laugh, cry and revel in the power of live theater and community! This deliciously queer and delectably extravagant confection is guaranteed to make even the most stubborn yuletides gay. Each year brings new surprises and this December we are excited to welcome some fabulous new icons to the stage! Described as \"UNAPOLOGETICALLY JOYFUL\" (The Stranger) and \"A HILARIOUS CELEBRATION OF CHOSEN FAMILY\" (EverOUT), Jingle All The Gay often sells out in advance, so we advise reserving your tickets early.Featuring an all-star cast of burlesque, cabaret, dance, drag, and musical luminaries:* KITTEN N' LOU (New Orleans)* CHERDONNA (Seattle) * JEEZ LOUEEZ (New Orleans)* LOLA VAN ELLA (New Orleans)* LAVEAU CONTRAIRE (New Orleans)* CÉSAR PINZON (Seattle)* REDBONE (San Francisco)* TITO BONITO (Los Angeles)* VICTORIA DEVILLE (Minneapolis)* KYLIE MOONCAKES (Seattle)* MARIA TOPCATT (NYC/NJ)Prices start from $40 (not including fees)Select a VIP seat ($105), and in addition to securing the best seats in the house, you’ll enjoy:-Access to a VIP ONLY bar line with a dedicated bartender offering up a fully stocked bar!-VIP ONLY bar line menu includes a Specialty Custom Cocktail for purchase! -Complimentary coat check for your festive frocks!-Complimentary popcorn to snack on!-A special gift from the Jingle All The Gay cast!Praise for Kitten N' Lou Productions:\"Jingle All the Gay's cast F*cking Sleighs!\" (The Stranger)\"Passion and camp that's otherwise missing in Seattle's theater scene...\" (The Stranger)“Continues to spark joy every season” (The Stranger)\"BRILLIANTLY DERANGED\" (TimeOut New York)“Icons!” (The Australian Times)“…"
     },
     {
       "event_type": "other",
@@ -358,7 +336,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Your beloved holi-gay tradition returns to the Pacific Northwest for THREE NIGHTS ONLY! In 2024, Kitten N’ Lou ushered in a bombastic new chapter of this iconic production at the glorious and historic Neptune Theatre…and are thrilled to return this December! JINGLE ALL THE GAY promises to deliver up a heaping helping of comfort and joy at a time when we need it most…laugh, cry and revel in the power of live theater and community! This deliciously queer and delectably extravagant confection is guaranteed to make even the most stubborn yuletides gay. Each year brings new surprises and this December we are excited to welcome some fabulous new icons to the stage! Described as \"UNAPOLOGETICALLY JOYFUL\" (The Stranger) and \"A HILARIOUS CELEBRATION OF CHOSEN FAMILY\" (EverOUT), Jingle All The Gay often sells out in advance, so we advise reserving your tickets early.Featuring an all-star cast of burlesque, cabaret, dance, drag, and musical luminaries:* KITTEN N' LOU (New Orleans)* CHERDONNA (Seattle) * JEEZ LOUEEZ (New Orleans)* LOLA VAN ELLA (New Orleans)* LAVEAU CONTRAIRE (New Orleans)* CÉSAR PINZON (Seattle)* REDBONE (San Francisco)* TITO BONITO (Los Angeles)* VICTORIA DEVILLE (Minneapolis)* KYLIE MOONCAKES (Seattle)* MARIA TOPCATT (NYC/NJ)Prices start from $40 (not including fees)Select a VIP seat ($105), and in addition to securing the best seats in the house, you’ll enjoy:-Access to a VIP ONLY bar line with a dedicated bartender offering up a fully stocked bar!-VIP ONLY bar line menu includes a Specialty Custom Cocktail for purchase! -Complimentary coat check for your festive frocks!-Complimentary popcorn to snack on!-A special gift from the Jingle All The Gay cast!Praise for Kitten N' Lou Productions:\"Jingle All the Gay's cast F*cking Sleighs!\" (The Stranger)\"Passion and camp that's otherwise missing in Seattle's theater scene...\" (The Stranger)“Continues to spark joy every season” (The Stranger)\"BRILLIANTLY DERANGED\" (TimeOut New York)“Icons!” (The Australian Times)“…"
     },
     {
       "event_type": "music",
@@ -389,7 +368,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -420,7 +400,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -451,7 +432,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -482,7 +464,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -513,7 +496,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -544,7 +528,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -575,7 +560,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -606,7 +592,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -637,7 +624,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays."
     },
     {
       "event_type": "music",
@@ -668,7 +656,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This New Year's Eve, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling’s New Year’s Extravaganza. Every good New Year’s party is sure to include a toast, so find the nearest cocktail or five and prepare for an evening of unforgettable wonder, wit, and whimsy.Lucy is braving the chilly air to bring her signature charm, magic, and mischief from screen to stage for one fantastic final night of the year. After all, New Year’s Eve is the perfect opportunity to reflect on all the naughty decisions of our past, and look forward to even worse ones yet to come. Ring in the New Year a little extra fabulous with Lucy Darling’s New Year’s Extravaganza."
     },
     {
       "event_type": "music",
@@ -699,7 +688,8 @@
       "room": null,
       "age_rating": "21+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "This New Year's Eve, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling’s New Year’s Extravaganza. Every good New Year’s party is sure to include a toast, so find the nearest cocktail or five and prepare for an evening of unforgettable wonder, wit, and whimsy.Lucy is braving the chilly air to bring her signature charm, magic, and mischief from screen to stage for one fantastic final night of the year. After all, New Year’s Eve is the perfect opportunity to reflect on all the naughty decisions of our past, and look forward to even worse ones yet to come. Ring in the New Year a little extra fabulous with Lucy Darling’s New Year’s Extravaganza."
     },
     {
       "event_type": "music",
@@ -741,7 +731,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Something organic has been blooming from Asbury Park, New Jersey, and is now making its way around the world. Dogs In A Pile, a band of five twenty somethings with old souls and limitless chops, is waking people up to the timeless and ineffable joys of psychedelic-tinged jazz-funk rock n’ roll. This is one of the busiest touring bands of today, averaging 130 live shows per year since 2022. The road has become their creative engine, generating a rapidly growing catalog of original tunes. Distroid, the band’s newest album, is a 10-song collection featuring long-awaited studio versions of some of the Dogs’ most beloved repertoire. Dogs In A Pile is guitarist Jimmy Law, guitarist Brian Murray, keyboardist Jeremy Kaplan, bassist Sam Lucid, and drummer Joe Babick. In addition, the Dogs In A Pile community includes the Dog Pound, the group’s extended family of fans across the country. Besides being a lyric from the Grateful Dead song, “He’s Gone,” the name “Dogs In A Pile” is an apt description of the five-piece band’s stylistic breadth. The sonic image it conjures is a heap of storyteller Americana, bluegrass, jazz improvisation, eccentric instrumental excursions, pop-rock sophistication, and deep-pocket grooves, ranging from funk to Latin to reggae and beyond. Distroid features material that has already become staples of the band’s live show. These studio renditions have afforded the group a chance to present the compositions just how they envision them. Distroid offers a cross-section of the Dogs In A Pile essence, tight and tuneful four-minute funk and jazz informed psych-rock songs, and then sprawling 15-minute compositions with intricate unison lines, agile genre-jumping, and dazzling improvisation."
     },
     {
       "event_type": "music",
@@ -782,7 +773,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -813,26 +805,27 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Pigs on the Wing’s 2026-2027 tour reimagines the classic Pink Floyd ‘Live at Pompeii’ performance + much more! Pigs on the Wing turns 20 this year and continues the celebration with a very special live performance inspired by Pink Floyd’s iconic 1972 concert film, ‘Live at Pompeii’, plus a full second set of classic hits and fan favorites."
     },
     {
       "event_type": "music",
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "POD MEETS WORLD",
+          "name": "Doc Meets World",
           "apple_music": null,
           "spotify": null,
-          "confidence": 0.69,
+          "confidence": 0.621,
           "matched": null,
-          "apple_label": "no confident match (closest: Boy Meets Girl @ 69%)",
-          "spotify_label": "no confident match (closest: P.O.D. @ 29%)",
+          "apple_label": "no confident match (closest: Bad Meets Evil @ 62%)",
+          "spotify_label": "no confident match (closest: Shiloh Meets World @ 70%)",
           "spotify_source": null
         }
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "DOC MEETS WORLD",
+      "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-01-17",
@@ -844,7 +837,40 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Red Hot Floor Show",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Red Hot Org @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-25",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/the-red-hot-floor-show/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/the-red-hot-floor-show/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "And a little mischief…Astro Lab Productions invites you to slip on your best cocktail attire, grab a loved one, and join us for The Red Hot Floor Show at the Neptune Theatre on Monday, January 25. The evening blends vintage glamour with sharp, irreverent comedy. Expect the unexpected as we put a fresh spin on the classic big band song-and-dance variety show.Hosted by the hilarious Rebecca Davis and the captivating Yusef Seevers, the show features 11 of Seattle’s top singers and dancers and a 10-piece live band. Together, they serve up sexy Broadway favorites, contemporary musical comedy, and silky jazz—with a twist of mischief."
     },
     {
       "event_type": "music",
@@ -896,7 +922,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "On their fifth studio album, War Of Being, TesseracT return with a career-high release that is their most conceptual, dynamic and sonically complex to date. The story revolves around an inter-dimensional journey undertaken by two characters (ex and el), within The Strangeland, a world made to reflect the socio-economic state Of our own. Throughout its hour-long run time, the band treat listeners to sprawling atmospherics, impassioned vocal performances from Daniel Tompkins and atom bomb level heavy riffs. The band have long been an innovative entity and with War Of Being prove they have become masters of a truly unique sound. Recorded at Middle Farm Studios in the UK, co-produced and engineered by the band and Peter Miles (Dodie, Sylosis, Architects) along with long-time collaborator Katherine Marsh of Choir Noir (Bring Me The Horizon, Architects, Marillion). Assisting with additional programming and production, the band were joined by Randy Slaugh (Periphery, Architects, Devin Townsend). With additional engineering by Forrester Savell (Karnivool). War Of Being is TesseracT's defining moment, one that will be remembered as the beginning of a new era for this forward-thinking, dynamic band."
     },
     {
       "event_type": "music",
@@ -927,7 +954,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Celebrating the 25th anniversary of Tanto Tempo and its remastered release, Bebel Gilberto revisits the album that helped define her international career in a sophisticated and intimate live setting. Accompanied by guitar, drums, percussion, and electronic beats, and joined by a local DJ in each city, she brings renewed emotional and sonic depth to the songs that captured audiences around the world. The performance highlights the album's signature elements - iconic songs, understated arrangements, warm organic grooves, and Bebel's unmistakable whisper-soft voice - while making room for subtle reinterpretations and moments of improvisation. Born in New York and raised in Brazil as part of one of Brazilian music's most iconic families, Bebel has forged her own artistic path. She later returned to New York, where collaborations with artists such as David Byrne, Caetano Veloso, and Thievery Corporation helped shape her distinctive sound and establish her international career. More than a concert, this celebration returns to the essence of Tanto Tempo: timeless, intimate, and deeply personal. One of the most intimate and unmissable live music experiences of the summer."
     },
     {
       "event_type": "music",
@@ -969,7 +997,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "FRUITION’S FINAL TOURAs Fruition releases its eighth studio album, Something More, via Bloodshot Records, the acclaimed Americana band is also announcing plans to step away from touring following the scheduled tour dates, which now extend through January 2027. More than 15 years together, building a grassroots audience with stacked vocal harmonies and collaborative, song-driven Americana, this is American roots music at its broadest and boldest — a melting pot of rock, soul, folk, and pop.Produced by Grammy winner Tucker Martine (The Decemberists. My Morning Jacket), “this album is the culmination of almost two decades of making music as Fruition,” explains Jay Cobb Anderson. Asked about the mission behind Something More, Kellen Asebroek shares: “We set out to show the world what we’ve learned along the way, both musically and personally, but perhaps more importantly, this album makes a point to be honest about the things we’ve had to UNLEARN. The truth of this album is found in kicking old habits, letting go of control, interrogating our motives, and approaching each session with fearless, open hearts.”"
     },
     {
       "event_type": "comedy",
@@ -1000,7 +1029,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Ray Lau is a Cantonese American stand-up comedian known for his unique blend of playful storytelling and sharp, relatable humor. His work has reached millions online, resonating with audiences for its lighthearted yet distinctive perspective. He was recently featured on Netflix’s Funny AF with Kevin Hart and selected for the prestigious Netflix Introducing showcase. Ray performs at venues and festivals nationwide."
     },
     {
       "event_type": "comedy",
@@ -1031,7 +1061,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Ray Lau is a Cantonese American stand-up comedian known for his unique blend of playful storytelling and sharp, relatable humor. His work has reached millions online, resonating with audiences for its lighthearted yet distinctive perspective. He was recently featured on Netflix’s Funny AF with Kevin Hart and selected for the prestigious Netflix Introducing showcase. Ray performs at venues and festivals nationwide."
     },
     {
       "event_type": "music",
@@ -1062,7 +1093,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Obsessed with The Real Housewives? Summer House? All things Bravo? We're here to help. Winner of the 2026 iHeartPodcast Award for Best TV Podcast, Watch What Crappens is the top destination for Bravo recaps, gossip, and shadiness. We air five times a week — but nothing compares to catching us live in a room full of fellow Bravo fans. Hosts Ben Mandelker and Ronnie Karam are taking the show back on the road — join them as they dissect nearly every detail of every show on Bravo, live in your city."
     },
     {
       "event_type": "music",
@@ -1104,7 +1136,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1135,7 +1168,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Jason Cheny is a Taiwanese American stand up comedian based in Los Angeles. His upcoming Hulu half-hour special, produced by Kevin Hart and Hartbeat, premieres January 2027. Named one of Forbes Top AAPI Comedians to Watch, Jason is a regular at premier comedy clubs including The Improv and Comedy Cellar, and headlines sold-out shows around the world."
     },
     {
       "event_type": "comedy",
@@ -1166,7 +1200,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Jason Cheny is a Taiwanese American stand up comedian based in Los Angeles. His upcoming Hulu half-hour special, produced by Kevin Hart and Hartbeat, premieres January 2027. Named one of Forbes Top AAPI Comedians to Watch, Jason is a regular at premier comedy clubs including The Improv and Comedy Cellar, and headlines sold-out shows around the world."
     },
     {
       "event_type": "music",
@@ -1197,7 +1232,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Shannon, an award winning and acclaimed actor/director/musician, and Narducy (Bob Mould Band, Superchunk, Sunny Day Real Estate, Verböten, Split Single) have been collaborating for the last thirteen years, playing entire albums by some of their favorite artists such as Neil Young, The Modern Lovers, Bob Dylan, The Smiths, and T. Rex at various Chicago clubs. After a successful show in July 2023 at Chicago’s Metro honoring the 40th anniversary of R.E.M.’s Murmur, which included a guest appearance from R.E.M.’s own Mike Mills, what was initially planned as a one-off performance evolved into the pair’s first-ever tour. In the years since, Shannon & Narducy have toured celebrating R.E.M.’s 1985 album, Fables of the Reconstruction, and 1986’s Lifes Rich Pageant. On Document, Shannon says: “This is the album that introduced me to the band. If you had told me when I was a kid that some day I’d get up on stage and perform it, I wouldn’t be able to comprehend, probably even believe, that…Feels like it was recorded yesterday to address the calamity of tomorrow…a pinnacle of songwriting and craftsmanship unseen beforehand and unmatched…that is until the next R.E.M. record, as always.” Narducy adds: “When I was sixteen, my friends and I drove from Evanston to Madison— probably looking for trouble. I walked into a record store and saw a new R.E.M. album on display. It was the first R.E.M. record I purchased. The first song was ‘Finest Worksong’ and I felt deeply connected to the music, the lyrics, the energy. I cannot wait to join the band to play these songs.”"
     },
     {
       "event_type": "music",
@@ -1239,7 +1275,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Richard Thompson’s musical influence cannot be overstated. Having co-founded the groundbreaking group Fairport Convention as a teenager in the ‘60s, he and his bandmates invented the distinctive strain of British Folk Rock. He left the group by the age of21 which was followed by a decade long musical partnership with his then-wife Linda, to over 30 years as a highly successful solo artist. In 2011, Thompson received an OBE (Order of the British Empire) personally bestowed upon him by Queen Elizabeth II at Buckingham Palace. The Los Angeles Times called him “the finest rock songwriter after Dylan and the best electric guitarist since Hendrix” and Rolling Stone has named him one of the Top 100 Guitarists of All Time. He has received lifetime achievement awards for songwriting from the BBC Radio 2 Awards, the Americana Music Association, and was awarded the prestigious Ivor Novello Award. His song “1952 Vincent Black Lightning” was named one of TIME Magazine’s “100 Greatest Songs Since 1923.”A wide range of musicians have recorded Thompson’s songs including Robert Plant, Elvis Costello, R.E.M., Sleater-Kinney, Del McCoury, Bonnie Raitt, Tom Jones, David Byrne, Don Henley, Los Lobos, and many more. His massive body of work includes many Grammy nominated albums as well as numerous soundtracks, including Werner Herzog’s Grizzly Man and 2019’sThe Cold Blue. His genre defying mastery of both acoustic and electric guitar along with engaging energy and onstage wit continue to earn him new fans and a place as one of the most distinctive virtuosos and writers in Folk Rock history."
     },
     {
       "event_type": "music",
@@ -1270,7 +1307,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1301,7 +1339,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1332,7 +1371,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Take A Chance On MANIA......and you won’t be disappointed! Mania the ABBA Tribute has successfully toured every continent in the world and has played over 3,000 live concerts in over 35 countries. Recent highlights included a second run in London’s West End where the show performed for a month in the iconic Shaftesbury Theatre, London in May 2021. The show also enjoyed an 80-date sell-out USA National tour in 2022/2023, Mania continues in its quest to bring the music of the Swedish ’Supergroup’ to millions of fans, old and new! Featuring an extraordinary cast of talented musicians and performers, Mania: The ABBA Tribute delivers an authentic and unforgettable tribute to the legendary Swedish band that has captured the hearts of fans for generations. With stunning costumes, energetic choreography, and impeccable musicianship, Mania: The ABBA Tribute recreates the magic of ABBA's music in all its glory. From \"Dancing Queen\" to \"Waterloo,\" \"Mamma Mia\" to \"Take a Chance on Me,\" the band performs all of ABBA's greatest hits with passion and precision, transporting audiences back to the disco era of the 1970s. The upcoming tour promises to be an unforgettable experience for fans of ABBA and lovers of great music. With stunning visuals, electrifying performances, and all of ABBA's greatest hits, Mania: The ABBA Tribute is a hit with audiences worldwide and Maniacs who return every year!"
     },
     {
       "event_type": "music",
@@ -1374,7 +1414,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "The Movement has been winning the hearts and minds of alt-reggae fans since their inception in 2003. Drawing inspiration from Sublime, 311, Slightly Stoopid, and John Brown's Body, they've made a name for themselves as reggae shapeshifters with a foundation of insightful lyrics and heavy drum and bass. Today the band consists of founding member, lead vocalist and guitarist Joshua Swain , bassist Jason Schmidt , drummer Gary Jackson , keyboardist/multi-instrumentalist Matt Goodwin, and saxophonist/percussionist Kyle Jerome . Their seventh studio album, Ways Of The World (2019) debuted at #1 in the Billboard Reggae Chart, and remained in the Top 10 for more than 40 consecutive weeks. The band’s ninth studio album VISIONS – out July 18, 2025 on the band’s R4RE Records imprint – features collaborations with Stick Figure, The Elovaters, 311, Tribal Seeds, and The Green. With VISIONS, Swain charts a celestial and cerebral path through the cosmos, and straight into the consciousness, leaving a renewed sense of wonder and purpose. As always for The Movement, the only path is forward; pushing the boundaries and the future of alternative reggae."
     },
     {
       "event_type": "comedy",
@@ -1405,7 +1446,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Introducing Denny Love, a Los Angeles–based actor and comedian whose career seamlessly bridges prestige television, live comedy, and viral digital culture. A celebrated alumnus of DePaul University’s renowned Theatre School, Denny first broke through with a standout performance in Hulu’s Looking for Alaska, a critically acclaimed series boasting a 92% Rotten Tomatoes rating. He went on to appear in two seasons of Taylor Sheridan’s hit Paramount+ drama Mayor of Kingstown, further solidifying his dramatic range. Beyond the screen, Denny is a commanding live performer who has shared stages with comedy heavyweights like Chris D’Elia and delivered memorable sets opening for Theo Von. As a key cast member of @KevinLangue’s viral YouTube and TikTok content, he has helped build a digital powerhouse of over 4.47 million subscribers and more than 2 billion views worldwide.Denny Love’s live stand up presence is rapidly becoming one of the most exciting forces in comedy. He’s been taking the comedy scene by storm by performing at the most coveted venues in and around the LA area, across the country and internationally.Most notably; The Laugh Factory, The Comedy Store, Improv, Haha Comedy Club, Comedy Chateau, Jam in the Van, Don’t Tell Comedy, Can’t Even, and many more. He recently headlined at the Tokyo Comedy Bar in Tokyo, Japan and ROR Comedy Club in Osaka, Japan. Denny was seen on stages all across America and Canada while on tour with Chris D’elia and most recently in Las Vegas with Theo Von. In 2026, he takes the stage at Netflix Is a Joke, solidifying his place among the most sought-after rising voices in entertainment. This summer, he joins the Kevin Langue Show as a key performer on an ambitious 18- city national theatre tour, bringing his sharp timing and undeniable charisma to audiences across the country. Building on that momentum, Denny will launch his first headlining tour in Fall 2026, marking a major milestone as he steps fully into his own spotlight."
     },
     {
       "event_type": "music",
@@ -1447,7 +1489,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "The Bouncing Souls are something of a punk rock institution. The band have been consistently churning out their beloved brand of anthemic punk since 1989, and have earned an intensely loyal fanbase with tireless touring and an unrelenting love of making music. As the band approached the creation of their tenth full length, they sought to make a record that captured the spirit of their earlier work, while incorporating who they are today. That record is Simplicity and its 13 tracks of undeniably infectious punk rock prove that The Bouncing Souls have a lot more to say. In making Simplicity, The Bouncing Souls set out to write songs that, first and foremost, would translate into the live environment. With over 20 years worth of anthems under their collective belt, it's a challenge to write a setlist that incorporates newer material, but Simplicity's many standouts are more than up to the task. Next, the band enlisted the help of producer John Seymour, who manned the mixing boards for their fan favorite LPs How ISpent My Summer Vacation and Anchors Aweigh, to record the album with all of the raw energy of the live performance. The production of Simplicity perfectly embodies the band's bite and power, the driving guitars, prominent bass, rock-solid drums, and soaring vocals all cutting through with no unneeded studio shine. From speedy hardcore-influenced ragers, to comparatively tender punk ballads, Simplicity's dynamics show every side of The Bouncing Souls. On Simplicity, The Bouncing Souls do what so few long-running bands are able to accomplish: they utilize all of the skills and lessons that come from over 20 years of making music, while still capturing the reckless spontaneity of their past work. That delicate balance can only be found if there's a sincerity in the songs that comes from genuine love of playing music together, and The Bouncing Souls have that in spades."
     },
     {
       "event_type": "music",
@@ -1478,7 +1521,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Part concert, part dance party: Nordic Pop is an unstoppable evening of magical music from the North. An all-star ensemble of local musicians from the Seattle pop, classical, and experimental music scenes channel the music of Lykke Li, Aurora, Björk, Sigur Rós, Laufey, and more. This evening is the perfect fit for families of all kinds and all ages (5+ recommended). Dressing up is encouraged! Dance away the February darkness with us. With the Borealis String Quartet:Quinn Price & Alina To, violinErin Wight, violaRose Bellini, cello Splinter Percussion:Mitchell BeckStorm BenjaminRebekah Ko Featured singers:Sarah RudinoffNik SingletonAli GriggsIris KymmJeanie Marinella Sound by Julian MartlewLights by Jay McAleer Production design by Tania KupczakProduction management by Clare HatloMusic arrangements by Rose Bellini and Storm Benjamin Concept & production by Erin Jorgensen Explore more Performing Arts Series programs"
     },
     {
       "event_type": "music",
@@ -1509,7 +1553,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1540,7 +1585,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Multi-JUNO nominated alternative-pop band Valley have amassed more than 1.2 billion global streams and built a devoted international fanbase with their signature blend of nostalgic hooks, heartfelt songwriting, and high-energy live shows. Following the success of their Gold-certified hit “Like 1999” and acclaimed album Water the Flowers, Pray for a Garden, the band return with “Vending Machine,” a playful, nostalgic alt-pop anthem that marks the start of an exciting new era.Known for electrifying performances, Valley have appeared at major festivals including Boston Calling, Governors Ball, Osheaga, and Festival d’été de Québec, opened for Post Malone in front of 80,000+ fans, made their U.S. late-night TV debut on The Late Show with Stephen Colbert, and sold out their 2024 North American headline tour."
     },
     {
       "event_type": "comedy",
@@ -1571,7 +1617,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "A Seattle native now suffering in Southern California, Dustin Nickerson is an in demand comic on the rise. In 2020, he released his debut comedy special Overwhelmed which is currently one of the highest rated specials on Amazon Prime Video. In addition, he’s been featured on The Tonight Show with Jimmy Fallon, Comedy Central and Netflix on Kevin Hart’s Hart of the City, The Late Late Show with James Corden, and is a regular on After Midnight with Taylor Tomlinson. Online, his stand-up clips and jokes have received hundreds of millions of views and his podcast, Don’t Make Me Come Back There, has over 3 million downloads. He’s also the author of How to be Married be Married to Melissa, an Amazon #1 New Release published by Harper Collins in June 2022. Dustin describes himself as “the world’s most average person” but is far from it when on stage. He brings you into his life through his jokes about the struggles of parenting, marriage, and being generally annoyed by most people. At 40 years old, Dustin has been married for 20 years and has three kids. This makes Dustin one of the most unique voices in the comedy scene."
     },
     {
       "event_type": "comedy",
@@ -1602,7 +1649,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "A Seattle native now suffering in Southern California, Dustin Nickerson is an in demand comic on the rise. In 2020, he released his debut comedy special Overwhelmed which is currently one of the highest rated specials on Amazon Prime Video. In addition, he’s been featured on The Tonight Show with Jimmy Fallon, Comedy Central and Netflix on Kevin Hart’s Hart of the City, The Late Late Show with James Corden, and is a regular on After Midnight with Taylor Tomlinson. Online, his stand-up clips and jokes have received hundreds of millions of views and his podcast, Don’t Make Me Come Back There, has over 3 million downloads. He’s also the author of How to be Married be Married to Melissa, an Amazon #1 New Release published by Harper Collins in June 2022. Dustin describes himself as “the world’s most average person” but is far from it when on stage. He brings you into his life through his jokes about the struggles of parenting, marriage, and being generally annoyed by most people. At 40 years old, Dustin has been married for 20 years and has three kids. This makes Dustin one of the most unique voices in the comedy scene."
     },
     {
       "event_type": "comedy",
@@ -1633,7 +1681,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Michael Kosta is an Emmy winning Host on The Daily Show for Comedy Central. He can also currently be seen in Tracy Morgan’s new NBC series The Rise and Fall of Reggie Dinkins.He is well known for his numerous late-night appearances on The Tonight Show, Conan, Seth Meyers, and @midnight. His one-hour Comedy Central stand-up special: Michael Kosta: Detroit. NY. LA. is now streaming on Paramount + and YouTube.A former professional tennis player, he now hosts the podcast Tennis Anyone, contributes to the Tennis Channel, and published the memoir Lucky Loser, chronicling his path from the court to comedy."
     },
     {
       "event_type": "comedy",
@@ -1664,7 +1713,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Michael Kosta is an Emmy winning Host on The Daily Show for Comedy Central. He can also currently be seen in Tracy Morgan’s new NBC series The Rise and Fall of Reggie Dinkins.He is well known for his numerous late-night appearances on The Tonight Show, Conan, Seth Meyers, and @midnight. His one-hour Comedy Central stand-up special: Michael Kosta: Detroit. NY. LA. is now streaming on Paramount + and YouTube.A former professional tennis player, he now hosts the podcast Tennis Anyone, contributes to the Tennis Channel, and published the memoir Lucky Loser, chronicling his path from the court to comedy."
     },
     {
       "event_type": "music",
@@ -1695,7 +1745,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Two-time Grammy Award–winning bassist Oteil Burbridge has spent more than three decades touring and recording at the highest level of modern music. Most recently known for his role in Dead & Company, helping carry forward the Grateful Dead legacy for a new generation. Oteil tours extensively with Oteil & Friends, and is also a member of The Toy Factory Project, honoring the legacy of guitarist Toy Caldwell. A founding member of the early ’90s Southern jazz-fusion group Col. Bruce Hampton & the Aquarium Rescue Unit, Oteil later became the longest-tenured bassist in the history of The Allman Brothers Band. On May 1, 2026, Oteil will release a new collaborative album with vocalist Lamar Williams Jr. titled ‘The Offering’ - recorded in December 2024 at Iceland’s Flóki Studios and produced by Soulive co-founder Alan Evans. ‘The Offering’ centers on melody, groove, and message rather than genre, weaving together Southern soul, gospel harmonies, improvisational rock, and African-rooted rhythms, all anchored by Burbridge’s banjo explorations and song-driven ensemble approach. First single “The Way We Rise” is out now via Flóki Studios."
     },
     {
       "event_type": "comedy",
@@ -1726,7 +1777,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "From a childhood fascination with a simple tarot deck to the stages of the world, Peter Antoniou has built a career on turning the impossible into unforgettable theatre. At age 9, Peter Antoniou picked up his first tarot deck and an X-Men comic and started on his path to figure out how your mind works. Guided by his fortune-telling aunt, Peter honed his mind-reading skills learning from tarot readers, psychics, wizards, magicians, hypnotists, and psychologists all with the childhood goal of being a telepathic superhero. You might’ve seen him as a headliner in Las Vegas, on TV and radio across the country, going viral across all social media, or touring his comedy show to sell-out crowds. Today, his performances weave together razor-sharp comedy, profound audience connection, and stunning moments that give you the experience of being in an episode of The Twilight Zone."
     },
     {
       "event_type": "music",
@@ -1757,7 +1809,8 @@
       "room": null,
       "age_rating": "18+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Leaving Dublin, Ireland where he was born and raised until the age of 22, David got drunk on travel and never quite hit sobriety of it. He has lived and worked in twelve countries and visited over seventy. His shows draw on his wide travels, cultural observations, attempts at language study, (occasional) international drinking session(s) and being a mildly confused immigrant. David is the winner of the prestigious annual San Francisco Comedy Competition, (previous finalists include Robin Williams, Ellen DeGeneres and Dana Carvey) and runner-up in the Moth’s largest US Grandslam storytelling competition. Also a bestselling writer, David recorded his debut special Documented for Dry Bar Comedy in 2019, and his follow up Cultural Appreciation in 2023. He has been featured on TED.com, Sirius XM, Just For Laughs, Netflix is a Joke Festival, The Irish Independent, RTE’s Late Late Show, Inc, NPR, and the Huffington Post among others. A festival favorite, David's videos have also gone viral many times over with over 800 million views and a social following of over 2 million people."
     },
     {
       "event_type": "other",
@@ -1788,7 +1841,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Norman Blake and Raymond McGinley have been making music together in Teenage Fanclub for 37 years, and while some parts of being in a band have gotten easier with time, the simplest things can still trip them up. According to Blake, “It’s difficult when it comes to, y’know, coming up with a name for an album. Especially after you’ve made 12 of them.” Teenage Fanclub’s 13th album Do Not Dare To Dream — out October 9, 2026 on Merge Records — takes its name from one of Blake’s songs on the record, “I Do Not Dare To Dream,” an infectious anthemic song driven by ringing acoustic guitars, joined at the end by duelling electric guitars that wrap around each other like a reassuring hug. Blake says that the title is meant to mock those memes that urge people to “dare to dream,” which to him are “kind of ridiculous… I don’t think the world works that way.” And yet, just like the song that inspired its name, Do Not Dare To Dream is in no way a gloomy or pessimistic record. Like 2023’s Nothing Lasts Forever, Teenage Fanclub’s 13th album is full of songs that are calmly resolute, taking stock of the fraught state of the world without succumbing to despair. “I Do Not Dare To Dream” describes how it feels when hopelessness becomes a habit, but it does so in a way that offers comfort. Blake’s warm, organ-washed midtempo ballad “Day In The Sun” and McGinley’s “Over And Over” (a haunting and hypnotic song that evokes the harmonies of songs and hymns from centuries ago) both speak to how everyone can find a renewed sense of purpose by opening their hearts. Raymond: “We can still be cheerful and optimistic in the face of things not being great, you know? My parents’ generation lived in Glasgow when there were bombs falling out of the sky. And here we are, however many years later. Things change.” Blake says that just like his “Day In The Sun,” the album-opener “There Was You” (a classic “I was lost but now I’m found” song, setting the tone for the album with its relaxed rhythm and sin…"
     },
     {
       "event_type": "music",
@@ -1819,7 +1873,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1861,7 +1916,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -1892,7 +1948,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Grateful Drag are the world’s first and only drag-infused Grateful Dead tribute band, born in Tennessee in 2023 as a joyful, defiant response to anti-drag legislation. What began as a one-night experiment quickly sold out, caught the attention of Rolling Stone and the San Francisco Chronicle, and grew into an all-star, Nashville-based roots collective.Blending high-octane late 70's / early 80's Dead sound Dead energy with powerhouse female vocals, BERTHA delivers the classic two-set, three-hour Grateful Dead experience complete with fresh setlists every night. Each show also features local drag or burlesque performers and raises funds for LGBTQ+ organizations, turning every performance into both a celebration and a cause.Equal parts jam-band devotion and queer joy, BERTHA has first-timers and Deadheads alike waving that flag wide and bi.BERTHA: Grateful Drag has partnered with PLUS1 to support the Lavender Rights Project and their work creating a world in which the Black and Indigenous gender diverse communities are at the forefront of liberation."
     },
     {
       "event_type": "music",
@@ -1923,7 +1980,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "comedy",
@@ -1954,7 +2012,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "The UK’s leading political comic Nish Kumar – co-host of hugely popular podcast Pod Save the UK, former host of axed BBC show The Mash Report, and one of Taskmaster’s greatest losers – is back on tour across North America, with a formidable batch of passionate, progressive stand-up for the ages. The world is in chaos. Inequality is widening, autocracy is rising and political parties are collapsing. In these divided times, what the world desperately needs is Angry Humour From a Really Nice Guy (in many ways it's actually the last thing the world needs, but it's what it's getting so tough luck). Nish Kumar was named one of the 50 Best Comedians of the 21st Century by both The Guardian and The Telegraph newspapers in the UK, with his previous tour playing to sold out crowds across the UK, North America, Australasia and mainland Europe."
     },
     {
       "event_type": "music",
@@ -1985,7 +2044,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2016,7 +2076,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "There are a lot of musical influences and sources that Daniel Donato has drawn on during his career and that inform his latest album, Horizon (Retrace Music), his second all-original album. But within those, Donato has carved out a unique and individualized spot for himself, one that speaks to the deep American music heritage that inspires him and that he’s pushing towards the future with inspired, intentional vigor. He calls it Cosmic Country, a moniker that’s both self-descriptive and a statement of purpose. It’s an organic rock band aesthetic with plenty of roadhouse twang; a showcase for Donato’s instrumental virtuosity and facility for melodically infectious songcraft. Bridging Nashville and the Great West, Kentucky and mid-60s northern California, tie-dye and plaid, it’s a world of his own, and a wide world of musical adventure at that. While growing up in Nashville his father, who turned his young son on to music of all genres, suggested the fledgling and industriously minded (even at just 14) artist start busking in Nashville’s lower Broadway area and outside concerts, for eight hours at a time on the weekends. One night, the two happened by Robert’s Western World where legendary honky-tonk local mainstay the Don Kelly Band were performing. Donato eventually became a member of the band, playing four hours a night at Robert’s (464 shows in total). Horizons is the follow up to 2023’s Reflector, which received critical acclaim from a wide range of press, including No Depression, Glide Magazine, Magnet Magazine, and more. Donato the subject of features in Rolling Stone, UPROXX, Garden & Gun and Relix. Daniel Donato’s Cosmic Country made their network television debut on CBS Saturday Morning and appeared on The Late Show with Stephen Colbert’s #LateShowMeMusic online series. The whole package of player, singer, writer and band leader are in place. Three albums in, Daniel Donato’s Cosmic Country, featuring Nathan “Sugarlegg” Aronowitz (keyboards/guitars/vocals),…"
     },
     {
       "event_type": "comedy",
@@ -2047,7 +2108,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Will Burkart is a Los Angeles based stand up comedian and actor whose crowd work has made him one of the most recognizable comedians online. His stand up clips have amassed Will over 2 million followers and more than 500 million views.Since launching his first nationwide tour in 2023, Will has sold out clubs and theaters across the country, headlined in the Netflix Is a Joke Festival, and released his debut comedy special, \"Warm Regards\" in 2025. His shows combine a sharp, joke driven set with quick witted, unpredictable crowd work - making no two performances quite the same."
     },
     {
       "event_type": "music",
@@ -2078,7 +2140,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2109,7 +2172,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "The last few years have been transformative for Nate Amos. Between delivering breakout records both as a solo artist — under his This Is Lorelei moniker — and with his band Water From Your Eyes, sold out shows across multiple continents, to seeing some of today’s most influential artists cover his songs, the ascending songwriter has found his stride. As the first This Is Lorelei album for Matador Records, The Singer in My Band takes the building blocks of the Great American Songbook and twists those elemental pieces into new shapes, at once both strangely familiar and endearingly offbeat in Amos’ signature style. Written while touring the globe in support of releases from both his bands, The Singer in My Band arrives as the first true ‘road record’ in Amos’ discography. “The ideas incubated while daydreaming in the car without access to any instruments,” he recalls, “so instead of being home and writing on the guitar or a computer, they developed slowly and subconsciously, existing as a sort of intangible thing while looking out the van window.” 2024’s Box for Buddy, Box for Star was Amos’ first attempt at an intentionally written full-length solo album, tackling newfound sobriety through a roving tongue-in-cheek take on musical personas, all strained through Amos’ genre-agnostic lens. It was a critical and word-of-mouth success, spawning a deluxe version with covers and collaborations including MJ Lenderman, Hayley Williams, Jeff Tweedy, Cameron Winter and many more. The Singer in My Band came together in the same apartment Amos has produced much of his music, with final touches made at his parents’ house in St. Johnsbury, Vermont. Amos engineered, produced, and performed everything on Singer, save for a blistering banjo lead on the title track courtesy of his father, bluegrass musician Bob Amos, and the occasional vocals from his sister Sarah Amos and partner Al Nardo. “They’re three people who had a fundamental impact on what this album was to begin with, and th…"
     },
     {
       "event_type": "other",
@@ -2140,7 +2204,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "One of Canada’s finest artists, Bruce Cockburn has enjoyed an illustrious career shaped by politics, spirituality, and musical diversity. His remarkable journey has seen him embrace folk, jazz, rock, and worldbeat styles while travelling to such far-flung places as Guatemala, Mali, Mozambique, and Nepal, and writing memorable songs about his ever-expanding world of wonders. “My job,” he explains, “is to try and trap the spirit of things in the scratches of pen on paper and the pulling of notes out of metal.” That scratching and pulling has earned Cockburn high praise as an exceptional songwriter and a revered guitarist. His songs of romance, protest, and spiritual discovery are among the best to have emerged from Canada over the last 40 years. His guitar playing, both acoustic and electric, has placed him in the company of the world’s top instrumentalists. And he remains deeply respected for his activism on issues from native rights and land mines to the environment and Third World debt, working for organizations such as Oxfam, Amnesty International, Doctors Without Borders, and Friends of the Earth. Throughout his career, Cockburn has deftly captured the joy, pain, fear, and faith of human experience in song. Whether singing about retreating to the country or going up against chaos, tackling imperialist lies or embracing ecclesiastical truths, he has always expressed a tough yet hopeful stance: to kick at the darkness till it bleeds daylight. “We can’t settle for things as they are,” he once warned. “If you don’t tackle the problems, they’re going to get worse.” For his many achievements, the Ottawa-born artist has been honoured with 12 Juno Awards, an induction into the Canadian Music Hall of Fame, and a Governor General’s Performing Arts Award, and has been made an Officer of the Order of Canada. But he never rests on his laurels. “I’d rather think about what I’m going to do next,” says Cockburn. “My models for graceful aging are guys like John Lee Hooker and Mi…"
     },
     {
       "event_type": "other",
@@ -2171,7 +2236,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "One of Canada’s finest artists, Bruce Cockburn has enjoyed an illustrious career shaped by politics, spirituality, and musical diversity. His remarkable journey has seen him embrace folk, jazz, rock, and worldbeat styles while travelling to such far-flung places as Guatemala, Mali, Mozambique, and Nepal, and writing memorable songs about his ever-expanding world of wonders. “My job,” he explains, “is to try and trap the spirit of things in the scratches of pen on paper and the pulling of notes out of metal.” That scratching and pulling has earned Cockburn high praise as an exceptional songwriter and a revered guitarist. His songs of romance, protest, and spiritual discovery are among the best to have emerged from Canada over the last 40 years. His guitar playing, both acoustic and electric, has placed him in the company of the world’s top instrumentalists. And he remains deeply respected for his activism on issues from native rights and land mines to the environment and Third World debt, working for organizations such as Oxfam, Amnesty International, Doctors Without Borders, and Friends of the Earth. Throughout his career, Cockburn has deftly captured the joy, pain, fear, and faith of human experience in song. Whether singing about retreating to the country or going up against chaos, tackling imperialist lies or embracing ecclesiastical truths, he has always expressed a tough yet hopeful stance: to kick at the darkness till it bleeds daylight. “We can’t settle for things as they are,” he once warned. “If you don’t tackle the problems, they’re going to get worse.” For his many achievements, the Ottawa-born artist has been honoured with 12 Juno Awards, an induction into the Canadian Music Hall of Fame, and a Governor General’s Performing Arts Award, and has been made an Officer of the Order of Canada. But he never rests on his laurels. “I’d rather think about what I’m going to do next,” says Cockburn. “My models for graceful aging are guys like John Lee Hooker and Mi…"
     },
     {
       "event_type": "music",
@@ -2202,7 +2268,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Since forming in 2003 at school in their hometown of St Albans, UK, Enter Shikari have, thus far, released seven full-length studio albums; TAKE TO THE SKIES (2007), COMMON DREADS (2009), A FLASH FLOOD OF COLOUR (2012), THE MINDSWEEP (2015), THE SPARK (2017). NOTHING IS TRUE & EVERYTHING IS POSSIBLE (2020), and A KISS FOR THE WHOLE WORLD. All seven albums debuted in the UK Album Chart top 5 “midweeks”, with 2023’s A Kiss For The Whole World finally scoring the band their first ever UK Official Album Chart #1 record. Summer 2025 saw the release of the band’s WEMBLEY. LONDON. 17th FEBRUARY 2024, a 2LP / Digital album recorded live the band’s show at Wembley Arena on their A Kiss For The Whole World UK arena tour. Enter Shikari have been recipients of multiple awards and topped many a magazine reader’s poll, picking up “Best Live Band’ gongs like there’s no tomorrow, as well as a plethora of ‘Best UK Artist’ and ‘Best Album’ statuettes, from the likes of Kerrang!, Rock Sound, the Heavy Music Awards and NME. Summer 2020 saw the band announce a partnership / shirt sponsorship with local football team St Albans City FC. Frontman / songwriter / producer Rou Reynolds has published four books with Faber Music, the most recent (and most ambitious) being a ‘A Treatise On Possibility’ in the summer of 2021. As well as the Rou Reynolds authored publications, in October 2022 Faber Music also published ‘Standing Like Statues – The Enter Shikari Biography’ written by Kerrang! Magazine editor Luke Morton. Enter Shikari have played somewhere in the region of 3000 live shows around the globe, including three headline arena-sized tours in the UK, substantial UK / Europe arena supports in their early career with The Prodigy, Linkin Park and 30 Seconds To Mars, and more big and small festivals worldwide than it would be possible to list fully in the space available in this document. In May 2023, Enter Shikari headlined the UK’s Slam Dunk Festival in Hertfordshire and Leeds, before annou…"
     },
     {
       "event_type": "music",
@@ -2233,7 +2300,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Thirty-five years ago, a posse of University of Buffalo-based musician-friends got together to play music. Out of freewheeling sessions bursting with bold, genre-defying creativity and tongue-in-cheek humor, a 6-headed monster named moe. emerged. Decades later, moe.’s tireless work ethic, DIY resourcefulness, infectious songwriting, and highly-engaged fanbase—the Famoe.ly—have enabled the sextet to earn a successful career. Yet, the guys have never rested on their laurels as “jam band pioneers.” They average 100 shows per year, and regularly release vital new music, including the band’s latest album, Circle of Giants (ATO), its 13th release. Circle of Giants was almost all tracked when bassist/vocalist Rob Derhak’s 25-year-old son died tragically, but it’s no downer. Visceral and vulnerable, the 10-collection confronts life’s challenges with grace, humor, hard-fought wisdom, and jaw-dropping musicality. Creatively-invigorated by the addition of keyboardist Nate Wilson to the full-time lineup, moe. has created a milestone album while processing an unfathomable loss. moe. is a brotherhood, featuring Derhak, Schnier, guitarist/vocalist Chuck Garvey, drummer Vinnie Amico, percussionist/vibraphonist Jim Loughlin, and keyboardist Nate Wilson. The six-piece band came up in the primordial pouch of the early jam band scene, alongside Blues Traveler, Spin Doctors, Widespread Panic, and Phish. Lauded by American Songwriter for its “mind-bending musicality,” moe. is beloved for its sonic adventurousness, unbridled showmanship, and its witty and insightful songwriting. NYS Music has said: “moe. has redefined what’s possible within the genre, leaving a lasting impact and challenging listeners to rethink the limits of musical expression.” Since releasing its foundational album, Fatboy, in 1992, moe. has issued a vast and varied series of now-classic records. Select studio album highlights include 1998’s Tin Cans & Car Tires; 2004’s Wormwood; 2007’s The Conch (which reached #1 on…"
     },
     {
       "event_type": "music",
@@ -2264,7 +2332,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "One of the most lyrical and intimate voices of contemporary jazz piano, Brad Mehldau has forged a unique path, which embodies the essence of jazz exploration, classical romanticism and pop allure. From critical acclaim as a bandleader to major international exposure in collaborations with Pat Metheny, Renee Fleming, and Joshua Redman, Mehldau continues to garner numerous awards and admiration from both jazz purists and music enthusiasts alike. His forays into melding musical idioms, in both trio and solo settings, has seen brilliant re-workings of songs by contemporary songwriters like The Beatles, Cole Porter, Radiohead, Paul Simon, Gershwin and Nick Drake; alongside the ever-evolving breadth of his own significant catalogue of original compositions. With his self-proclaimed affection for popular music and classical training, “Mehldau is the most influential jazz pianist of the last 20 years” (The New York Times). Explore more Performing Arts Series programs"
     },
     {
       "event_type": "music",
@@ -2295,7 +2364,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Sona Jobarteh is the first professional female Kora virtuoso to come from any of the West African Griot dynasties. Her lineage carries a formidable reputation for renowned Kora masters, most notable amongst these are her grandfather Amadu Bansang Jobarteh and her cousin, the legendary Toumani Diabaté. Sona is reputed for her skill as an instrumentalist, her distinctive voice, infectious melodies and her grace onstage, and she has rapidly achieved international success as a top class performer. The demand for Sona Jobarteh’s live performances has rocket in recent years, and 2019 saw her perform at some of the world’s most renowned festivals and venues such as the Hollywood Bowl in LA, WOMAD in Australia and New Zealand and Symphony Space in New York City, whilst also performing all over Europe, in China, Africa and Canada. Sona has the unique ability to touch audiences from all over the world and from all backgrounds and cultures, whilst also commanding the attention of sitting presidents and royalty alike. As a vocalist, Sona has featured in award-winning films such as the Hollywood movie Mandela: Long Walk to Freedom and The First Grader – the latter winning the “Discovery of the Year” prize at the Hollywood World Soundtrack Awards in 2012."
     },
     {
       "event_type": "comedy",
@@ -2326,7 +2396,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2357,7 +2428,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Two decades into their existence, Elder remain an anomaly in the underground rock scene - a rare band with the ability to absorb and shed influences from a myriad of genres without falling into pastiche or losing their own identity. Their new record Through Zero is a strong reaffirmation of a commitment to pushing boundaries in the world of heavy rock and cements the group’s status as leaders of the pack in heavy psychedelic rock.Elder has long since mastered crushing riffs, melodic jaunts, progressive patterns, hypnotic grooves and ethereal atmosphere along their path of music-making in the past twenty years. On Through Zero, Elder takes these years of experience and forms possibly their most immediate and engaging record to date, while allowing seeds from outside the sphere of rock music to take root and bloom within their progressive framework. Listeners will find familiar elements of new textures, sequences, and sounds alongside Elder’s iconic take on heavy rock. As always, every spin reveals new details.Recorded in Berlin across several months between tours in 2025, Through Zero is the first album which the band not only produced but also co-mixed together with longtime collaborator Richard Behrens. The album sounds more like a full extension of the band’s creative intentions than ever before.Elder was founded sometime around 2006 or so - nobody remembers exactly - in a small coastal town in Massachusetts by three longtime friends with a passion for heavy downtuned music. Over the years, the band has gained a guitarist, lost a drummer, relocated (mostly) from the States to Germany, played hundreds of shows from small clubs to arenas across the world and released six full-length albums, four EPs and two live records. Though this pedigree isn’t a requirement for anything, the twists and turns along the group’s winding road to today might explain the group’s refusal to stagnate."
     },
     {
       "event_type": "comedy",
@@ -2388,7 +2460,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Ari Matti is an Estonian-born stand-up comedian known for his bold, high-energy style, sharp observational humor, and effortless charm on stage. Blending his Eastern European roots with global experiences, Ari has been entertaining audiences around the world for over 12 years with stories about growing up in Eastern Europe and his unique point of view on life. He has performed across the United States, the UK, Europe, Canada, Asia, and Australia, including a successful year in Vancouver, Canada. Back home in Estonia, Ari made comedy history with his 2021 tour, selling over 20,000 tickets. Following that Ari travelled to the United States to explore the opportunities in the American comedy scene. Now enjoying his time as a regular comedian on the world’s #1 live podcast Kill Tony at Joe Rogan’s Comedy Mothership and has also performed at Kill Tony Live in Madison Square Garden in 2024 and 2025. His Eastern European charm, fearless perspective, and electric stage presence continue to turn heads in Austin’s fast-growing comedy scene."
     },
     {
       "event_type": "comedy",
@@ -2419,7 +2492,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Ari Matti is an Estonian-born stand-up comedian known for his bold, high-energy style, sharp observational humor, and effortless charm on stage. Blending his Eastern European roots with global experiences, Ari has been entertaining audiences around the world for over 12 years with stories about growing up in Eastern Europe and his unique point of view on life. He has performed across the United States, the UK, Europe, Canada, Asia, and Australia, including a successful year in Vancouver, Canada. Back home in Estonia, Ari made comedy history with his 2021 tour, selling over 20,000 tickets. Following that Ari travelled to the United States to explore the opportunities in the American comedy scene. Now enjoying his time as a regular comedian on the world’s #1 live podcast Kill Tony at Joe Rogan’s Comedy Mothership and has also performed at Kill Tony Live in Madison Square Garden in 2024 and 2025. His Eastern European charm, fearless perspective, and electric stage presence continue to turn heads in Austin’s fast-growing comedy scene."
     },
     {
       "event_type": "music",
@@ -2450,7 +2524,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2481,7 +2556,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "On the night of the Fourth of July, fireworks over Mei Semones’ Brooklyn block were competing with something more primal. Up and down the street, dogs answered each burst with a long, ragged howl of their own. Semones, alone in her apartment with her guitar while the rest of the city celebrated outside, found she didn’t mind the solitude. The howling struck her less as a cry for help than as a kind of greeting: proof that she was never really by herself, not with music always keeping her company. By morning, she had the seed of the title track for her sophomore album, Howl. “Sometimes making music feels like howling into the universe,” Semones says. “I make music because I like it, because it feels instinctual — but it also connects me to people close and far. I like to think of this music as my howl.” It’s a title that might invite a familiar story of pressure and release, but Semones sees songwriting differently. Nothing was bottled up, she says, waiting to come pouring out. Music is simply something she does, every day, because it feels natural to her. That idea runs through Howl, an album that embraces the full range of her experiences rather than settling into a single emotional register. Tenderness and joy coexist with grief, self-doubt and memories of loss — the same range audible in a sound that can move from delicate fingerpicking to distorted, rhythmically restless swells within a single song. At 26, the Brooklyn-based Japanese American guitarist and singer-songwriter — already named an Artist to Watch by The New York Times and Stereogum, and Artist You Need to Know by Rolling Stone and The FADER — has developed a sound that brings together jazz, bossa nova, samba and grungy math rock without treating any of them as separate worlds. Her bilingual songwriting works in much the same way. Few songwriters weave between languages as naturally as Semones does, slipping between English and Japanese within the same song — sometimes the same line — and letting bot…"
     },
     {
       "event_type": "music",
@@ -2512,7 +2588,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2554,7 +2631,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "CG5 (born Charlie Green) is a name you may recognize from the iconic “Probably because I am CG5” TikTok sound, seen and liked by millions. The 27-year-old singer/songwriter, producer, and multi-instrumentalist from Arizona has built one of the internet’s largest independent music audiences, anchored by a YouTube channel that touts over 10.9 million subscribers and more than 4 billion views, making CG5 one of the platform’s leading music creators. To date, CG5 has amassed billions of streams across platforms, with 2.6+ million monthly listeners on Spotify and fan-favorite singles including “Sleep Well,” “I See a Dreamer,” “Dancin’,” “THX,” “Lonely King,” “4GET,” “Vibrant Eyes,” “Good To Be Alive,” “Listen To The Music,” and “Break Out The Box.” On TikTok, where he has over 5.2 million followers, his songs have inspired more than 7.6 million video creations. Charlie captivates fans with his original compositions, remixes, and covers inspired by viral memes, TV shows, original concepts, and video games such as Dream SMP, Five Nights at Freddy’s (FNaF), Cuphead, Among Us, etc. His YouTube channel found its stride in 2017, driven by the success of his FNaF tracks like “I Got No Time (Remix),” “Labyrinth,” and the Bendy and the Ink Machine-inspired track “Amen,” establishing him as a FNaF community pioneer. Simultaneously, his single “Absolutely Anything,” boasting over 7.2 million video creations, was hand-picked by Warner Music Group’s imprint label Spinnin’ Records for redistribution, in turn, marking the artist’s first commercial success. In 2026, Charlie won the fan-voted Webby Award for Individual Creator – Art, Culture & Music, and his storytelling now extends beyond music with Project U Move, an analog horror project he created. On October 16, 2026, CG5 released GAMER, his second full-length album and his most personal project yet, via Virgin Music. True to his roots, each track is built around a favorite video game soundtrack, paired with glitchy, hyperpop-leani…"
     },
     {
       "event_type": "comedy",
@@ -2585,7 +2663,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Kelsey Cook is the daughter of an International Yo-Yo Champion and a Professional Foosball player, which gave her zero chance of having a normal career one day. Kelsey's newest Netflix stand-up special \"Happy Hour\" reached the Top 5 Most Watched TV Shows in the U.S. in its first week. Her 2025 special \"Mark Your Territory\" debuted on Hulu and YouTube, and recently crossed 1.7 million views. Her first special \"The Hustler\" has amassed over 4.4 million views, also residing on Hulu and YouTube. She's performed on The Tonight Show with Jimmy Fallon multiple times, and has also appeared on Good Morning America, CBS' After Midnight, CBS' The Talk, Comedy Central's This is Not Happening, EPIX's Unprotected Sets, and more. She is currently on \"Reasonable Bedtime Tour,\" headlining over 40 cities across the country. Kelsey also co-hosts the Pretend Problems Podcast with her husband and fellow comedian, Chad Daniels. Her foosball web-series Wrists of Fury currently has over twenty episodes where Kelsey hustles fellow comedians who don't know she's a World Champion foosball player."
     },
     {
       "event_type": "music",
@@ -2616,7 +2695,40 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Jacob Banks is a Nigerian-born, UK based musician, singer and songwriter. He got his start in music in 2012 and has since collaborated with A$AP Rocky, Nas, Grace Carter, Tobe Nwigwe, Louis The Child, X Ambassador, LP Giobbi and Chase & Status, among others. Banks has headlined tours across five continents, performed at Coachella, Lollapalooza, Osheaga, BottleRock, Montreux Jazz Festival and AFROPUNK, and supported Sam Smith, Imagine Dragons, Alicia Keys, Mary J. Blige and Emeli Sandé. His television and online performances include Jimmy Kimmel Live!, Ellen, Late Night with Seth Meyers, COLORS and France’s Taratata. Banks recorded a stripped-back piano version of “Big Rich Town” for the series finale of Power. His music has also appeared in FIFA, Creed 2, The Equalizer 2, Transformers, Lucifer, Fifty Shades Freed, Suits and Quantico. His work has been covered by Billboard, Rolling Stone, The New York Times, The Telegraph, Wonderland, Notion, Hypebeast and Clash."
+    },
+    {
+      "event_type": "comedy",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Nataly Aukar",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Natalia Natchan @ 59%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-08",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/nataly-aukar/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/nataly-aukar/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Nataly Aukar is a Lebanese born and raised writer and performer based in NYC. As a stand-up comic, Nataly has toured the world headlining sold out theaters across the US, Europe and the Middle East. She was featured in the Netflix is a Joke Festival as part of the “Introducing…” showcase and on Don’t Tell Comedy. Nataly can be seen in the Netflix feature The Life List, directed by Adam Brooks and just wrapped the indie feature Skit written and directed by Badr Mastrouq and Des Lombardo. She was also recently featured on Vulture's 2025 \"The Comedians You Should and Will Know of 2025.\" Nataly is touring her brand new hour around North America, Europe, the Middle East and Australia."
     },
     {
       "event_type": "music",
@@ -2647,7 +2759,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Conor Oberst started his first band at the age of 13 and has been releasing music since 1993. Over the next three decades, he’s released cassette-only recordings, split 7-inches, and two dozen albums of uncommon insight, detail, and political awareness with his band Bright Eyes, under his own name, as a member of Desaparecidos, as leader of the The Mystic Valley Band, with the Monsters of Folk supergroup, and in Better Oblivion Community Center with Phoebe Bridgers. “I have always believed there’s salvation through music and love. At least for me. It’s gotten me through the worst of things. But I want it to be that way for the people who listen to it, too,” explains Oberst. “I feel I always make an attempt, even when writing what is a pretty depressing number, to sew some silver lining into it. I think the secret to happiness is making yourself believe that happiness is possible. The first step in overcoming anything is to believe that you can do it. So in my songs there’s always a point where something pulls you out of the hole you’re in” Over the decades, Oberst and Bright Eyes’ impact and influence have been significant throughout pop-culture, appearing in countless films and television shows. Oberst’s songs have been covered by dozens of artists including Lorde, The Killers, Mac Miller, Phoebe Bridgers, Jason Mraz and beabadoobee, and sampled by rappers like Young Thug and Lil Peep. ​For an artist that’s often been perceived as an outlier, the depth, breadth, and impact of the Conor Oberst and Bright Eyes canon is remarkable."
     },
     {
       "event_type": "music",
@@ -2678,7 +2791,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2720,7 +2834,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2751,7 +2866,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2782,7 +2898,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Self-described \"Brass House\" trio Too Many Zooz make manically kinetic instrumental music that combines avant-garde jazz, EDM, punk rock, and other traditions into their own distinctive brand of high-energy dance music. A viral sensation since they first emerged as New York subway buskers in 2013, Too Many Zooz have evolved into a globally recognized phenomenon who tour often and produce YouTube videos that have garnered millions of views. Formed in 2013 in New York City, Too Many Zooz features the talents of baritone saxophonist Leo \"Leo P\" Pellegrino, trumpeter Matt \"Doe\" Muirhead, and drummer David \"King of Sludge\" Parks. They began playing live at NYC subway stations and quickly attracted crowds with their aggressive instrumental sound and Pellegrino's ability to dance and hype the audience like a DJ while playing. In 2014, a video of the band went viral and helped set the stage for the group’s meteoric rise. In 2016, the trio released their debut album, Subway Gawdz, which featured guest spots from Kreayshawn, Armani White, members of Galactic, and Beats Antique. That same year they were featured on Beyonce’s Lemonade album, and performed with Beyonce and The Dixie Chicks at the CMA’s. Too Many Zooz have continued to release EP’s, singles, and the band’s 2024 sophomore album Retail Therapy – a 13-song chronicle of auditory subway cinema that features appearances from Moon Hooch, Thumpasaurus, Lucky Chops, and Too Many T’s. Their latest EP, Red Apple Gift Shop, features an energetic blend of Latin-inspired rhythms and their signature Brass House."
     },
     {
       "event_type": "music",
@@ -2813,7 +2930,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Enjambre has established itself as one of the most important rock bands on the Latin American scene, accumulating thousandsof faithful Enjambre listeners, who have made songs like “Dulce Soledad”, “Visita”, “Manía Cardiaca”, “Somos Ajenos”, “Vida en elEspejo”, “Sábado Perpetuo”, among others, hymns that have marked more than one generation. They are already headliners at the most important venues in Mexico, selling out tickets at the National Auditorium and thePalacio de los Deportes. He is already a star artist at the most important festivals such as P’al Norte in Monterrey, Vive Latino inCDMX, Coordenada in Guadalajara and at Pulso GNP in Querétaro. In July 2022, the Senate of the Republic awarded themrecognition for their outstanding musical career. The band has also toured extensively throughout the United States, Spain,Colombia, Peru, Argentina and Central America. The band from Fresnillo, Zacatecas, presents \"Noches de salón\" where they reinvent their greatest hits adding seven musicianensemble,. In this special concept, Enjambre will remake their songs, inspired by those Latin American rhythms of yesteryear (such asdanzón, bolero, Cuban son, among many others), which enlivened Ballroom Dances in the 40s and 50s. They kicked off 2023 in February with a 19-date tour of the United States, with sold-out shows in New York, Denver, Phoenix,Santa Ana and El Paso. In March they successfully returned for the seventh time to Vive Latino as a headliner on the main stage,between Red Hot Chili Peppers and Paul Oakenfold. During April, they returned for the second time to the San Marcos Fair inAguascalientes, filling the Foro de las Estrellas with an audience that, like the Vive Latino audience, sang along to all their songs.In April they performed for the first time in Lima, Peru, as part of the Reactívate Festival. During May they successfully visitedMetepec, Ecatepec, Orizaba, Oaxaca, arriving in Querétaro (at Festival City) on May 27. The Salón Noches Tour begins inSe…"
     },
     {
       "event_type": "comedy",
@@ -2844,7 +2962,40 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Christina Pazsitzky is a stand-up comedian, podcaster, entrepreneur and mother of two, known for her sharp, no-nonsense take on motherhood, relationships, pop culture and the realities of everyday life. A veteran of the comedy world, Christina has been performing stand-up for more than two decades. Her most recent one-hour Netflix special, Christina P: Mom Genes, examines the joys and drags of parenting, getting older and modern life through her distinctly Gen-X lens. Her previous one-hour Netflix special, Christina P: Mother Inferior, premiered in 2017, followed by a half-hour special as part of Netflix’s The Degenerates in 2018. Christina is also the longtime co-host of the hugely successful comedy podcast Your Mom’s House. Since launching in 2010, the show has become one of the most recognizable podcasts in comedy, building a devoted global audience drawn to its irreverent humor, unfiltered conversations and Christina’s unmistakable comedic point of view. Beyond comedy and podcasting, Christina has turned her longtime love of makeup into Christina P. Cosmetics, her own beauty line featuring lipsticks, liquid lipsticks, glosses and blushes. With a particular love for lipstick, Christina brings the same humor, personality and unapologetic point of view that have defined her comedy into the beauty space. Born in Windsor, Ontario to Hungarian parents and raised in Southern California, Christina began her career in entertainment in the late 1990s before establishing herself as a distinctive voice in stand-up comedy. Currently back on the road performing stand-up, Christina continues to expand her career across comedy, podcasting, beauty and beyond while raising her two sons in Austin, Texas."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Hermanos de Leche",
+          "apple_music": "https://music.apple.com/us/artist/hermanos-de-leche/1554516226",
+          "spotify": "https://open.spotify.com/artist/4lFN66qDl3oDg8RxzcbIYl",
+          "confidence": 1.0,
+          "matched": "Hermanos de Leche",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-21",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/hermanos-de-leche/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/hermanos-de-leche/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2875,7 +3026,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -2906,7 +3058,8 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Sweden-based, Australian-born Hazlett returns to the road following the success of his latest full-length album, \"last night you said you missed me\". Hazlett divulges: \"When I started this whole thing I wanted anyone who starts to listen to feel like they’re part of this whole thing with me—growing and finding ourselves along the way.” Over the past several years, Hazlett and his unique brand of Indie Folk have quietly built a devoted following through his heartfelt songwriting and captivating live performances. Whether it's an intimate clubs, historic theatre, or on festival stages around the world, his ability to create genuine connection with audiences continues to set him apart. From lush acoustic textures to stripped-back ballads, anchored by songs like “doing my best”, “Blame The Moon” and “queen of the season, each piece unfolds like a page from a well-worn journal, exploring themes of self-preservation, distance, yearning, and quiet hope. For the restless hearts, the gentle souls, and the dreamers, the live show and albums it gravitates around are both a confession and a cathartic hug. It reminds us that home is not always a place. Sometimes, it’s a song that stays a while."
     },
     {
       "event_type": "music",
@@ -2937,7 +3090,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "John Splithoff is a songwriter, singer, and multi-instrumentalist who splices together throwback soul, modern production, and laid-back pop. A native of Chicago, Splithoff began gaining momentum following the independent release of his breakout single, \"Sing to You.” Driven by a hypnotic howl, breezy guitar, and an unbreakable bounce, the track generated over 100 million streams, occupied coveted real estate on noted Spotify playlists and reached the top 8 at AC Radio, paving the way for Splithoff to continue to release music to a growing fanbase. Splithoff has toured globally as a headliner with appearances at renowned festivals from Lollapalooza to Bonnaroo, building a reputation for shows that are equal parts intimate and electric. Following the release of his sophomore album Far From Here, Splithoff is at work on his next studio album while revisiting his catalogue with fresh, stripped-back arrangements of fan-favorite songs."
     },
     {
       "event_type": "music",
@@ -2968,7 +3122,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Old Gods of Appalachia is an eldritch horror fiction podcast set in an Alternate Appalachia, a world where these mountains were never meant to be inhabited. This world feels eerily similar to the hills and hollers we’ve grown up with, but there are some tell-tale differences. Names of towns and counties may be altered. Historical events slide forward or backward in time. And then, of course, there are the monsters. Our live show includes a staged storytelling performance similar to an old time radio play, featuring show creators Steve Shell and Cam Collins, a rotating cast of professional actors, and live musical performances."
     },
     {
       "event_type": "music",
@@ -2999,7 +3154,8 @@
       "room": null,
       "age_rating": "16+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3030,7 +3186,8 @@
       "room": null,
       "age_rating": "16+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3061,7 +3218,8 @@
       "room": null,
       "age_rating": "16+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3092,7 +3250,8 @@
       "room": null,
       "age_rating": "16+",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3123,7 +3282,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": null
     },
     {
       "event_type": "music",
@@ -3154,7 +3314,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Steam Powered Giraffe is a fantastical musical project from San Diego, California that's celebrating 19 years in 2027. The group takes on the guise of a robot band helmed by three singing antique automatons and supported by workers from the fictional robotics company that made them. This quirky act combines comedic sketches, improvised banter, and most importantly, original music fused with four-part harmony, toe-tapping melodies, and robot pantomime. The show opens with a comedic pantomime performance by Jerry Hager, a San Diego mime and movement artist who trained Steam Powered Giraffe’s robot performers. Appearing as his character \"Mr. K\", Hager brings the charm of vaudeville to the stage. He also joins the band during its set as the robots’ caretaker, “Colonel” Peter A. Walter V. More than just a band, Steam Powered Giraffe is an experience that must be seen and heard by the entire family!"
     },
     {
       "event_type": "comedy",
@@ -3185,7 +3346,8 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "One of the world's most popular comedians with billions of views on his videos, Steve Hofstetter returns to Seattle with an all new set. He’s sold out shows in hundreds of cities and dozens of countries. Now is your chance to find out what the fuss is about during this no-holds-barred stand-up performance."
     },
     {
       "event_type": "music",
@@ -3227,26 +3389,27 @@
       "room": null,
       "age_rating": "All Ages",
       "note": null,
-      "description": null
+      "description": null,
+      "artist_bio": "Welcome to Night Vale Live: Attack of the Space People Cecil Palmer, host of Night Vale Community Radio, is excited to invite you all to the Night Vale Rec Center for a performance of the classic Orson Welles radio drama Attack of the Space People. He’s got a box of stuff to do foley with, some friends who agreed to act with him, and even his producer Elise on her keyboard, doing a live soundtrack. What could go wrong? Except space people actually attacking during the performance and no one believing that it’s real because they all think it’s part of Cecil’s show, obviously. But what are the chances of that happening? Attack of the Space People features Cecil Baldwin, Symphony Sanders, Jeffrey Cranor, and live music by Disparition. Both fans of the show and newcomers will be able to enjoy this stand-alone show."
     }
   ],
   "stats": {
     "event_types": {
-      "music": 73,
-      "comedy": 18,
+      "music": 74,
+      "comedy": 19,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 88,
+      "unique_artists": 90,
       "found": 73,
       "exact": 63,
       "close": 3,
       "flagged": 7,
-      "not_found": 15
+      "not_found": 17
     },
     "spotify": {
-      "unique_artists": 88,
+      "unique_artists": 90,
       "linked": 69,
       "venue": 0,
       "api": 69,
