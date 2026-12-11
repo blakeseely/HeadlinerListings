@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-11",
   "count": 45,
   "shows": [
     {
@@ -179,8 +179,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Alia Atkins",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: ALIA LARA @ 60%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "SF Sketchfest 2027 presents"
@@ -495,8 +506,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "August James",
+          "apple_music": "https://music.apple.com/us/artist/august-james/1517902503",
+          "spotify": "https://open.spotify.com/artist/0rDjSI5RVCPaKNcd9tUdBH",
+          "confidence": 1.0,
+          "matched": "August James",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Live Nation presents"
@@ -653,7 +675,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/destroyer-solo-swedish-american-hall-tickets/15081903?pl=cdn&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale soon",
       "event_page": "https://cafedunord.com/shows/2027-02-21-destroyer",
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
@@ -857,7 +879,7 @@
       "doors": "5:30 pm",
       "show_time": "6:30 pm",
       "ticket_link": "https://www.ticketweb.com/event/jason-lytle-the-sophtware-slump-swedish-american-hall-tickets/15091103?pl=cdn&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale soon",
       "event_page": "https://cafedunord.com/shows/2027-02-28-jason-lytle",
       "room": "Swedish American Hall (upstairs)",
       "age_rating": null,
@@ -1743,18 +1765,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 59,
-      "found": 58,
-      "exact": 55,
+      "unique_artists": 61,
+      "found": 59,
+      "exact": 56,
       "close": 1,
       "flagged": 2,
-      "not_found": 1
+      "not_found": 2
     },
     "spotify": {
-      "unique_artists": 59,
-      "linked": 57,
+      "unique_artists": 61,
+      "linked": 58,
       "venue": 0,
-      "api": 57,
+      "api": 58,
       "feed": 0,
       "shows_with_link": 44
     }

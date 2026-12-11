@@ -37,9 +37,41 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 30,
+  "scraped_at": "2026-12-11",
+  "count": 31,
   "shows": [
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Faith No More",
+          "apple_music": "https://music.apple.com/us/artist/faith-no-more/170077",
+          "spotify": "https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5",
+          "confidence": 1.0,
+          "matched": "Faith No More",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-18",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://faithnomore.request.ticketmaster.com/splash?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": "on sale",
+      "event_page": "https://thefoxoakland.com/events/faith-no-more-261218",
+      "room": null,
+      "age_rating": "all ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -181,13 +213,13 @@
           "spotify_source": "api"
         },
         {
-          "name": "J- Stalin",
+          "name": "J. Stalin",
           "apple_music": "https://music.apple.com/us/artist/j-stalin/251797846",
           "spotify": "https://open.spotify.com/artist/276kc3wR6o0EgYCSMiHBqz",
-          "confidence": 0.9,
+          "confidence": 1.0,
           "matched": "J. Stalin",
-          "apple_label": "close match: J. Stalin",
-          "spotify_label": "close match: J. Stalin",
+          "apple_label": null,
+          "spotify_label": null,
           "spotify_source": "api"
         },
         {
@@ -211,13 +243,13 @@
           "spotify_source": null
         },
         {
-          "name": "Music by D. Sharp",
+          "name": "Music by DJ D Sharp",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.7,
           "matched": null,
-          "apple_label": "no confident match (closest: D Sharp @ 70%)",
-          "spotify_label": "no confident match (closest: Dee Dee Sharp @ 53%)",
+          "apple_label": "no confident match (closest: Dj D Sharp @ 70%)",
+          "spotify_label": "no confident match (closest: DJ D Sharp @ 70%)",
           "spotify_source": null
         }
       ],
@@ -1285,26 +1317,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 26,
+      "music": 27,
       "comedy": 4,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 50,
-      "found": 45,
-      "exact": 39,
+      "unique_artists": 51,
+      "found": 46,
+      "exact": 41,
       "close": 2,
-      "flagged": 4,
+      "flagged": 3,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 50,
-      "linked": 45,
-      "venue": 32,
+      "unique_artists": 51,
+      "linked": 46,
+      "venue": 33,
       "api": 13,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 30
     }
   }
 }

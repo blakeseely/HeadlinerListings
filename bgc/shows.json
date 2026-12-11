@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-11",
   "count": 23,
   "shows": [
     {
@@ -386,14 +386,14 @@
           "spotify_source": "venue"
         },
         {
-          "name": "Neal Francis",
-          "apple_music": "https://music.apple.com/us/artist/neal-francis/1446638162",
-          "spotify": "https://open.spotify.com/artist/2e5y5Gs5lgnDmiY4TKLsq3",
+          "name": "Tom Hamilton",
+          "apple_music": "https://music.apple.com/us/artist/tom-hamilton/6111638",
+          "spotify": "https://open.spotify.com/artist/2IzNN3U60kdz41Yw9zj31H",
           "confidence": 1.0,
-          "matched": "Neal Francis",
+          "matched": "Tom Hamilton",
           "apple_label": null,
           "spotify_label": null,
-          "spotify_source": "venue"
+          "spotify_source": "api"
         },
         {
           "name": "John Molo",
@@ -406,6 +406,16 @@
           "spotify_source": "api"
         },
         {
+          "name": "Neal Francis",
+          "apple_music": "https://music.apple.com/us/artist/neal-francis/1446638162",
+          "spotify": "https://open.spotify.com/artist/2e5y5Gs5lgnDmiY4TKLsq3",
+          "confidence": 1.0,
+          "matched": "Neal Francis",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        },
+        {
           "name": "Cyril Neville",
           "apple_music": "https://music.apple.com/us/artist/cyril-neville/1349955",
           "spotify": "https://open.spotify.com/artist/7gZpdFerSL21Z6544jJIzI",
@@ -414,6 +424,16 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "venue"
+        },
+        {
+          "name": "Cha Wa",
+          "apple_music": "https://music.apple.com/us/artist/cha-wa/1000710891",
+          "spotify": "https://open.spotify.com/artist/18OO8F6DbNshxJbZ5ugprO",
+          "confidence": 1.0,
+          "matched": "Cha Wa",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         },
         {
           "name": "Preservation Hall Jazz Band",
@@ -828,7 +848,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketmaster.com/taemin-san-francisco-california-04-27-2027/event/1C0065780ECCE4E3?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "PRESALE 12/10",
+      "ticket_status": "on sale",
       "event_page": "https://billgrahamcivic.com/events/taemin-270426",
       "room": null,
       "age_rating": "All ages",
@@ -984,18 +1004,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 39,
-      "found": 29,
-      "exact": 28,
+      "unique_artists": 41,
+      "found": 31,
+      "exact": 30,
       "close": 0,
       "flagged": 1,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 39,
-      "linked": 30,
+      "unique_artists": 41,
+      "linked": 32,
       "venue": 27,
-      "api": 3,
+      "api": 5,
       "feed": 0,
       "shows_with_link": 14
     }

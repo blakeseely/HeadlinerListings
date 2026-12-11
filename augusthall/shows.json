@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 42,
+  "scraped_at": "2026-12-11",
+  "count": 41,
   "shows": [
     {
       "event_type": "music",
@@ -867,6 +867,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Yasuharu Takanashi",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o",
+          "confidence": 0.182,
+          "matched": null,
+          "apple_label": "no confident match (closest: Remi @ 18%)",
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-06",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/yasuharu-takanashi-san-francisco-california-03-06-2027/event/1C006588BCA5B96B",
+      "ticket_status": "on sale",
+      "event_page": "https://www.augusthallsf.com/tm-event/yasuharu-takanashi/",
+      "room": null,
+      "age_rating": "Ages 5+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "The Lemonheads",
           "apple_music": "https://music.apple.com/us/artist/the-lemonheads/312507",
           "spotify": "https://open.spotify.com/artist/6w7fc6IZlo5zwBaKT5jU1X",
@@ -1326,91 +1358,38 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Sasha Keable",
-          "apple_music": "https://music.apple.com/us/artist/sasha-keable/325850892",
-          "spotify": "https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf",
+          "name": "SiM",
+          "apple_music": "https://music.apple.com/us/artist/sim/1124210967",
+          "spotify": null,
           "confidence": 1.0,
-          "matched": "Sasha Keable",
+          "matched": "SiM",
           "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
+          "spotify_label": "no confident match (closest: Simply Red @ 46%)",
+          "spotify_source": null
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Act Right Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-04-27",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/sasha-keable-act-right-tour-san-francisco-california-04-27-2027/event/1C00656DB31EE7AD",
-      "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/sasha-keable-the-act-right-tour/",
-      "room": null,
-      "age_rating": "Ages 5+",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
+      "support_artists": [
         {
-          "name": "Jacob Banks",
-          "apple_music": "https://music.apple.com/us/artist/jacob-banks/625014171",
-          "spotify": "https://open.spotify.com/artist/0AepkoQhYvkjEzzwIcGxdV",
+          "name": "Zero 9:36",
+          "apple_music": "https://music.apple.com/us/artist/zero-9-36/1479131967",
+          "spotify": "https://open.spotify.com/artist/1V599H9vfq6hWe2hGzyzI0",
           "confidence": 1.0,
-          "matched": "Jacob Banks",
+          "matched": "Zero 9:36",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
+      "multi_artist": true,
+      "show_title": "HOOMAN WORLD TOUR,",
       "presenters": [],
       "set_format": null,
-      "date": "2027-05-05",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/jacob-banks-san-francisco-california-05-05-2027/event/1C006579E76FED66",
+      "date": "2027-04-18",
+      "doors": "6:30 pm",
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.ticketmaster.com/sim-hooman-after-all-world-tour-san-francisco-california-04-18-2027/event/1C0064AF09A75C9E",
       "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/jacob-banks/",
-      "room": null,
-      "age_rating": "Ages 5+",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Hazlett",
-          "apple_music": "https://music.apple.com/us/artist/hazlett/274443511",
-          "spotify": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH",
-          "confidence": 1.0,
-          "matched": "Hazlett",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-06-01",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/hazlett-san-francisco-california-06-01-2027/event/1C0064CBAD9F0CBD",
-      "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/hazlett/",
+      "event_page": "https://www.augusthallsf.com/tm-event/sim-hooman-world-tour/",
       "room": null,
       "age_rating": "5 and Over",
       "note": null,
@@ -1420,26 +1399,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 42,
+      "music": 41,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
       "unique_artists": 31,
-      "found": 24,
-      "exact": 23,
+      "found": 23,
+      "exact": 22,
       "close": 0,
       "flagged": 1,
-      "not_found": 7
+      "not_found": 8
     },
     "spotify": {
       "unique_artists": 31,
-      "linked": 25,
+      "linked": 24,
       "venue": 0,
-      "api": 25,
+      "api": 24,
       "feed": 0,
-      "shows_with_link": 25
+      "shows_with_link": 24
     }
   }
 }

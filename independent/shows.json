@@ -37,95 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-11",
   "count": 100,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "feeble little horse",
-          "apple_music": "https://music.apple.com/us/artist/feeble-little-horse/1564273208",
-          "spotify": "https://open.spotify.com/artist/2GJa7lPCjAB1rKXptXrfy8",
-          "confidence": 1.0,
-          "matched": "feeble little horse",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "MOP",
-          "apple_music": "https://music.apple.com/us/artist/mop/1664329629",
-          "spotify": "https://open.spotify.com/artist/4pgjEpAP1k4epnwZWmbHTf",
-          "confidence": 1.0,
-          "matched": "Mop",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "bitknot tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/feeble-little-horse/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "feeble little horse",
-          "apple_music": "https://music.apple.com/us/artist/feeble-little-horse/1564273208",
-          "spotify": "https://open.spotify.com/artist/2GJa7lPCjAB1rKXptXrfy8",
-          "confidence": 1.0,
-          "matched": "feeble little horse",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "MOP",
-          "apple_music": "https://music.apple.com/us/artist/mop/1664329629",
-          "spotify": "https://open.spotify.com/artist/4pgjEpAP1k4epnwZWmbHTf",
-          "confidence": 1.0,
-          "matched": "Mop",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "bitknot tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/feeble-little-horse-with-mop/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -565,8 +479,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Alex Unger",
+          "apple_music": "https://music.apple.com/us/artist/alex-unger/1392128957",
+          "spotify": "https://open.spotify.com/artist/1z6fTKGc5Z5Hhx70B4sxR2",
+          "confidence": 1.0,
+          "matched": "Alex Unger",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -597,8 +522,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Alex Unger",
+          "apple_music": "https://music.apple.com/us/artist/alex-unger/1392128957",
+          "spotify": "https://open.spotify.com/artist/1z6fTKGc5Z5Hhx70B4sxR2",
+          "confidence": 1.0,
+          "matched": "Alex Unger",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -2214,6 +2150,49 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Mild Universe",
+          "apple_music": "https://music.apple.com/us/artist/mild-universe/1561911754",
+          "spotify": "https://open.spotify.com/artist/5yoKxCrbs3rGiUMUuPcknJ",
+          "confidence": 1.0,
+          "matched": "Mild Universe",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Skyway Man Theodor",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/5QaXPOeFBhSwhLxrmU2ghj",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "close match: Skyway Man",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-05",
+      "doors": "8:30 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/mild-universe-the-independent-tickets/15097483?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/mild-universe/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Rayland Baxter",
           "apple_music": "https://music.apple.com/us/artist/rayland-baxter/430112023",
           "spotify": "https://open.spotify.com/artist/251UrhgNbMr15NLzQ2KyKq",
@@ -2623,6 +2602,38 @@
       "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/sophia-stel/",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Bay Ledges",
+          "apple_music": "https://music.apple.com/us/artist/bay-ledges/1102701902",
+          "spotify": "https://open.spotify.com/artist/7FhRUp59cBzPaxobsRY1Nc",
+          "confidence": 1.0,
+          "matched": "Bay Ledges",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-19",
+      "doors": "8:30 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/bay-ledges-the-independent-tickets/15104623?pl=independentsf&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://www.theindependentsf.com/tm-event/bay-ledges/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -3819,17 +3830,17 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 137,
-      "found": 121,
-      "exact": 113,
+      "unique_artists": 139,
+      "found": 122,
+      "exact": 114,
       "close": 3,
       "flagged": 5,
-      "not_found": 16
+      "not_found": 17
     },
     "spotify": {
-      "unique_artists": 137,
-      "linked": 121,
-      "venue": 90,
+      "unique_artists": 139,
+      "linked": 123,
+      "venue": 92,
       "api": 31,
       "feed": 0,
       "shows_with_link": 95

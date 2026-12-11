@@ -37,53 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 51,
+  "scraped_at": "2026-12-11",
+  "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Angine De Poitrine",
-          "apple_music": "https://music.apple.com/us/artist/angine-de-poitrine/1750092191",
-          "spotify": "https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2",
-          "confidence": 1.0,
-          "matched": "Angine de Poitrine",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Zouz",
-          "apple_music": "https://music.apple.com/us/artist/zouz/1447260841",
-          "spotify": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi",
-          "confidence": 1.0,
-          "matched": "zouz",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "True West Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/e/1058938/angine-de-poitrine-portland-mcmenamins-crystal-ballroom-hotel-portlandor",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ‘n’ roll. ABOUT Vol. 2 Repetition. Isn’t that the very essence of loop-based music? Hell no! A brisk, high-voltage album, Vol. 2 stretches the boundaries of the genre with even bolder, more dynamic structures. Its humor lies in the details, waiting to be decoded! Once again, three essential forces fuel the inspiration of the duo: acid techno, disco, and rock. ABOUT Mata Zyklek Driven by the rumble of the fifth and a breakneck tempo that exudes urgency, Mata Zyklek delivers a wild ride full of twists and turns. It unfolds like the parody of a low-budget Hollywood",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -130,7 +86,7 @@
     },
     {
       "event_type": "music",
-      "needs_review": false,
+      "needs_review": true,
       "headline_artists": [
         {
           "name": "Young the Giant",
@@ -141,6 +97,16 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Forty Foot Tall",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.7,
+          "matched": null,
+          "apple_label": "no confident match (closest: Forty Feet Tall @ 70%)",
+          "spotify_label": "no confident match (closest: Forty Feet Tall @ 70%)",
+          "spotify_source": null
         },
         {
           "name": "\"December to Remember\"",
@@ -585,7 +551,9 @@
       "support_artists": [],
       "multi_artist": true,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "Portland Folk Fest Presents"
+      ],
       "set_format": null,
       "date": "2027-01-30",
       "doors": "2:00 pm",
@@ -1361,7 +1329,7 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "Calling all vinyl lovers, music fans, collectors, and crate diggers! Get ready for a day celebrating everything music at the Portland Record Show! Explore thousands of records spanning every genre and generation, from classic rock, jazz, soul, funk, hip-hop, punk, and metal to rare finds, vintage gems, and modern releases. Whether you’re hunting for that long-lost record, adding to your collection, or just discovering the magic of vinyl, there’s something for everyone. Shop incredible selections from local and regional record dealers, dig through crates, connect with fellow collectors, and discover your next favorite album. And we’re making a party out of it! Enjoy live DJ sets spinning great tunes throughout the event while grabbing a drink from the bar. Good music, cold drinks, great records, and even better company. Whether you’re a lifelong collector, a casual listener, or just looking for a fun day out, come experience Portland’s vibrant music community. Vinyl, DJs, drinks, and good vibes. What more could you ask for? Bring your friends, bring your love for music, and we’ll see you at the Portland Record Show!",
+      "description": "Calling all vinyl lovers, music fans, collectors, and crate diggers! Get ready for a day celebrating everything music at the Portland Record Show! Explore thousands of records spanning every genre and generation, from classic rock, jazz, soul, funk, hip-hop, punk, and metal to rare finds, vintage gems, and modern releases. Whether you’re hunting for that long-lost record, adding to your collection, or just discovering the magic of vinyl, there’s something for everyone. Shop incredible selections from local and regional record dealers, dig through crates, connect with fellow collectors, and discover your next favorite album. And we’re making a party out of it! Enjoy live DJ sets spinning great tunes throughout the event while grabbing a drink from the bar. Good music, cold drinks, great records, and even better company. Whether you’re a lifelong collector, a casual listener, or just looking for a fun day out, come experience Portland’s vibrant music community. Vinyl, DJs, drinks, and good vibes. What more could you ask for? Bring your friends, bring your love for music, and we’ll see you at the Portland Record Show! Instagram: https://www.instagram.com/portlandrecordshow/",
       "artist_bio": null
     },
     {
@@ -1919,26 +1887,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 50,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 65,
+      "unique_artists": 66,
       "found": 43,
       "exact": 41,
       "close": 1,
       "flagged": 1,
-      "not_found": 22
+      "not_found": 23
     },
     "spotify": {
-      "unique_artists": 65,
+      "unique_artists": 66,
       "linked": 45,
       "venue": 0,
       "api": 45,
       "feed": 0,
-      "shows_with_link": 39
+      "shows_with_link": 38
     }
   }
 }

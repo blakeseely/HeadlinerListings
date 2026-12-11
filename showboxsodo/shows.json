@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-11",
   "count": 35,
   "shows": [
     {
@@ -55,8 +55,29 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Sir Kutz",
+          "apple_music": "https://music.apple.com/us/artist/sir-kutz/1434777327",
+          "spotify": "https://open.spotify.com/artist/0LGfkOcJGhS1ApZ2IuqfBm",
+          "confidence": 1.0,
+          "matched": "Sir Kutz",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Bambú",
+          "apple_music": "https://music.apple.com/us/artist/bambu/1531865168",
+          "spotify": "https://open.spotify.com/artist/0iPS5GpwbHSmgNXfGE674K",
+          "confidence": 1.0,
+          "matched": "Bambu",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -619,7 +640,7 @@
       "doors": "5:15 pm",
       "show_time": "6:15 pm",
       "ticket_link": "https://www.axs.com/events/1734321/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-s-t-0-u-r-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
+      "ticket_status": "coming soon",
       "event_page": "https://www.showboxpresents.com/events/detail/1734321",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -885,7 +906,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.axs.com/events/1732872/the-hu-x-apocalyptica-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
+      "ticket_status": "coming soon",
       "event_page": "https://www.showboxpresents.com/events/detail/1732872",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1152,7 +1173,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.axs.com/events/1734300/panchiko-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
+      "ticket_status": "coming soon",
       "event_page": "https://www.showboxpresents.com/events/detail/1734300",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1323,7 +1344,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.axs.com/events/1732916/carpenter-brut-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
+      "ticket_status": "coming soon",
       "event_page": "https://www.showboxpresents.com/events/detail/1732916",
       "room": null,
       "age_rating": null,
@@ -1501,18 +1522,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 60,
-      "found": 56,
-      "exact": 53,
+      "unique_artists": 62,
+      "found": 58,
+      "exact": 55,
       "close": 0,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 60,
-      "linked": 56,
+      "unique_artists": 62,
+      "linked": 58,
       "venue": 0,
-      "api": 56,
+      "api": 58,
       "feed": 0,
       "shows_with_link": 33
     }

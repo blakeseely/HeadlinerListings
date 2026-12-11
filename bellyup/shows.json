@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 122,
+  "scraped_at": "2026-12-11",
+  "count": 121,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "JD McPherson",
-          "apple_music": "https://music.apple.com/us/artist/jd-mcpherson/398896732",
-          "spotify": "https://open.spotify.com/artist/6u5mhJXgAKPTj6YVlZSPY9",
-          "confidence": 1.0,
-          "matched": "JD McPherson",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Melissa Carper",
-          "apple_music": "https://music.apple.com/us/artist/melissa-carper/1045746107",
-          "spotify": "https://open.spotify.com/artist/1VA93XBE8WfC2Nbe8xNLRX",
-          "confidence": 1.0,
-          "matched": "Melissa Carper",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "SOCKS: A Rock N' Roll Christmas Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/jd-mcpherson-socks-belly-up-tickets/14300424?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -544,7 +501,7 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/daring-greatly-and-friends-w-belly-up-tickets/14291494?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -628,7 +585,7 @@
       "doors": null,
       "show_time": "7:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/never-die-young-belly-up-tickets/14300534?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": null,
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -4669,26 +4626,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 122,
+      "music": 121,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 168,
-      "found": 126,
-      "exact": 109,
+      "unique_artists": 166,
+      "found": 124,
+      "exact": 107,
       "close": 4,
       "flagged": 13,
       "not_found": 42
     },
     "spotify": {
-      "unique_artists": 168,
-      "linked": 132,
+      "unique_artists": 166,
+      "linked": 130,
       "venue": 0,
-      "api": 132,
+      "api": 130,
       "feed": 0,
-      "shows_with_link": 93
+      "shows_with_link": 92
     }
   }
 }

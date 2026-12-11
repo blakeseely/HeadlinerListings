@@ -37,62 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 49,
+  "scraped_at": "2026-12-11",
+  "count": 48,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Spike & The Gimme Gimmes",
-          "apple_music": "https://music.apple.com/us/artist/spike-and-the-gimme-gimmes/1851589000",
-          "spotify": "https://open.spotify.com/artist/3aNYAdtAmRjvpNpIA9f3hx",
-          "confidence": 0.9,
-          "matched": "Spike and the Gimme Gimmes",
-          "apple_label": "close match: Spike and the Gimme Gimmes",
-          "spotify_label": "close match: Spike and the Gimme Gimmes",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "The Riverboat Gamblers",
-          "apple_music": "https://music.apple.com/us/artist/the-riverboat-gamblers/1697237801",
-          "spotify": "https://open.spotify.com/artist/4ZkchFuzpP4PjNW32NYVcN",
-          "confidence": 1.0,
-          "matched": "The Riverboat Gamblers",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Fan Club",
-          "apple_music": "https://music.apple.com/us/artist/fan-club/1755676198",
-          "spotify": "https://open.spotify.com/artist/2JFwkoR2ELggvyOGRlDrbb",
-          "confidence": 1.0,
-          "matched": "Fan Club",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.axs.com/events/1616994/spike-the-gimme-gimmes-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1616994",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -715,7 +662,7 @@
       "doors": "6:00 pm",
       "show_time": "6:00 pm",
       "ticket_link": "https://www.axs.com/events/1730628/earlybirds-club-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1730628",
       "room": null,
       "age_rating": "21 & Over",
@@ -1934,26 +1881,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 48,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 76,
-      "found": 70,
-      "exact": 63,
+      "unique_artists": 73,
+      "found": 67,
+      "exact": 61,
       "close": 2,
-      "flagged": 5,
+      "flagged": 4,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 76,
-      "linked": 69,
+      "unique_artists": 73,
+      "linked": 66,
       "venue": 0,
-      "api": 69,
+      "api": 66,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 44
     }
   }
 }

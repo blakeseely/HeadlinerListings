@@ -37,54 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 53,
+  "scraped_at": "2026-12-11",
+  "count": 54,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "POSTPONED: daine",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: DRAIN @ 38%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Eilish Constance",
-          "apple_music": "https://music.apple.com/us/artist/eilish-constance/1744811230",
-          "spotify": "https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj",
-          "confidence": 1.0,
-          "matched": "Eilish Constance",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Holocene and mr. harry Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/90460512/postponed-daine-w-eilish-constance-all-ages-portland-holocene?partner_id=100",
-      "ticket_status": "sold out",
-      "event_page": "https://www.holocene.org/events/2026-12-10-postponed-daine-w-eilish-constance",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": "venue JSON-LD eventStatus: EventPostponed",
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -177,7 +132,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/65149336/josie-edwards-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://www.holocene.org/events/2026-12-13-josie-edwards",
       "room": null,
       "age_rating": "All Ages",
@@ -669,6 +624,38 @@
       "ticket_link": "https://www.etix.com/ticket/p/53208442/club-slayyy-slayyyter-hyperpop-night-21-portland-holocene?partner_id=100",
       "ticket_status": "on sale",
       "event_page": "https://www.holocene.org/events/2027-01-14-club-slayyy-slayyyter-hyperpop-night",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Winter Formal! featuring musical guest Bijoux Cone, and DJ Disco Bill",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.11,
+          "matched": null,
+          "apple_label": "no confident match (closest: CONE @ 11%)",
+          "spotify_label": "no confident match (closest: Wynter Gordon @ 24%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-21",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/49076487/winter-formal-featuring-musical-guest-bijoux-cone-and-dj-disco-bill-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-01-21-winter-formal-featuring-musical-guest-bijoux-cone-and-dj-disco-bill",
       "room": null,
       "age_rating": "21+",
       "note": null,
@@ -1533,8 +1520,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Le Ren",
+          "apple_music": "https://music.apple.com/us/artist/le-ren/1436665028",
+          "spotify": "https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF",
+          "confidence": 1.0,
+          "matched": "Le Ren",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "EARLY SHOW!",
       "presenters": [
         "Holocene Presents"
@@ -1543,9 +1541,9 @@
       "date": "2027-03-20",
       "doors": "5:00 pm",
       "show_time": "6:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/62171577/helena-deland-early-show-21-portland-holocene?partner_id=100",
+      "ticket_link": "https://www.etix.com/ticket/p/62171577/helena-deland-w-le-ren-early-show-21-portland-holocene?partner_id=100",
       "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2027-03-20-helena-deland-early-show",
+      "event_page": "https://www.holocene.org/events/2027-03-20-helena-deland-w-le-ren-early-show",
       "room": null,
       "age_rating": "21+",
       "note": null,
@@ -1693,6 +1691,40 @@
       "event_page": "https://www.holocene.org/events/2027-03-31-mercury-w-softly",
       "room": null,
       "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Martin Luke Brown",
+          "apple_music": "https://music.apple.com/us/artist/martin-luke-brown/883292185",
+          "spotify": "https://open.spotify.com/artist/7L2rePM60cIztWZ7cLlskE",
+          "confidence": 1.0,
+          "matched": "Martin Luke Brown",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "EARLY SHOW!",
+      "presenters": [
+        "Holocene Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-03",
+      "doors": "5:00 pm",
+      "show_time": "6:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/32282959/martin-luke-brown-early-show-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-04-03-martin-luke-brown-early-show",
+      "room": null,
+      "age_rating": "21+",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1904,24 +1936,24 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 50,
       "comedy": 2,
       "film": 0,
       "other": 2
     },
     "apple_music": {
-      "unique_artists": 62,
-      "found": 25,
-      "exact": 24,
+      "unique_artists": 63,
+      "found": 26,
+      "exact": 25,
       "close": 0,
       "flagged": 1,
       "not_found": 37
     },
     "spotify": {
-      "unique_artists": 62,
-      "linked": 25,
+      "unique_artists": 63,
+      "linked": 26,
       "venue": 0,
-      "api": 25,
+      "api": 26,
       "feed": 0,
       "shows_with_link": 21
     }

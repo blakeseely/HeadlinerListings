@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 55,
+  "scraped_at": "2026-12-11",
+  "count": 54,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Oliver Hazard",
-          "apple_music": "https://music.apple.com/us/artist/oliver-hazard/1304041365",
-          "spotify": "https://open.spotify.com/artist/3F4iXxXxe7iazo3Jnwucng",
-          "confidence": 1.0,
-          "matched": "Oliver Hazard",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Downey Chase",
-          "apple_music": "https://music.apple.com/us/artist/downey-chase/1745817355",
-          "spotify": "https://open.spotify.com/artist/3JXZ7DSkdeW6hqJ06iNJOl",
-          "confidence": 1.0,
-          "matched": "Downey Chase",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/oliver-hazard/694276",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/oliver-hazard/694276",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1024,13 +981,13 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "HEATED RIVALRY DANCE PARTY: Return to the Cottage",
+          "name": "HEATED DANCE PARTY: The Ultimate Rivalry Night",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: The Original Off-Broadway Heated Rivalry Unauthorized Musical Parody Cast @ 41%)",
+          "spotify_label": "no confident match (closest: Heated Rivalry @ 70%)",
           "spotify_source": null
         }
       ],
@@ -1042,9 +999,9 @@
       "date": "2027-02-12",
       "doors": "8:00 pm",
       "show_time": "8:30 pm",
-      "ticket_link": "https://wl.seetickets.us/event/heated-rivalry-dance-party-return-to-the-cottage/711479",
+      "ticket_link": "https://wl.seetickets.us/event/heated-dance-party-the-ultimate-rivalry-night/711479",
       "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/heated-rivalry-dance-party-return-to-the-cottage/711479",
+      "event_page": "https://wl.seetickets.us/event/heated-dance-party-the-ultimate-rivalry-night/711479",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1811,7 +1768,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://wl.seetickets.us/event/absolutely/713652",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/absolutely/713652",
       "room": null,
       "age_rating": null,
@@ -1982,26 +1939,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 55,
+      "music": 54,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 69,
-      "found": 56,
-      "exact": 54,
+      "unique_artists": 67,
+      "found": 54,
+      "exact": 52,
       "close": 0,
       "flagged": 2,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 69,
-      "linked": 57,
+      "unique_artists": 67,
+      "linked": 55,
       "venue": 0,
-      "api": 57,
+      "api": 55,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 44
     }
   }
 }

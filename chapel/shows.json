@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 49,
+  "scraped_at": "2026-12-11",
+  "count": 52,
   "shows": [
     {
       "event_type": "music",
@@ -322,6 +322,38 @@
       "ticket_link": "https://wl.seetickets.us/event/chuck-prophet/706760?afflky=TheChapel",
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/chuck-prophet/706760?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Scientist",
+          "apple_music": "https://music.apple.com/us/artist/scientist/572706907",
+          "spotify": "https://open.spotify.com/artist/1edl5fzpdS471TaQ8Bgs3w",
+          "confidence": 1.0,
+          "matched": "Scientist",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-30",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1602,6 +1634,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "JUSTB",
+          "apple_music": "https://music.apple.com/us/artist/justb/1573699563",
+          "spotify": "https://open.spotify.com/artist/2f0bPttugNpkg34HIxBIWe",
+          "confidence": 1.0,
+          "matched": "JUSTB",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "K-POP RAVE 2027 | NORTH AMERICA TOUR",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-04",
+      "doors": "6:30 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/justb-k-pop-rave-2027-or-north-america-tour/713603?afflky=TheChapel",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/justb-k-pop-rave-2027-or-north-america-tour/713603?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Narrow Head",
           "apple_music": "https://music.apple.com/us/artist/narrow-head/973218344",
           "spotify": "https://open.spotify.com/artist/4g6ODwOQYRZLsP89kEoBIu",
@@ -1761,6 +1825,38 @@
       "ticket_link": "https://wl.seetickets.us/event/jean-michel-blais/705097?afflky=TheChapel",
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/jean-michel-blais/705097?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Heathen Axe",
+          "apple_music": "https://music.apple.com/us/artist/heathen-axe/1895769479",
+          "spotify": "https://open.spotify.com/artist/7MKbIw1y2oWZL2Q7BQuiUr",
+          "confidence": 1.0,
+          "matched": "HEATHEN AXE",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-07",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/heathen-axe/714432?afflky=TheChapel",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/heathen-axe/714432?afflky=TheChapel",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -2016,26 +2112,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 52,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 78,
-      "found": 62,
-      "exact": 55,
+      "unique_artists": 81,
+      "found": 65,
+      "exact": 58,
       "close": 4,
       "flagged": 3,
       "not_found": 16
     },
     "spotify": {
-      "unique_artists": 78,
-      "linked": 60,
+      "unique_artists": 81,
+      "linked": 63,
       "venue": 0,
-      "api": 60,
+      "api": 63,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 48
     }
   }
 }

@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-11",
   "count": 37,
   "shows": [
     {
@@ -804,8 +804,39 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Midi Memory",
+          "apple_music": "https://music.apple.com/us/artist/midi-memory/1574906458",
+          "spotify": "https://open.spotify.com/artist/67c577KTE235yIneE18N6o",
+          "confidence": 1.0,
+          "matched": "Midi Memory",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Stare Away",
+          "apple_music": "https://music.apple.com/us/artist/stare-away/1712601562",
+          "spotify": "https://open.spotify.com/artist/6s5RTqSten6un2nTvac5ID",
+          "confidence": 1.0,
+          "matched": "Stare Away",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Datura",
+          "apple_music": "https://music.apple.com/us/artist/datura/1512369616",
+          "spotify": "https://open.spotify.com/artist/0MUH7R6frUBzkFf6cgmARA",
+          "confidence": 1.0,
+          "matched": "Datura",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -2048,18 +2079,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 106,
-      "found": 93,
-      "exact": 91,
+      "unique_artists": 109,
+      "found": 96,
+      "exact": 94,
       "close": 0,
       "flagged": 2,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 106,
-      "linked": 91,
+      "unique_artists": 109,
+      "linked": 94,
       "venue": 0,
-      "api": 91,
+      "api": 94,
       "feed": 0,
       "shows_with_link": 31
     }
