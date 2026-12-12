@@ -37,62 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-11",
-  "count": 37,
+  "scraped_at": "2026-12-12",
+  "count": 36,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "MISSIO",
-          "apple_music": "https://music.apple.com/us/artist/missio/1228281701",
-          "spotify": "https://open.spotify.com/artist/2HOMW1liAxI3URnEq95SMS",
-          "confidence": 1.0,
-          "matched": "MISSIO",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kent Osborne",
-          "apple_music": "https://music.apple.com/us/artist/kent-osborne/1311023061",
-          "spotify": "https://open.spotify.com/artist/7A15q1iSA5BitDh0WeK7ta",
-          "confidence": 1.0,
-          "matched": "Kent Osborne",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Wrung",
-          "apple_music": "https://music.apple.com/us/artist/wrung/1814662404",
-          "spotify": "https://open.spotify.com/artist/2McAgQvGiCCHh202F1hn0e",
-          "confidence": 1.0,
-          "matched": "Wrung",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Love & Heartbreak Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-11",
-      "doors": "7:30 pm",
-      "show_time": "8:30 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/missio-love-heartbreak-tour-11-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1053,6 +1000,16 @@
           "spotify": "https://open.spotify.com/artist/4zKPipO7wA0N7EBLkl4neZ",
           "confidence": 1.0,
           "matched": "Brick By Brick",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Wicked Game",
+          "apple_music": "https://music.apple.com/us/artist/wicked-game/1631646368",
+          "spotify": "https://open.spotify.com/artist/0um8HuZTS0vGw0zJh5AV3L",
+          "confidence": 1.0,
+          "matched": "Wicked Game",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -2073,26 +2030,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 37,
+      "music": 36,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 109,
-      "found": 96,
-      "exact": 94,
+      "unique_artists": 107,
+      "found": 94,
+      "exact": 92,
       "close": 0,
       "flagged": 2,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 109,
-      "linked": 94,
+      "unique_artists": 107,
+      "linked": 92,
       "venue": 0,
-      "api": 94,
+      "api": 92,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 30
     }
   }
 }

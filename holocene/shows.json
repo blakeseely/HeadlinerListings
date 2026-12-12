@@ -37,43 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-11",
-  "count": 54,
+  "scraped_at": "2026-12-12",
+  "count": 55,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Candi Pop Christmas Party: A Girly Pop Dance Party",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Candy Christmas @ 43%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "presented by Lights and Music"
-      ],
-      "set_format": null,
-      "date": "2026-12-11",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/78551275/candi-pop-christmas-party-a-girly-pop-dance-party-21-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2026-12-11-candi-pop-christmas-party-a-girly-pop-dance-party",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -624,6 +590,38 @@
       "ticket_link": "https://www.etix.com/ticket/p/53208442/club-slayyy-slayyyter-hyperpop-night-21-portland-holocene?partner_id=100",
       "ticket_status": "on sale",
       "event_page": "https://www.holocene.org/events/2027-01-14-club-slayyy-slayyyter-hyperpop-night",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "SORRY FOR PARTY ROCKING: (2010-2015 Pop & EDM All Night Long!)",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: GoonRock @ 38%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-15",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/83674290/sorry-for-party-rocking-2010-2015-pop-edm-all-night-long-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-01-15-sorry-for-party-rocking-2010-2015-pop-edm-all-night-long",
       "room": null,
       "age_rating": "21+",
       "note": null,
@@ -1208,6 +1206,61 @@
       "ticket_link": "https://www.etix.com/ticket/p/63418349/city-pop-valentine-s-japanese-boogie-j-jazz-new-wave-night-w-seaside-fm-joe-ball-21-portland-holocene?partner_id=100",
       "ticket_status": "on sale",
       "event_page": "https://www.holocene.org/events/2027-02-14-city-pop-valentine-s-japanese-boogie-j-jazz-new-wave-night-w-seaside-fm-joe-ball",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Riria",
+          "apple_music": "https://music.apple.com/us/artist/riria/6830296374",
+          "spotify": "https://open.spotify.com/artist/1J6OD7vLbjEuFVgVRlusmS",
+          "confidence": 1.0,
+          "matched": "riria",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Chixy Guap",
+          "apple_music": "https://music.apple.com/us/artist/chixy-guap/1854688098",
+          "spotify": "https://open.spotify.com/artist/0XkOV2of90GUzMkYIY0jDM",
+          "confidence": 1.0,
+          "matched": "CHIXY GUAP",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "ALoSo",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: AloSofia @ 77%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Holocene and Spend the Night Present"
+      ],
+      "set_format": null,
+      "date": "2027-02-18",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/57716529/riria-w-chixy-guap-aloso-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-02-18-riria-w-chixy-guap-aloso",
       "room": null,
       "age_rating": "21+",
       "note": null,
@@ -1936,26 +1989,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 51,
       "comedy": 2,
       "film": 0,
       "other": 2
     },
     "apple_music": {
-      "unique_artists": 63,
-      "found": 26,
-      "exact": 25,
+      "unique_artists": 66,
+      "found": 28,
+      "exact": 27,
       "close": 0,
       "flagged": 1,
-      "not_found": 37
+      "not_found": 38
     },
     "spotify": {
-      "unique_artists": 63,
-      "linked": 26,
+      "unique_artists": 66,
+      "linked": 28,
       "venue": 0,
-      "api": 26,
+      "api": 28,
       "feed": 0,
-      "shows_with_link": 21
+      "shows_with_link": 22
     }
   }
 }

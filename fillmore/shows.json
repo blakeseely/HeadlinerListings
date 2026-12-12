@@ -37,84 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-10",
-  "count": 33,
+  "scraped_at": "2026-12-12",
+  "count": 32,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Strawberry Guy",
-          "apple_music": "https://music.apple.com/us/artist/strawberry-guy/1369292981",
-          "spotify": "https://open.spotify.com/artist/1AbJ2cmwK400LSvdvBL5Jc",
-          "confidence": 1.0,
-          "matched": "Strawberry Guy",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Jean-Luc Eldenwood",
-          "apple_music": "https://music.apple.com/us/artist/jean-luc-eldenwood/1533619707",
-          "spotify": "https://open.spotify.com/artist/5OHCzRfrXnUhOFtXwcTvLh",
-          "confidence": 1.0,
-          "matched": "Jean-Luc Eldenwood",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-10",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/strawberry-guy-san-francisco-california-12-10-2026/event/1C0064B4B64E3F1B",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/strawberry-guy-san-francisco-california-12-10-2026/event/1C0064B4B64E3F1B",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm",
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Jorma Kaukonen",
-          "apple_music": "https://music.apple.com/us/artist/jorma-kaukonen/171953",
-          "spotify": "https://open.spotify.com/artist/55CXG5KDJpRYwBopfYAJHa",
-          "confidence": 1.0,
-          "matched": "Jorma Kaukonen",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-11",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/jorma-kaukonen-san-francisco-california-12-11-2026/event/1C0065218501B5E7",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/jorma-kaukonen-san-francisco-california-12-11-2026/event/1C0065218501B5E7",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -640,8 +565,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Bella Rayne Band",
+          "apple_music": "https://music.apple.com/us/artist/bella-rayne/6793748805",
+          "spotify": "https://open.spotify.com/artist/4rccdUpUxxXO1KijS00vdv",
+          "confidence": 0.8,
+          "matched": "Bella Rayne",
+          "apple_label": "close match: Bella Rayne",
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -1095,7 +1031,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketmaster.com/los-lobos-san-francisco-california-02-19-2027/event/1C00658397719183",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.ticketmaster.com/los-lobos-san-francisco-california-02-19-2027/event/1C00658397719183",
       "room": null,
       "age_rating": null,
@@ -1486,11 +1422,54 @@
       "note": null,
       "description": "Doors 7:00pm / Show 8:00pm",
       "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Beach Bunny",
+          "apple_music": "https://music.apple.com/us/artist/beach-bunny/1147783278",
+          "spotify": "https://open.spotify.com/artist/2vnB6tuQMaQpORiRdvXF9H",
+          "confidence": 1.0,
+          "matched": "Beach Bunny",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Daisy Grenade",
+          "apple_music": "https://music.apple.com/us/artist/daisy-grenade/1611437131",
+          "spotify": "https://open.spotify.com/artist/3Pj6dfWTnH3sYHctX0EZMH",
+          "confidence": 1.0,
+          "matched": "Daisy Grenade",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Out of Office Tour with special guest Daisy Grenade",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-13",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/beach-bunny-out-of-office-tour-san-francisco-california-03-13-2027/event/1C0065638F1565C4",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketmaster.com/beach-bunny-out-of-office-tour-san-francisco-california-03-13-2027/event/1C0065638F1565C4",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 0
@@ -1509,7 +1488,7 @@
       "venue": 0,
       "api": 41,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 28
     }
   }
 }

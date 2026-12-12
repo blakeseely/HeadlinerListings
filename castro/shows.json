@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-11",
-  "count": 52,
+  "scraped_at": "2026-12-12",
+  "count": 51,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Lucius",
-          "apple_music": "https://music.apple.com/us/artist/lucius/74481783",
-          "spotify": "https://open.spotify.com/artist/1WrqUPWlHN5FXCRcQgrkas",
-          "confidence": 1.0,
-          "matched": "Lucius",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-11",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/a-history-worth-repeating-songs-and-san-francisco-california-12-11-2026/event/1C00653106441D00?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://thecastro.com/events/lucius-261211",
-      "room": null,
-      "age_rating": "all ages",
-      "note": "A History Worth Repeating: Songs and Stories from Lucius An Evening With",
-      "description": "Rooted in mirrored kinship and a captivating vocal blend, Lucius — the Grammy-nominated indie-pop duo of Jess Wolfe and Holly Laessig — are songwriters of rare emotional precision, building one of contemporary music’s most enchanting, harmonic sounds. Their voices, described by the Los Angeles Times as “otherworldly,” move in perfect tandem: two instruments so attuned they read as one. Rolling Stone called their most recent album, 2025’s self-titled “the best album of their career” — a distinction earned through hard-won vulnerability, as Wolfe and Laessig turn inward to explore motherhood, relationships, and the quiet complexities of a life shared. The New Yorker wrote that the record “reaches the pinnacle of a vibrant, harmonic enterprise.” The arc of their catalog is one of continuous, confident evolution. Their debut, Wildewoman, announced a singular voice — dual lead vocals wrapped in retro charm, which The New York Times praised the live show that year as “the best musical performance of any kind.” Good Grief introduced a sleeker, synth-driven palette, while Second Nature — produced by Brandi Carlile and Dave Cobb — was celebrated by the Los Angeles Times with its “lush synth",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1905,26 +1873,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 52,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 60,
-      "exact": 56,
+      "unique_artists": 63,
+      "found": 59,
+      "exact": 55,
       "close": 1,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 59,
-      "venue": 50,
+      "unique_artists": 63,
+      "linked": 58,
+      "venue": 49,
       "api": 9,
       "feed": 0,
-      "shows_with_link": 48
+      "shows_with_link": 47
     }
   }
 }

@@ -37,53 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-11",
-  "count": 50,
+  "scraped_at": "2026-12-12",
+  "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Angine De Poitrine",
-          "apple_music": "https://music.apple.com/us/artist/angine-de-poitrine/1750092191",
-          "spotify": "https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2",
-          "confidence": 1.0,
-          "matched": "Angine de Poitrine",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Zouz",
-          "apple_music": "https://music.apple.com/us/artist/zouz/1447260841",
-          "spotify": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi",
-          "confidence": 1.0,
-          "matched": "zouz",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "True West Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-11",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/e/1058938/angine-de-poitrine-portland-mcmenamins-crystal-ballroom-hotel-portlandor",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ‘n’ roll. ABOUT Vol. 2 Repetition. Isn’t that the very essence of loop-based music? Hell no! A brisk, high-voltage album, Vol. 2 stretches the boundaries of the genre with even bolder, more dynamic structures. Its humor lies in the details, waiting to be decoded! Once again, three essential forces fuel the inspiration of the duo: acid techno, disco, and rock. ABOUT Mata Zyklek Driven by the rumble of the fifth and a breakneck tempo that exudes urgency, Mata Zyklek delivers a wild ride full of twists and turns. It unfolds like the parody of a low-budget Hollywood",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -265,7 +221,7 @@
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and a few THC products for those experimenting with ‘California sobriety.’ Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Board games Live music Camp Crush * 2-4pm Matt Mitchell Music Co. * 4-6pm",
+      "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and more for those experimenting with ‘California sobriety.’ Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Board games Live music Camp Crush * 2-4pm Matt Mitchell Music Co. * 4-6pm",
       "artist_bio": null
     },
     {
@@ -596,7 +552,9 @@
       ],
       "multi_artist": true,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "McMenamins Presents"
+      ],
       "set_format": null,
       "date": "2027-02-06",
       "doors": "7:00 pm",
@@ -1887,26 +1845,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 49,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 66,
-      "found": 43,
-      "exact": 41,
+      "unique_artists": 64,
+      "found": 41,
+      "exact": 39,
       "close": 1,
       "flagged": 1,
       "not_found": 23
     },
     "spotify": {
-      "unique_artists": 66,
-      "linked": 45,
+      "unique_artists": 64,
+      "linked": 43,
       "venue": 0,
-      "api": 45,
+      "api": 43,
       "feed": 0,
-      "shows_with_link": 38
+      "shows_with_link": 37
     }
   }
 }

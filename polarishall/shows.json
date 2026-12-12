@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-11",
-  "count": 50,
+  "scraped_at": "2026-12-12",
+  "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Mason Jennings",
-          "apple_music": "https://music.apple.com/us/artist/mason-jennings/7376123",
-          "spotify": "https://open.spotify.com/artist/6CQrZZn0g2ZNfIcXbi4pdo",
-          "confidence": 1.0,
-          "matched": "Mason Jennings",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Anna Diem",
-          "apple_music": "https://music.apple.com/us/artist/anna-diem/1086711372",
-          "spotify": "https://open.spotify.com/artist/61wmcUfJuzR8tthXXQXVqA",
-          "confidence": 1.0,
-          "matched": "Anna Diem",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-11",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/97950899",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1872,26 +1829,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 49,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 71,
-      "found": 57,
-      "exact": 54,
+      "unique_artists": 69,
+      "found": 55,
+      "exact": 52,
       "close": 1,
       "flagged": 2,
       "not_found": 14
     },
     "spotify": {
-      "unique_artists": 71,
-      "linked": 60,
+      "unique_artists": 69,
+      "linked": 58,
       "venue": 0,
-      "api": 60,
+      "api": 58,
       "feed": 0,
-      "shows_with_link": 44
+      "shows_with_link": 43
     }
   }
 }
