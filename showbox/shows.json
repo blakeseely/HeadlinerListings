@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-12",
+  "scraped_at": "2026-12-13",
   "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "SMooCH 2026",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.125,
-          "matched": null,
-          "apple_label": "no confident match (closest: Creed @ 12%)",
-          "spotify_label": "no confident match (closest: Smoov-E @ 44%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Deep Sea Diver and Soul Asylum",
-          "apple_music": "https://music.apple.com/us/artist/deep-sea-diver/529644109",
-          "spotify": "https://open.spotify.com/artist/6CD0HbcaKmuVB3NHJJgSdH",
-          "confidence": 0.95,
-          "matched": "Deep Sea Diver",
-          "apple_label": "compound bill — links to Deep Sea Diver only",
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-12",
-      "doors": "7:30 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.axs.com/events/1616986/smooch-2026-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1616986",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -324,6 +281,38 @@
       "event_page": "https://www.showboxpresents.com/events/detail/1683839",
       "room": null,
       "age_rating": "18 & Over",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Bad Suns",
+          "apple_music": "https://music.apple.com/us/artist/bad-suns/623897863",
+          "spotify": "https://open.spotify.com/artist/0YhUSm86okLWldQVwJkLlP",
+          "confidence": 1.0,
+          "matched": "Bad Suns",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Disappear Here: A 10 Year Celebration",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-28",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.axs.com/events/1605520/bad-suns-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "on sale",
+      "event_page": "https://www.showboxpresents.com/events/detail/1605520",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1353,8 +1342,8 @@
       "presenters": [],
       "set_format": null,
       "date": "2027-04-27",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
+      "doors": "5:30 pm",
+      "show_time": "6:30 pm",
       "ticket_link": "https://www.axs.com/events/1726517/shadow-of-intent-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
       "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1726517",
@@ -1391,7 +1380,7 @@
       "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1732907",
       "room": null,
-      "age_rating": null,
+      "age_rating": "21 & Over",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1748,15 +1737,15 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 69,
+      "unique_artists": 68,
       "found": 63,
-      "exact": 58,
+      "exact": 59,
       "close": 1,
-      "flagged": 4,
-      "not_found": 6
+      "flagged": 3,
+      "not_found": 5
     },
     "spotify": {
-      "unique_artists": 69,
+      "unique_artists": 68,
       "linked": 62,
       "venue": 0,
       "api": 62,

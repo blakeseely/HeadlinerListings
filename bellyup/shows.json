@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-12",
-  "count": 121,
+  "scraped_at": "2026-12-13",
+  "count": 120,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The FABBA Disco Christmas show",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: The Fabus Four @ 46%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "It's Britney Beep",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Britney Spears @ 58%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-12",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-fabba-disco-christmas-show-belly-up-tickets/14219394?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "sold out",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -341,7 +298,7 @@
       "doors": null,
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/gin-blossoms-belly-up-tickets/14262904?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": null,
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -383,7 +340,7 @@
       "doors": null,
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/gin-blossoms-honeygirl-belly-up-tickets/14262924?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -4615,21 +4572,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 121,
+      "music": 120,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 164,
+      "unique_artists": 162,
       "found": 123,
       "exact": 106,
       "close": 4,
       "flagged": 13,
-      "not_found": 41
+      "not_found": 39
     },
     "spotify": {
-      "unique_artists": 164,
+      "unique_artists": 162,
       "linked": 129,
       "venue": 0,
       "api": 129,

@@ -37,43 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-12",
-  "count": 69,
+  "scraped_at": "2026-12-13",
+  "count": 68,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Labiahead",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Haiden Henderson @ 40%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "LPR and Pappy & Harriet's Present:"
-      ],
-      "set_format": null,
-      "date": "2026-12-12",
-      "doors": "8:30 pm",
-      "show_time": "9:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/labiahead-pappy-harriets-tickets/14439144?theme=PappyandHarriets",
-      "ticket_status": "sold out",
-      "event_page": "https://www.ticketweb.com/event/labiahead-pappy-harriets-tickets/14439144?theme=PappyandHarriets",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2912,21 +2878,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 69,
+      "music": 68,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 116,
+      "unique_artists": 115,
       "found": 98,
       "exact": 91,
       "close": 4,
       "flagged": 3,
-      "not_found": 18
+      "not_found": 17
     },
     "spotify": {
-      "unique_artists": 116,
+      "unique_artists": 115,
       "linked": 96,
       "venue": 0,
       "api": 96,

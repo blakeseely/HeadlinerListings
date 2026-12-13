@@ -37,62 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-12",
+  "scraped_at": "2026-12-13",
   "count": 55,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Tanukichan",
-          "apple_music": "https://music.apple.com/us/artist/tanukichan/1139641915",
-          "spotify": "https://open.spotify.com/artist/7d0wUlQ0ZXIGFa0YzuBiR6",
-          "confidence": 1.0,
-          "matched": "Tanukichan",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Badvril",
-          "apple_music": "https://music.apple.com/us/artist/badvril/1584699126",
-          "spotify": "https://open.spotify.com/artist/3K8MUSOKCeMlrzYMOYZb0S",
-          "confidence": 1.0,
-          "matched": "Badvril",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Stargirl Mare",
-          "apple_music": "https://music.apple.com/us/artist/stargirl-mare/6808816010",
-          "spotify": "https://open.spotify.com/artist/63ZeJ9JIs5t1SfqwR7Bf02",
-          "confidence": 1.0,
-          "matched": "Stargirl Mare",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-12",
-      "doors": "8:00 pm",
-      "show_time": "8:45 pm",
-      "ticket_link": "https://wl.seetickets.us/event/tanukichan/702971",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/tanukichan/702971",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -416,28 +363,81 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "SUPER GREENS",
-          "apple_music": "https://music.apple.com/us/artist/super-greens/1681350803",
-          "spotify": "https://open.spotify.com/artist/7luWDnBF3PsixWmY7yT1Gn",
+          "name": "YOI TOKI",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: 宵 YOI @ 46%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Mere Notilde",
+          "apple_music": "https://music.apple.com/us/artist/mere-notilde/1445084359",
+          "spotify": "https://open.spotify.com/artist/2d3wstlwe427Q7CamLXlpO",
           "confidence": 1.0,
-          "matched": "Super Greens",
+          "matched": "Mere Notilde",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
         },
         {
-          "name": "SWEET PLOT",
-          "apple_music": "https://music.apple.com/us/artist/sweet-plot/987405493",
-          "spotify": "https://open.spotify.com/artist/3lmf0DJ6Fhx9NvHJrordP3",
+          "name": "DJ Playstation",
+          "apple_music": "https://music.apple.com/us/artist/dj-playstation/1233500127",
+          "spotify": "https://open.spotify.com/artist/0X19V7c6mKg2WuI2KC2XkH",
           "confidence": 1.0,
-          "matched": "Sweet Plot",
+          "matched": "DJ Playstation",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Meikee Magnetic",
+          "apple_music": "https://music.apple.com/us/artist/meikee-magnetic/436965528",
+          "spotify": "https://open.spotify.com/artist/1FVhRfW91SVDhurIxSFTJ8",
+          "confidence": 1.0,
+          "matched": "Meikee Magnetic",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
       "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-08",
+      "doors": "9:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.eventbrite.com/e/yoi-toki-sf-a-future-funk-vaporwave-party-feat-mere-noltide-tickets-2004376345606",
+      "ticket_status": "on sale",
+      "event_page": "https://www.eventbrite.com/e/yoi-toki-sf-a-future-funk-vaporwave-party-feat-mere-noltide-tickets-2004376345606",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "SUPER GREENS, SWEET PLOT",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Sweet Pill @ 47%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -448,7 +448,7 @@
       "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/super-greens-sweet-plot-co-headline/704159",
       "room": null,
-      "age_rating": null,
+      "age_rating": "All Ages",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1955,19 +1955,19 @@
     },
     "apple_music": {
       "unique_artists": 66,
-      "found": 54,
-      "exact": 52,
+      "found": 52,
+      "exact": 50,
       "close": 0,
       "flagged": 2,
-      "not_found": 12
+      "not_found": 14
     },
     "spotify": {
       "unique_artists": 66,
-      "linked": 55,
+      "linked": 53,
       "venue": 0,
-      "api": 55,
+      "api": 53,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 44
     }
   }
 }

@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-12",
-  "count": 68,
+  "scraped_at": "2026-12-13",
+  "count": 67,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Pedro The Lion",
-          "apple_music": "https://music.apple.com/us/artist/pedro-the-lion/3087997",
-          "spotify": "https://open.spotify.com/artist/4ApdWjZjftqD77Vh6qDbCr",
-          "confidence": 1.0,
-          "matched": "Pedro the Lion",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "St. Yuma",
-          "apple_music": "https://music.apple.com/us/artist/st-yuma/1390301442",
-          "spotify": "https://open.spotify.com/artist/1bCShFGMWfes6J58qQr5va",
-          "confidence": 1.0,
-          "matched": "St. Yuma",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-12",
-      "doors": "7:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1455616/pedro-the-lion-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/pedro-the-lion-tickets-1455616",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2750,26 +2707,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 68,
+      "music": 67,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 117,
-      "found": 107,
-      "exact": 98,
+      "unique_artists": 115,
+      "found": 105,
+      "exact": 96,
       "close": 3,
       "flagged": 6,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 117,
-      "linked": 101,
+      "unique_artists": 115,
+      "linked": 99,
       "venue": 0,
-      "api": 101,
+      "api": 99,
       "feed": 0,
-      "shows_with_link": 62
+      "shows_with_link": 61
     }
   }
 }
