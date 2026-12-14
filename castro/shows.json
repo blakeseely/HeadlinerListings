@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 50,
+  "scraped_at": "2026-12-14",
+  "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Yaelokre",
-          "apple_music": "https://music.apple.com/us/artist/yaelokre/1722325489",
-          "spotify": "https://open.spotify.com/artist/3rRyfgGByetsaaujkjQ7rY",
-          "confidence": 1.0,
-          "matched": "Yaelokre",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Ben Caplan",
-          "apple_music": "https://music.apple.com/us/artist/ben-caplan/477212909",
-          "spotify": "https://open.spotify.com/artist/5eKwTB9ociIYxmAsVR0kXp",
-          "confidence": 1.0,
-          "matched": "Ben Caplan",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/yaelokre-san-francisco-california-12-13-2026/event/1C0064CF8D5A6CA1?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://thecastro.com/events/yaelokre-261213",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": "If you ever feel as if music has lost its capacity for surprise, the beguiling wonder and infinite creativity of Yaelokre will respark your belief. The Filipino-Icelandic artist – real name Keath Ósk (they/it) – fuses three imaginative strands to their visionary expression: intimate, innocent folk infused with leftfield surrealism and instant pop accessibility; artwork which is intricately detailed and beautifully alluring; and storytelling which brings personal experience and poetry into rich, fable-like narratives. What’s more, all three of these elements are crafted by this one visionary artist. The scale of the fantastical world they have created is vast, both in terms of narrative and lore. But its essence is relatively simple. The songs are set in the fictional world of Meadowlark and chart the adventures of four masked children who comprise a musical ensemble known at The Lark: Cole Seymour, Clémente Dearworth, Peregrine August, and Kingsley. They perform as representatives of The Harkers, mythical beings who express the fundamental principles of nature, wonder and chaos. What’s more, Yaelokre voices all of the different characters within their universe. This immersive, esca",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -1830,26 +1787,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 49,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 61,
-      "found": 57,
-      "exact": 53,
+      "unique_artists": 59,
+      "found": 55,
+      "exact": 51,
       "close": 1,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 61,
-      "linked": 56,
-      "venue": 47,
+      "unique_artists": 59,
+      "linked": 54,
+      "venue": 45,
       "api": 9,
       "feed": 0,
-      "shows_with_link": 46
+      "shows_with_link": 45
     }
   }
 }

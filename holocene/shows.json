@@ -37,43 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 55,
+  "scraped_at": "2026-12-14",
+  "count": 54,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Josie Edwards",
-          "apple_music": "https://music.apple.com/us/artist/josie-edwards/1750143054",
-          "spotify": "https://open.spotify.com/artist/70876OxjZoMWimkWA2Iduq",
-          "confidence": 1.0,
-          "matched": "Josie Edwards",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "Monqui Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/65149336/josie-edwards-portland-holocene?partner_id=100",
-      "ticket_status": "sold out",
-      "event_page": "https://www.holocene.org/events/2026-12-13-josie-edwards",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1989,26 +1955,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 50,
       "comedy": 2,
       "film": 0,
       "other": 2
     },
     "apple_music": {
-      "unique_artists": 66,
-      "found": 28,
-      "exact": 27,
+      "unique_artists": 65,
+      "found": 27,
+      "exact": 26,
       "close": 0,
       "flagged": 1,
       "not_found": 38
     },
     "spotify": {
-      "unique_artists": 66,
-      "linked": 28,
+      "unique_artists": 65,
+      "linked": 27,
       "venue": 0,
-      "api": 28,
+      "api": 27,
       "feed": 0,
-      "shows_with_link": 22
+      "shows_with_link": 21
     }
   }
 }

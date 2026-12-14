@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 37,
+  "scraped_at": "2026-12-14",
+  "count": 35,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Linda Lindas",
-          "apple_music": "https://music.apple.com/us/artist/the-linda-lindas/1525944355",
-          "spotify": "https://open.spotify.com/artist/13dTrWNNrnZ3AkgNyQNKP5",
-          "confidence": 1.0,
-          "matched": "The Linda Lindas",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kid Sistr",
-          "apple_music": "https://music.apple.com/us/artist/kid-sistr/1506324271",
-          "spotify": "https://open.spotify.com/artist/7ysZTe2PbCTqmC2tE1dpCk",
-          "confidence": 1.0,
-          "matched": "Kid Sistr",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "pres by Alt 94.9's December 2 Remember",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-linda-lindas-music-box-tickets/15053543?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1007,38 +964,6 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Red Fang",
-          "apple_music": "https://music.apple.com/us/artist/red-fang/263132120",
-          "spotify": "https://open.spotify.com/artist/3u4HBuoQ4dgPBzX2Q9uf5S",
-          "confidence": 1.0,
-          "matched": "Red Fang",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "West Coast 2027",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-03-20",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/red-fang-west-music-box-tickets/15069173?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
           "name": "Son Rompe Pera",
           "apple_music": "https://music.apple.com/us/artist/son-rompe-pera/1435224127",
           "spotify": "https://open.spotify.com/artist/0UKHKimjIGeFoS29LxWf4V",
@@ -1379,26 +1304,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 36,
+      "music": 34,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 51,
-      "found": 42,
-      "exact": 36,
+      "unique_artists": 48,
+      "found": 39,
+      "exact": 33,
       "close": 0,
       "flagged": 6,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 51,
-      "linked": 41,
+      "unique_artists": 48,
+      "linked": 38,
       "venue": 0,
-      "api": 41,
+      "api": 38,
       "feed": 0,
-      "shows_with_link": 33
+      "shows_with_link": 31
     }
   }
 }

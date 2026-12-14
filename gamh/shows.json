@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 44,
+  "scraped_at": "2026-12-14",
+  "count": 43,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Matt Hansen",
-          "apple_music": "https://music.apple.com/us/artist/matt-hansen/1442658353",
-          "spotify": "https://open.spotify.com/artist/6wlhqnATSJIc0NQ64VxOVJ",
-          "confidence": 1.0,
-          "matched": "Matt Hansen",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": null,
-      "show_time": null,
-      "ticket_link": "https://www.tenderloinmusichall.com/events/matt-hansen-13-december-2026/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.tenderloinmusichall.com/events/matt-hansen-13-december-2026/",
-      "room": null,
-      "age_rating": null,
-      "note": "From $44",
-      "description": "Los Angeles based singer-songwriter and illustrious rising star Matt Hansen embarks on his global tour...",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1491,26 +1459,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 44,
+      "music": 43,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 41,
-      "found": 33,
-      "exact": 32,
+      "unique_artists": 40,
+      "found": 32,
+      "exact": 31,
       "close": 0,
       "flagged": 1,
       "not_found": 8
     },
     "spotify": {
-      "unique_artists": 41,
-      "linked": 33,
+      "unique_artists": 40,
+      "linked": 32,
       "venue": 0,
-      "api": 33,
+      "api": 32,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 31
     }
   }
 }

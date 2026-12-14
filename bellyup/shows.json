@@ -37,61 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 120,
+  "scraped_at": "2026-12-14",
+  "count": 119,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "The Bobby Lees",
-          "apple_music": "https://music.apple.com/us/artist/the-bobby-lees/1340751343",
-          "spotify": "https://open.spotify.com/artist/5rk0vdxhhpLJ0mgyvx0BZI",
-          "confidence": 1.0,
-          "matched": "THE BOBBY LEES",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "MUTTLEE",
-          "apple_music": "https://music.apple.com/us/artist/muttlee/1835019334",
-          "spotify": "https://open.spotify.com/artist/0bAnN5tpvVWIGm8UDNhX9L",
-          "confidence": 1.0,
-          "matched": "MUTTLEE",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Doc Hammer",
-          "apple_music": "https://music.apple.com/us/artist/doc-hammer/1473181779",
-          "spotify": "https://open.spotify.com/artist/7q6K2m7iVax76coF6QCq0e",
-          "confidence": 1.0,
-          "matched": "Doc Hammer",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-bobby-lees-muttlee-doc-belly-up-tickets/14907153?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4572,26 +4520,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 120,
+      "music": 119,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 162,
-      "found": 123,
-      "exact": 106,
+      "unique_artists": 159,
+      "found": 120,
+      "exact": 103,
       "close": 4,
       "flagged": 13,
       "not_found": 39
     },
     "spotify": {
-      "unique_artists": 162,
-      "linked": 129,
+      "unique_artists": 159,
+      "linked": 126,
       "venue": 0,
-      "api": 129,
+      "api": 126,
       "feed": 0,
-      "shows_with_link": 93
+      "shows_with_link": 92
     }
   }
 }

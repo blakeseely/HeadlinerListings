@@ -37,72 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 67,
+  "scraped_at": "2026-12-14",
+  "count": 66,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The 6th Annual Holly Jolly Holiday Show",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Daniel & The Holly Jollies @ 49%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "feat. Local Musicians",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Local Sound @ 50%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Comedians",
-          "apple_music": "https://music.apple.com/us/artist/comedians-you-should-know/414055837",
-          "spotify": null,
-          "confidence": 0.95,
-          "matched": "Comedians You Should Know",
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Comedian Bob Marley @ 57%)",
-          "spotify_source": null
-        },
-        {
-          "name": "and Drag Queens!",
-          "apple_music": "https://music.apple.com/us/artist/dungeons-drag-queens/260922829",
-          "spotify": null,
-          "confidence": 0.8,
-          "matched": "Dungeons & Drag Queens",
-          "apple_label": "close match: Dungeons & Drag Queens",
-          "spotify_label": "no confident match (closest: Regina and her drag queens @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "6:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1678590/the-6th-annual-holly-jolly-holiday-show-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/the-6th-annual-holly-jolly-holiday-show-tickets-1678590",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2707,21 +2644,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 67,
+      "music": 66,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 115,
-      "found": 105,
+      "unique_artists": 111,
+      "found": 103,
       "exact": 96,
-      "close": 3,
-      "flagged": 6,
-      "not_found": 10
+      "close": 2,
+      "flagged": 5,
+      "not_found": 8
     },
     "spotify": {
-      "unique_artists": 115,
+      "unique_artists": 111,
       "linked": 99,
       "venue": 0,
       "api": 99,

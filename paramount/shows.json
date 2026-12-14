@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 115,
+  "scraped_at": "2026-12-14",
+  "count": 114,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Angine de Poitrine",
-          "apple_music": "https://music.apple.com/us/artist/angine-de-poitrine/1750092191",
-          "spotify": "https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2",
-          "confidence": 1.0,
-          "matched": "Angine de Poitrine",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "zouz",
-          "apple_music": "https://music.apple.com/us/artist/zouz/1447260841",
-          "spotify": "https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi",
-          "confidence": 1.0,
-          "matched": "zouz",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/angine-de-poitrine/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/angine-de-poitrine/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": "Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ’n’ roll."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -3851,26 +3808,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 50,
       "comedy": 4,
       "film": 0,
       "other": 60
     },
     "apple_music": {
-      "unique_artists": 67,
-      "found": 49,
-      "exact": 41,
+      "unique_artists": 65,
+      "found": 47,
+      "exact": 39,
       "close": 1,
       "flagged": 7,
       "not_found": 18
     },
     "spotify": {
-      "unique_artists": 67,
-      "linked": 50,
+      "unique_artists": 65,
+      "linked": 48,
       "venue": 0,
-      "api": 50,
+      "api": 48,
       "feed": 0,
-      "shows_with_link": 91
+      "shows_with_link": 90
     }
   }
 }

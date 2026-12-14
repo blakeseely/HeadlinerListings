@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
+  "scraped_at": "2026-12-14",
   "count": 32,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Jorma Kaukonen",
-          "apple_music": "https://music.apple.com/us/artist/jorma-kaukonen/171953",
-          "spotify": "https://open.spotify.com/artist/55CXG5KDJpRYwBopfYAJHa",
-          "confidence": 1.0,
-          "matched": "Jorma Kaukonen",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/jorma-kaukonen-san-francisco-california-12-13-2026/event/1C006521850AB602",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/jorma-kaukonen-san-francisco-california-12-13-2026/event/1C006521850AB602",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1465,6 +1433,38 @@
       "note": null,
       "description": "Doors 7:00pm / Show 8:00pm",
       "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Grateful Shred",
+          "apple_music": "https://music.apple.com/us/artist/grateful-shred/1454461227",
+          "spotify": "https://open.spotify.com/artist/44G9mngUyQol4lNhoPIamb",
+          "confidence": 1.0,
+          "matched": "Grateful Shred",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-03",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/grateful-shred-san-francisco-california-04-03-2027/event/1C006536A653E67E",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketmaster.com/grateful-shred-san-francisco-california-04-03-2027/event/1C006536A653E67E",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     }
   ],
   "stats": {
@@ -1475,18 +1475,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 47,
-      "found": 40,
-      "exact": 38,
+      "unique_artists": 46,
+      "found": 39,
+      "exact": 37,
       "close": 0,
       "flagged": 2,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 47,
-      "linked": 42,
+      "unique_artists": 46,
+      "linked": 41,
       "venue": 0,
-      "api": 42,
+      "api": 41,
       "feed": 0,
       "shows_with_link": 28
     }

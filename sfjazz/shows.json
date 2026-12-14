@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 87,
+  "scraped_at": "2026-12-14",
+  "count": 86,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "SFJAZZ High School All-Stars Winter Concert",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: SFJAZZ Collective @ 47%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": null,
-      "show_time": "2:00 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/education/hsas/high-school-all-stars-winter-concert-2026/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/education/hsas/high-school-all-stars-winter-concert-2026/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2827,21 +2795,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 87,
+      "music": 86,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "found": 28,
       "exact": 24,
       "close": 0,
       "flagged": 4,
-      "not_found": 32
+      "not_found": 31
     },
     "spotify": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "linked": 39,
       "venue": 0,
       "api": 39,

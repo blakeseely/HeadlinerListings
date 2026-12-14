@@ -37,63 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 49,
+  "scraped_at": "2026-12-14",
+  "count": 48,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Young the Giant",
-          "apple_music": "https://music.apple.com/us/artist/young-the-giant/394582977",
-          "spotify": "https://open.spotify.com/artist/4j56EQDQu5XnL7R3E9iFJT",
-          "confidence": 1.0,
-          "matched": "Young the Giant",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Forty Foot Tall",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Forty Feet Tall @ 70%)",
-          "spotify_label": "no confident match (closest: Forty Feet Tall @ 70%)",
-          "spotify_source": null
-        },
-        {
-          "name": "\"December to Remember\"",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: A Day to Remember @ 70%)",
-          "spotify_label": "no confident match (closest: December Joy @ 59%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "94/7FM KNRK presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/96243215/december-to-rememberyoung-the-giant-portland-mcmenamins-crystal-ballroom",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/279128-young-the-giant/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "Young the Giant’s Victory Garden is an ode to radical empathy. Over the past fifteen years, the multi-platinum Southern California band has flourished through distinct sonic eras, progressively solidifying itself as one of the most consistent and influential rock bands of the 21st century. On their sixth full-length album and Fearless Records debut, Victory Garden, Young the Giant reconnects with the core experience of 100% band collaboration, writing and recording together as a unit in one room. Written largely during writing retreats in Idyllwild and Joshua Tree and produced by Brendan O’Brien (Springsteen, Pearl Jam, Soundgarden) at Henson Studios in Hollywood, Victory Garden is a cohesive album experience that both inspires and enthralls. Lyrically, the album is rooted in radical empathy, showcasing the band’s songwriting instincts at its most immediate and heartfelt. Musically, Victory Garden showcases the seasoned artist’s collective performances at their intuitive height. The result is a prolific record that beckons a new season of creative fertility for the band and presents Young the Giant as confident, refined, and fully inhabiting its voice.",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -586,7 +532,9 @@
       "support_artists": [],
       "multi_artist": false,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "TPR. Presents"
+      ],
       "set_format": null,
       "date": "2027-02-12",
       "doors": "5:30 pm",
@@ -1845,26 +1793,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 48,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
-      "found": 41,
-      "exact": 39,
+      "unique_artists": 62,
+      "found": 40,
+      "exact": 38,
       "close": 1,
       "flagged": 1,
-      "not_found": 23
+      "not_found": 22
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 43,
+      "unique_artists": 62,
+      "linked": 42,
       "venue": 0,
-      "api": 43,
+      "api": 42,
       "feed": 0,
-      "shows_with_link": 37
+      "shows_with_link": 36
     }
   }
 }

@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
-  "count": 101,
+  "scraped_at": "2026-12-14",
+  "count": 100,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Pokey LaFarge",
-          "apple_music": "https://music.apple.com/us/artist/pokey-lafarge/209549495",
-          "spotify": "https://open.spotify.com/artist/6hAUCkzZpoYGObd8qFW5TT",
-          "confidence": 1.0,
-          "matched": "Pokey LaFarge",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/pokey-lafarge/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/pokey-lafarge/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": "For two decades, Pokey LaFarge has walked his own effortlessly cool road as an exceptionally iconoclastic troubadour – forthright, genuine, and markedly keen to put it all out there. Rent Money now sees him pushing forward yet again in what can be safely declared his finest collection to date, both as an heartfelt expression of personal experience and as no-nonsense social commentary. With its twanging guitars, plucky rhythms, and undeniably captivating melodies, the album soars and swings, its joyous refrains belying the inescapable undercurrent of constant worry and angst that permeates these troubled times. As always, the Illinois native deftly traverses the genre boundaries, seamlessly integrating the myriad strains of 20th-century American music with a freewheeling command of earnest songcraft, inspired performance, and subversive creativity. Rent Money stands tall as an indisputable high-water mark for Pokey LaFarge – a defining collection from a one-of-a-kind artist of rare ingenuity and uncommon candor, now as ever, determinedly crafting a sure-footed brand of deeply human music all his own.“People are always going to tell you what they think you should play,” says Pokey LaFarge, “what you should sing about, how you should sound, how you should look, how you should act. And I’ve always just been like, nah. Nope. I’ve just completely gone my own way, and hopefully I’ve been honest and authentic in the process.“I’m just trying to make music that AI can’t replicate. Things are so homogenized right now. That’s what I’m really, really, really resistant to, especially when it comes to music. I’m not going to do it. I’m not going to conform.”"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -3449,26 +3417,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 74,
+      "music": 73,
       "comedy": 20,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 91,
-      "found": 74,
-      "exact": 64,
+      "unique_artists": 90,
+      "found": 73,
+      "exact": 63,
       "close": 3,
       "flagged": 7,
       "not_found": 17
     },
     "spotify": {
-      "unique_artists": 91,
-      "linked": 69,
+      "unique_artists": 90,
+      "linked": 68,
       "venue": 0,
-      "api": 69,
+      "api": 68,
       "feed": 0,
-      "shows_with_link": 72
+      "shows_with_link": 71
     }
   }
 }

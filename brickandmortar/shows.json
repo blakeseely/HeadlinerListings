@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-13",
+  "scraped_at": "2026-12-14",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Bay Area Bands Winter Showcase",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Bay Area Rising @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-13",
-      "doors": "6:30 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/bay-area-bands-winter-showcase-brick-and-mortar-music-hall-tickets/15065073?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/bay-area-bands-winter-showcase/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -813,6 +781,38 @@
       "note": null,
       "description": null,
       "artist_bio": "pryme! is part of a new wave of internet-native artists reshaping alternative R&B—an artist born from and inspired by the digital world, yet driven by ambitions that extend far beyond the scope of his contemporaries. Influenced by the likes of ericdoa, Justin Bieber, and more, pryme! exists at the intersection of a rapidly evolving, internet-driven hyper R&B sound, while paying homage to early 2000s nostalgia through his pop leanings."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Anna Shoemaker",
+          "apple_music": "https://music.apple.com/us/artist/anna-shoemaker/669720017",
+          "spotify": "https://open.spotify.com/artist/3STjhKc10jr3X60mDRpHV4",
+          "confidence": 1.0,
+          "matched": "Anna Shoemaker",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-25",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/anna-shoemaker-brick-and-mortar-music-hall-tickets/14324274?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/anna-shoemaker/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -824,19 +824,19 @@
     },
     "apple_music": {
       "unique_artists": 29,
-      "found": 24,
-      "exact": 23,
+      "found": 25,
+      "exact": 24,
       "close": 0,
       "flagged": 1,
-      "not_found": 5
+      "not_found": 4
     },
     "spotify": {
       "unique_artists": 29,
-      "linked": 25,
+      "linked": 26,
       "venue": 11,
-      "api": 14,
+      "api": 15,
       "feed": 0,
-      "shows_with_link": 19
+      "shows_with_link": 20
     }
   }
 }
