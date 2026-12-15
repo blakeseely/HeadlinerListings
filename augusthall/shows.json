@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 45,
+  "scraped_at": "2026-12-15",
+  "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Hunxho",
-          "apple_music": "https://music.apple.com/us/artist/hunxho/1266800437",
-          "spotify": "https://open.spotify.com/artist/508weSx4HBumrGggFmc7br",
-          "confidence": 1.0,
-          "matched": "Hunxho",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-14",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/hunxho-san-francisco-california-12-14-2026/event/1C006536D0E89103",
-      "ticket_status": "on sale",
-      "event_page": "https://www.augusthallsf.com/tm-event/hunxho/",
-      "room": null,
-      "age_rating": "5 and Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1538,26 +1506,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 45,
+      "music": 44,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 35,
-      "found": 26,
-      "exact": 25,
+      "unique_artists": 34,
+      "found": 25,
+      "exact": 24,
       "close": 0,
       "flagged": 1,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 35,
-      "linked": 27,
+      "unique_artists": 34,
+      "linked": 26,
       "venue": 0,
-      "api": 27,
+      "api": 26,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 27
     }
   }
 }

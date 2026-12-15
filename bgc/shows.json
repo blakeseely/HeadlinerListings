@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
+  "scraped_at": "2026-12-15",
   "count": 23,
   "shows": [
     {
@@ -87,8 +87,29 @@
           "spotify_source": "venue"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Krewella",
+          "apple_music": "https://music.apple.com/us/artist/krewella/492328395",
+          "spotify": "https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr",
+          "confidence": 1.0,
+          "matched": "Krewella",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Caster",
+          "apple_music": "https://music.apple.com/us/artist/caster/1484115871",
+          "spotify": "https://open.spotify.com/artist/4z7OnrBHTHdfpjNKl7NGox",
+          "confidence": 1.0,
+          "matched": "Caster",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -119,8 +140,29 @@
           "spotify_source": "venue"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Daniel Allan",
+          "apple_music": "https://music.apple.com/us/artist/daniel-allan/193197922",
+          "spotify": "https://open.spotify.com/artist/5JQ1XqKJ2Art01rF4tu1Ra",
+          "confidence": 1.0,
+          "matched": "Daniel Allan",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Benda",
+          "apple_music": "https://music.apple.com/us/artist/benda/80055906",
+          "spotify": "https://open.spotify.com/artist/0md3NIXueJZSFZ82HMu26M",
+          "confidence": 1.0,
+          "matched": "Benda",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -151,8 +193,29 @@
           "spotify_source": "venue"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "EAZYBAKED",
+          "apple_music": "https://music.apple.com/us/artist/eazybaked/913752741",
+          "spotify": "https://open.spotify.com/artist/1ZbT8FIqEc0cktnu6mNlvv",
+          "confidence": 1.0,
+          "matched": "EAZYBAKED",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "AYDO8",
+          "apple_music": "https://music.apple.com/us/artist/aydo8/1596481587",
+          "spotify": "https://open.spotify.com/artist/6gdxAwlMzXUGuYRjPhgHbR",
+          "confidence": 1.0,
+          "matched": "AYDO8",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -1004,18 +1067,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 41,
-      "found": 31,
-      "exact": 30,
+      "unique_artists": 47,
+      "found": 37,
+      "exact": 36,
       "close": 0,
       "flagged": 1,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 41,
-      "linked": 32,
+      "unique_artists": 47,
+      "linked": 38,
       "venue": 27,
-      "api": 5,
+      "api": 11,
       "feed": 0,
       "shows_with_link": 14
     }

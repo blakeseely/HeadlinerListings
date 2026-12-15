@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 67,
+  "scraped_at": "2026-12-15",
+  "count": 69,
   "shows": [
     {
       "event_type": "music",
@@ -2216,6 +2216,51 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Gwenifer Raymond",
+          "apple_music": "https://music.apple.com/us/artist/gwenifer-raymond/1286279249",
+          "spotify": "https://open.spotify.com/artist/2scavaz2jGMWRFULHoe5je",
+          "confidence": 1.0,
+          "matched": "Gwenifer Raymond",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Beefheart & McQuinn",
+          "apple_music": "https://music.apple.com/us/artist/beefheart-mcquinn/1803222578",
+          "spotify": "https://open.spotify.com/artist/7GQAecG5kM3WixQ9d8dKWT",
+          "confidence": 1.0,
+          "matched": "Beefheart & McQuinn",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Pappy & Harriet's Presents:"
+      ],
+      "set_format": null,
+      "date": "2027-03-17",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/gwenifer-raymond-pappy-harriets-tickets/15112343?theme=PappyandHarriets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketweb.com/event/gwenifer-raymond-pappy-harriets-tickets/15112343?theme=PappyandHarriets",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Durand Jones",
           "apple_music": "https://music.apple.com/us/artist/durand-jones/954969959",
           "spotify": "https://open.spotify.com/artist/099J9XcZ0A8kXtBANb5WCs",
@@ -2510,6 +2555,40 @@
       "ticket_link": "https://www.ticketweb.com/event/tribal-seeds-the-expendables-pappy-harriets-tickets/15080253?theme=PappyandHarriets",
       "ticket_status": "on sale",
       "event_page": "https://www.ticketweb.com/event/tribal-seeds-the-expendables-pappy-harriets-tickets/15080253?theme=PappyandHarriets",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Sara Watkins",
+          "apple_music": "https://music.apple.com/us/artist/sara-watkins/30553653",
+          "spotify": "https://open.spotify.com/artist/1FDE7zZ6jmP8HHb9ej3mek",
+          "confidence": 1.0,
+          "matched": "Sara Watkins",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Pappy & Harriet's Presents:"
+      ],
+      "set_format": null,
+      "date": "2027-04-04",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/sara-watkins-pappy-harriets-tickets/15101473?theme=PappyandHarriets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketweb.com/event/sara-watkins-pappy-harriets-tickets/15101473?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -2823,26 +2902,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 67,
+      "music": 69,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 112,
-      "found": 95,
-      "exact": 89,
+      "unique_artists": 115,
+      "found": 98,
+      "exact": 92,
       "close": 4,
       "flagged": 2,
       "not_found": 17
     },
     "spotify": {
-      "unique_artists": 112,
-      "linked": 95,
+      "unique_artists": 115,
+      "linked": 98,
       "venue": 0,
-      "api": 95,
+      "api": 98,
       "feed": 0,
-      "shows_with_link": 59
+      "shows_with_link": 61
     }
   }
 }

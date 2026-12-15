@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 22,
+  "scraped_at": "2026-12-15",
+  "count": 23,
   "shows": [
     {
       "event_type": "music",
@@ -913,30 +913,62 @@
       "note": null,
       "description": null,
       "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Ed Maverick",
+          "apple_music": "https://music.apple.com/us/artist/ed-maverick/332360809",
+          "spotify": "https://open.spotify.com/artist/3JSSjGYcIkgsrz7892CelT",
+          "confidence": 1.0,
+          "matched": "Ed Maverick",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Saery Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-10-19",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/ed-maverick-saery-the-sound-tickets/15106353?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 22,
+      "music": 23,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 38,
-      "found": 33,
-      "exact": 31,
+      "unique_artists": 39,
+      "found": 34,
+      "exact": 32,
       "close": 1,
       "flagged": 1,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 38,
-      "linked": 36,
+      "unique_artists": 39,
+      "linked": 37,
       "venue": 0,
-      "api": 36,
+      "api": 37,
       "feed": 0,
-      "shows_with_link": 21
+      "shows_with_link": 22
     }
   }
 }

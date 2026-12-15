@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 31,
+  "scraped_at": "2026-12-15",
+  "count": 32,
   "shows": [
     {
       "event_type": "music",
@@ -153,7 +153,7 @@
       ],
       "support_artists": [
         {
-          "name": "Ft. Conversations & Performances by E-40",
+          "name": "Ft. Conversations & Appearances by E-40",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
@@ -213,43 +213,23 @@
           "spotify_source": "api"
         },
         {
-          "name": "J. Stalin",
+          "name": "J- Stalin",
           "apple_music": "https://music.apple.com/us/artist/j-stalin/251797846",
           "spotify": "https://open.spotify.com/artist/276kc3wR6o0EgYCSMiHBqz",
-          "confidence": 1.0,
+          "confidence": 0.9,
           "matched": "J. Stalin",
-          "apple_label": null,
-          "spotify_label": null,
+          "apple_label": "close match: J. Stalin",
+          "spotify_label": "close match: J. Stalin",
           "spotify_source": "api"
         },
         {
-          "name": "The New Standard & More!",
-          "apple_music": "https://music.apple.com/us/artist/the-new-standard/1436950275",
-          "spotify": null,
-          "confidence": 0.8,
-          "matched": "The New Standard",
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: The New Standards @ 78%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Hosted by Big Court",
+          "name": "The New Standard & More! Hosted by Big Court Music by D. Sharp",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Big Country @ 53%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Music by DJ D Sharp",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Dj D Sharp @ 70%)",
-          "spotify_label": "no confident match (closest: DJ D Sharp @ 70%)",
+          "spotify_label": "no confident match (closest: Gordon Goodwin's Big Phat Band @ 33%)",
           "spotify_source": null
         }
       ],
@@ -1313,30 +1293,62 @@
       "note": null,
       "description": null,
       "artist_bio": "Formed in 1993 in the alternative-rock breeding ground of Chapel Hill, North Carolina, Ben Folds Five were three guys, zero guitars, and one glaring math problem. Led by piano-pounding maestro Ben Folds, with Robert Sledge on bass and Darren Jessee on drums, the trio dubbed their distinctive sound “punk rock for sissies.” A smart-aleck collision of spaz rock, power pop, irresistible 70s AM melodies, pseudo-jazz, and copious lyrical mischief that proved you didn’t need aggro guitars to make a glorious ‘90s noise. Their self-titled debut album landed in 1995, followed by 1997’s breakthrough Whatever and Ever Amen, featuring the unlikely hit “Brick.” Three studio albums, plus a collection of B-sides and outtakes later, the band split in 2000. They regrouped and released The Sound of the Life of the Mind and a Live Album in 2012, parting ways again in 2013. Now celebrating the anniversary of their debut record with a return US tour, Ben Folds Five remain one of alternative rock’s great suc"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Ed Maverick",
+          "apple_music": "https://music.apple.com/us/artist/ed-maverick/332360809",
+          "spotify": "https://open.spotify.com/artist/3JSSjGYcIkgsrz7892CelT",
+          "confidence": 1.0,
+          "matched": "Ed Maverick",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "SAERY TOUR",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-10-15",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/ed-maverick-saery-tour-oakland-california-10-15-2027/event/1C0065892B4AA293?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": "on sale",
+      "event_page": "https://thefoxoakland.com/events/ed-maverick-271015",
+      "room": null,
+      "age_rating": "all ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "A couple of years ago, while living in relative seclusion, Ed Maverick started recording a series of instrumental sketches. These were compositional exercises meant to help him understand what producing music was all about. Then he turned them into the most profound and ambitious album of his career. “I was trying to challenge myself,” says the 25-year-old singer/songwriter from Delicias, Chihuahua. “One of the exercises involved recording a song with a Studer 901. Could I craft a finished piece using only the available 12 tracks? The idea was to maximize every single instrument. In the end I had about 50 rough demos, which became 20 songs – and now, a double album.” Divided into two complementary 10-track records, Sin Agua Es Ruta Yerma is a cinematic emotional journey that sounds as if it was designed to be savored in a majestic concert hall. While Maverick’s lyrical depth remains, this is unlike anything he’s ever done before. One side delves deep into Maverick’s ongoing existential"
     }
   ],
   "stats": {
     "event_types": {
-      "music": 27,
+      "music": 28,
       "comedy": 4,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 51,
+      "unique_artists": 50,
       "found": 46,
       "exact": 41,
-      "close": 2,
-      "flagged": 3,
-      "not_found": 5
+      "close": 1,
+      "flagged": 4,
+      "not_found": 4
     },
     "spotify": {
-      "unique_artists": 51,
-      "linked": 46,
-      "venue": 33,
+      "unique_artists": 50,
+      "linked": 47,
+      "venue": 34,
       "api": 13,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 31
     }
   }
 }

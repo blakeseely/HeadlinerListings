@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 66,
+  "scraped_at": "2026-12-15",
+  "count": 68,
   "shows": [
     {
       "event_type": "music",
@@ -481,6 +481,49 @@
       "ticket_link": "https://www.axs.com/events/1704263/bazaar-tickets?skin=neumos",
       "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/bazaar-tickets-1704263",
+      "room": null,
+      "age_rating": "21 & Over",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Crank It!",
+          "apple_music": "https://music.apple.com/us/artist/crankit/1754146860",
+          "spotify": null,
+          "confidence": 0.875,
+          "matched": "Crankit",
+          "apple_label": "close match: Crankit",
+          "spotify_label": "no confident match (closest: Crankdat @ 71%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "feat. DJ LilyG",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: DJ-Lily @ 57%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Playing Slayyyter, Adela, Tinashe, and more!",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-16",
+      "doors": "9:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1746670/crank-it-playing-slayyyter-adela-tinashe-and-more-tickets?skin=neumos",
+      "ticket_status": "on sale",
+      "event_page": "https://www.neumos.com/events/detail/crank-it-playing-slayyyter-adela-tinashe-and-more-tickets-1746670",
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
@@ -1141,6 +1184,59 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Russian Blue",
+          "apple_music": "https://music.apple.com/us/artist/russian-blue/1240823661",
+          "spotify": "https://open.spotify.com/artist/7yxJNHuZocKuOxselosRG3",
+          "confidence": 1.0,
+          "matched": "Russian Blue",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Dining Dead",
+          "apple_music": "https://music.apple.com/us/artist/dining-dead/1473806233",
+          "spotify": "https://open.spotify.com/artist/1IWO5mAmC95rGpoRNxRly9",
+          "confidence": 1.0,
+          "matched": "Dining Dead",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Shime",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/506fc21k6rRqeG4aZJnbu1",
+          "confidence": 0.571,
+          "matched": null,
+          "apple_label": "no confident match (closest: Shinedown @ 57%)",
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-27",
+      "doors": "6:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1746790/russian-blue-tickets?skin=neumos",
+      "ticket_status": "on sale",
+      "event_page": "https://www.neumos.com/events/detail/russian-blue-tickets-1746790",
+      "room": null,
+      "age_rating": "21 & Over",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "strongboi",
           "apple_music": "https://music.apple.com/us/artist/strongboi/1502458898",
           "spotify": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i",
@@ -1194,8 +1290,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Anna Hamilton",
+          "apple_music": "https://music.apple.com/us/artist/anna-hamilton/353596121",
+          "spotify": "https://open.spotify.com/artist/5l81swbnEwWXCTQiEYmATF",
+          "confidence": 1.0,
+          "matched": "Anna Hamilton",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -1910,8 +2017,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "booyah! kids",
+          "apple_music": "https://music.apple.com/us/artist/the-booyah-kids/1440250228",
+          "spotify": "https://open.spotify.com/artist/0ypSujQpBRgRAeOS7YzhnP",
+          "confidence": 0.9,
+          "matched": "the booyah! kids",
+          "apple_label": "close match: the booyah! kids",
+          "spotify_label": "close match: the booyah! kids",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "4 Dear Life Tour",
       "presenters": [],
       "set_format": null,
@@ -2644,26 +2762,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 66,
+      "music": 68,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 111,
-      "found": 103,
-      "exact": 96,
+      "unique_artists": 118,
+      "found": 108,
+      "exact": 99,
       "close": 2,
-      "flagged": 5,
-      "not_found": 8
+      "flagged": 7,
+      "not_found": 10
     },
     "spotify": {
-      "unique_artists": 111,
-      "linked": 99,
+      "unique_artists": 118,
+      "linked": 104,
       "venue": 0,
-      "api": 99,
+      "api": 104,
       "feed": 0,
-      "shows_with_link": 61
+      "shows_with_link": 62
     }
   }
 }

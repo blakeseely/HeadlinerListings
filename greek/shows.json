@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 6,
+  "scraped_at": "2026-12-15",
+  "count": 7,
   "shows": [
     {
       "event_type": "music",
@@ -269,6 +269,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Earth, Wind & Fire",
+          "apple_music": "https://music.apple.com/us/artist/earth-wind-fire/290699",
+          "spotify": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg",
+          "confidence": 1.0,
+          "matched": "Earth, Wind & Fire",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-09-05",
+      "doors": "5:30 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/earth-wind-fire-berkeley-california-09-05-2027/event/1C00658107894427?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
+      "ticket_status": "on sale",
+      "event_page": "https://thegreekberkeley.com/events/earth-wind-fire-270905",
+      "room": null,
+      "age_rating": "all ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Earth, Wind & Fire is a music institution whose extraordinary legacy continues through longtime principals and original members Philip Bailey, Verdine White, and Ralph Johnson, who remain at the heart of the group’s unmistakable sound and spirit. With soul as deep as the planet, Earth, Wind & Fire has charted a history that will live on forever, beginning in 1969, when music legend Maurice White birthed the musical force named after the elements from his own astrological chart. Together, they’ve scored eight number one hits and sold more than 100 million albums worldwide. They’ve released 23 albums; eight went Double Platinum and reached the Top 10, making them one of the best-selling artists of all time. They’ve won an impressive nine GRAMMY® Awards, including one for Lifetime Achievement in 2016. In 2000, Earth, Wind & Fire was inducted into the Rock and Roll Hall of Fame, cementing their lasting impact on popular music, and in 2019, their contributions to arts and culture were recog"
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Sienna Spiro",
           "apple_music": "https://music.apple.com/us/artist/sienna-spiro/1745678083",
           "spotify": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v",
@@ -299,26 +331,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 6,
+      "music": 7,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 12,
-      "found": 11,
-      "exact": 10,
+      "unique_artists": 13,
+      "found": 12,
+      "exact": 11,
       "close": 0,
       "flagged": 1,
       "not_found": 1
     },
     "spotify": {
-      "unique_artists": 12,
-      "linked": 12,
-      "venue": 9,
+      "unique_artists": 13,
+      "linked": 13,
+      "venue": 10,
       "api": 3,
       "feed": 0,
-      "shows_with_link": 6
+      "shows_with_link": 7
     }
   }
 }

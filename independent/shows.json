@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 98,
+  "scraped_at": "2026-12-15",
+  "count": 97,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Willi Carlisle",
-          "apple_music": "https://music.apple.com/us/artist/willi-carlisle/1166038141",
-          "spotify": "https://open.spotify.com/artist/3JXh5RaaZipkV08RQK9L3L",
-          "confidence": 1.0,
-          "matched": "Willi Carlisle",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Amelia Day",
-          "apple_music": "https://music.apple.com/us/artist/amelia-day/1552349264",
-          "spotify": "https://open.spotify.com/artist/53DjiwdQhw5LbqB0LHDd5y",
-          "confidence": 1.0,
-          "matched": "Amelia Day",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "The Universal Bubba Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-14",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/willi-carlisle-the-independent-tickets/14249684?pl=independentsf&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/willi-carlisle-2/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1430,7 +1387,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Two-Day Pass",
+      "show_title": "Three Nights",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1438,7 +1395,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1462,7 +1419,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Three Nights",
+      "show_title": "Two-Day Pass",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1470,7 +1427,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -2008,8 +1965,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Anna Hamilton",
+          "apple_music": "https://music.apple.com/us/artist/anna-hamilton/353596121",
+          "spotify": "https://open.spotify.com/artist/5l81swbnEwWXCTQiEYmATF",
+          "confidence": 1.0,
+          "matched": "Anna Hamilton",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "Your World Is Big Enough Tour 2027",
       "presenters": [],
       "set_format": null,
@@ -2974,8 +2942,19 @@
           "spotify_source": "venue"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "the booyah! kids",
+          "apple_music": "https://music.apple.com/us/artist/the-booyah-kids/1440250228",
+          "spotify": "https://open.spotify.com/artist/0ypSujQpBRgRAeOS7YzhnP",
+          "confidence": 1.0,
+          "matched": "the booyah! kids",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "4 Dear Life Tour",
       "presenters": [],
       "set_format": null,
@@ -3747,7 +3726,7 @@
   ],
   "stats": {
     "event_types": {
-      "music": 98,
+      "music": 97,
       "comedy": 0,
       "film": 0,
       "other": 0
@@ -3766,7 +3745,7 @@
       "venue": 90,
       "api": 29,
       "feed": 0,
-      "shows_with_link": 93
+      "shows_with_link": 92
     }
   }
 }

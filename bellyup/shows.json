@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 119,
+  "scraped_at": "2026-12-15",
+  "count": 118,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "David Benoit",
-          "apple_music": "https://music.apple.com/us/artist/david-benoit/29273",
-          "spotify": "https://open.spotify.com/artist/1OLWM7nUNcTjZ9ct4DEPZu",
-          "confidence": 1.0,
-          "matched": "David Benoit",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Jimmy Patton",
-          "apple_music": "https://music.apple.com/us/artist/jimmy-patton/66347456",
-          "spotify": "https://open.spotify.com/artist/075SXqyhPYAUUCBs4amefz",
-          "confidence": 1.0,
-          "matched": "Jimmy Patton",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Christmas Tribute To Charlie Brown ft Special Guest Courtney Fortune",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-14",
-      "doors": null,
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/david-benoit-christmas-belly-up-tickets/14276134?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -618,7 +575,7 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382754?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "sold out",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -1074,7 +1031,7 @@
       "room": null,
       "age_rating": null,
       "note": null,
-      "description": null,
+      "description": "Alzheimer's disease is a leading cause of death in the United States. More than 60,000 people in the San Diego region are currently living with Alzheimer's disease, and more than 160,000 family and friends are providing care. We can end Alzheimer's disease. The first step is knowing how to get involved. The Alzheimer's Association is a worldwide voluntary health organization dedicated to Alzheimer's care, support and research. Its mission is to lead the way to end Alzheimer's and all other dementia — by accelerating global research, driving risk reduction and early detection, and maximizing quality care and support. Visit alz.org/sandiego or call their 24/7 Helpline at 800.272.3900 to learn more.",
       "artist_bio": null
     },
     {
@@ -2459,17 +2416,27 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Through Being Cool",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Andrew Underberg @ 29%)",
+          "spotify_source": null
         }
       ],
       "support_artists": [],
-      "multi_artist": false,
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-02-13",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/dead-mans-party-belly-up-tickets/14314214?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/dead-mans-party-through-being-belly-up-tickets/14314214?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -4520,26 +4487,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 119,
+      "music": 118,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 159,
-      "found": 120,
-      "exact": 103,
+      "unique_artists": 158,
+      "found": 118,
+      "exact": 101,
       "close": 4,
       "flagged": 13,
-      "not_found": 39
+      "not_found": 40
     },
     "spotify": {
-      "unique_artists": 159,
-      "linked": 126,
+      "unique_artists": 158,
+      "linked": 124,
       "venue": 0,
-      "api": 126,
+      "api": 124,
       "feed": 0,
-      "shows_with_link": 92
+      "shows_with_link": 91
     }
   }
 }

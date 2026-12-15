@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-14",
-  "count": 48,
+  "scraped_at": "2026-12-15",
+  "count": 49,
   "shows": [
     {
       "event_type": "music",
@@ -877,6 +877,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Yung Pueblo",
+          "apple_music": "https://books.apple.com/us/author/yung-pueblo/id1411730780",
+          "spotify": "https://open.spotify.com/artist/1KLLvvqLyOGhTXgLRCt26p",
+          "confidence": 1.0,
+          "matched": "Yung Pueblo",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Unlocking Your Best Self",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-06",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/yung-pueblo/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/yung-pueblo/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Diego Perez is a #1 New York Times bestselling author who is widely known by his pen name, Yung Pueblo. Online he has an audience of over 4.5 million people and was named one of the Time100 Creators of 2025. His writing focuses on the power of self-healing, creating healthy relationships, and the wisdom that comes when we truly work on knowing ourselves. Much of Diego’s inspiration comes from the many silent meditation courses he has sat in the last 13 years. Diego’s new book, How to Love Better, was an instant New York Times bestseller. Additionally, Diego cofounded Wisdom Ventures, an investment fund focused on scaling compassion, and is the founder of Ready, a relationship app that centers personal growth."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Frank Turner & The Sleeping Souls",
           "apple_music": "https://music.apple.com/us/artist/frank-turner/108696785",
           "spotify": "https://open.spotify.com/artist/27M9shmwhIjRo7WntpT9Rp",
@@ -1685,26 +1717,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 27,
+      "music": 28,
       "comedy": 11,
       "film": 0,
       "other": 10
     },
     "apple_music": {
-      "unique_artists": 48,
-      "found": 38,
-      "exact": 32,
+      "unique_artists": 49,
+      "found": 39,
+      "exact": 33,
       "close": 1,
       "flagged": 5,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 48,
-      "linked": 36,
+      "unique_artists": 49,
+      "linked": 37,
       "venue": 0,
-      "api": 36,
+      "api": 37,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 30
     }
   }
 }
