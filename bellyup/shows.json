@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 118,
+  "scraped_at": "2026-12-16",
+  "count": 119,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Private Event",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Private Agenda @ 74%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-15",
-      "doors": null,
-      "show_time": "6:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -575,7 +543,7 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382754?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -987,13 +955,13 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Chris Stapleton Tribute, Cassie B",
+      "show_title": "A Tribute to Chris Stapleton, Cassie B",
       "presenters": [],
       "set_format": null,
       "date": "2027-01-07",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-staples-chris-belly-up-tickets/14360074?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/the-staples-a-belly-up-tickets/14360074?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -2716,25 +2684,25 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "\"By George\" A George Harrison Celebration",
-          "apple_music": null,
+          "name": "\"By George\"",
+          "apple_music": "https://music.apple.com/us/artist/by-george/1531650548",
           "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: George Harrison @ 70%)",
+          "confidence": 0.9,
+          "matched": "By George",
+          "apple_label": "close match: By George",
+          "spotify_label": "no confident match (closest: George Winston @ 48%)",
           "spotify_source": null
         }
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": null,
+      "show_title": "A George Harrison Celebration",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-23",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/by-george-a-george-harrison-belly-up-tickets/14445084?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/by-george-a-belly-up-tickets/14445084?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -3407,17 +3375,27 @@
           "apple_label": "close match: The Young Dubliners",
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Ass Pocket Whiskey Fellas",
+          "apple_music": "https://music.apple.com/us/artist/ass-pocket-whiskey-fellas/847653281",
+          "spotify": "https://open.spotify.com/artist/5SlMDwoRDKdzdru1OFpesg",
+          "confidence": 1.0,
+          "matched": "Ass Pocket Whiskey Fellas",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": false,
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-03-15",
       "doors": null,
       "show_time": "7:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/young-dubliners-belly-up-tickets/14370314?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/young-dubliners-ass-pocket-whiskey-belly-up-tickets/14370314?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -3591,6 +3569,38 @@
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/an-evening-with-matisyahu-belly-up-tickets/14446804?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Jayski and the Dawn (Feat. Jay Lane) A funk tribute to the Grateful Dead and Bob Weir songbooks",
+          "apple_music": "https://music.apple.com/us/artist/jayski/1717460941",
+          "spotify": "https://open.spotify.com/artist/33wG9ktVFFvNP2e0r73TtL",
+          "confidence": 0.95,
+          "matched": "Jayski",
+          "apple_label": "compound bill — links to Jayski only",
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-24",
+      "doors": null,
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.ticketweb.com/event/jayski-and-the-dawn-feat-belly-up-tickets/15105783?REFID=bupwebsite&theme=bellyup",
+      "ticket_status": "on sale soon",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -4125,6 +4135,48 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Motels",
+          "apple_music": "https://music.apple.com/us/artist/the-motels/51212949",
+          "spotify": "https://open.spotify.com/artist/6scOultrkXrQsClcbGKM7e",
+          "confidence": 1.0,
+          "matched": "The Motels",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "True Stories",
+          "apple_music": "https://music.apple.com/us/artist/true-stories/72989703",
+          "spotify": "https://open.spotify.com/artist/41jPgCrMEH6z2Y6bx850Sc",
+          "confidence": 1.0,
+          "matched": "True Stories",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-21",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-motels-true-stories-belly-up-tickets/15088523?REFID=bupwebsite&theme=bellyup",
+      "ticket_status": "on sale soon",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "The Robert Cray Band",
           "apple_music": "https://music.apple.com/us/artist/the-robert-cray-band/129597",
           "spotify": "https://open.spotify.com/artist/6cAtGdArQhrU7tTBoeWY3P",
@@ -4487,26 +4539,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 118,
+      "music": 119,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 158,
-      "found": 118,
-      "exact": 101,
+      "unique_artists": 162,
+      "found": 123,
+      "exact": 104,
       "close": 4,
-      "flagged": 13,
-      "not_found": 40
+      "flagged": 15,
+      "not_found": 39
     },
     "spotify": {
-      "unique_artists": 158,
-      "linked": 124,
+      "unique_artists": 162,
+      "linked": 128,
       "venue": 0,
-      "api": 124,
+      "api": 128,
       "feed": 0,
-      "shows_with_link": 91
+      "shows_with_link": 93
     }
   }
 }

@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 36,
+  "scraped_at": "2026-12-16",
+  "count": 38,
   "shows": [
     {
       "event_type": "music",
@@ -402,7 +402,7 @@
       "ticket_status": "on sale",
       "event_page": "https://roselandpdx.com/event/rumble-at-the-roseland-137/roseland-theater/portland-oregon/",
       "room": null,
-      "age_rating": null,
+      "age_rating": "All Ages",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1386,11 +1386,11 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "BLANK",
-          "apple_music": "https://music.apple.com/us/artist/blank/1190366447",
-          "spotify": "https://open.spotify.com/artist/6m2NxidYFe9kiulMWeyamm",
+          "name": "Power Trip",
+          "apple_music": "https://music.apple.com/us/artist/power-trip/58120250",
+          "spotify": "https://open.spotify.com/artist/3TmaQHOfq1olDKHtE38zYT",
           "confidence": 1.0,
-          "matched": "Blank",
+          "matched": "Power Trip",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -1406,9 +1406,9 @@
       "date": "2027-04-19",
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/88781676/blank-portland-roseland-theater?partner_id=100",
+      "ticket_link": "https://www.etix.com/ticket/p/88781676/power-trip-portland-roseland-theater?partner_id=100",
       "ticket_status": "on sale",
-      "event_page": "https://roselandpdx.com/event/blank/roseland-theater/portland-oregon/",
+      "event_page": "https://roselandpdx.com/event/power-trip-2/roseland-theater/portland-oregon/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1595,6 +1595,61 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Mayday Parade",
+          "apple_music": "https://music.apple.com/us/artist/mayday-parade/192466619",
+          "spotify": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy",
+          "confidence": 1.0,
+          "matched": "Mayday Parade",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Arm's Length",
+          "apple_music": "https://music.apple.com/us/artist/arms-length/1474016594",
+          "spotify": "https://open.spotify.com/artist/1KXSj6uiC8Wtl2wCckVmAD",
+          "confidence": 1.0,
+          "matched": "Arm's Length",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Taylor Acorn",
+          "apple_music": "https://music.apple.com/us/artist/taylor-acorn/1161476048",
+          "spotify": "https://open.spotify.com/artist/1A0WloDoRE88uUwo3wensY",
+          "confidence": 1.0,
+          "matched": "Taylor Acorn",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Showbox Presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-29",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/91699194/mayday-parade-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/mayday-parade/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "FAUN",
           "apple_music": "https://music.apple.com/us/artist/faun/61412380",
           "spotify": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE",
@@ -1746,30 +1801,64 @@
       "note": null,
       "description": null,
       "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "A Heartwell Ending",
+          "apple_music": "https://music.apple.com/us/artist/a-heartwell-ending/168815027",
+          "spotify": "https://open.spotify.com/artist/0F7x26QGWIimVu4XnOiXkA",
+          "confidence": 1.0,
+          "matched": "A Heartwell Ending",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Mammoth NW Presents"
+      ],
+      "set_format": null,
+      "date": "2027-06-22",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/58193328/a-heartwell-ending-portland-roseland-theater?partner_id=100",
+      "ticket_status": "coming soon",
+      "event_page": "https://roselandpdx.com/event/a-heartwell-ending/roseland-theater/portland-oregon/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 36,
+      "music": 38,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 75,
-      "found": 65,
-      "exact": 59,
+      "unique_artists": 78,
+      "found": 68,
+      "exact": 62,
       "close": 1,
       "flagged": 5,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 75,
-      "linked": 68,
+      "unique_artists": 78,
+      "linked": 71,
       "venue": 0,
-      "api": 68,
+      "api": 71,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 34
     }
   }
 }

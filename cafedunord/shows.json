@@ -37,54 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
+  "scraped_at": "2026-12-16",
   "count": 45,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Josie Edwards",
-          "apple_music": "https://music.apple.com/us/artist/josie-edwards/1750143054",
-          "spotify": "https://open.spotify.com/artist/70876OxjZoMWimkWA2Iduq",
-          "confidence": 1.0,
-          "matched": "Josie Edwards",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Hudson Ingram",
-          "apple_music": "https://music.apple.com/us/artist/hudson-ingram/1670252125",
-          "spotify": "https://open.spotify.com/artist/1BRxpuKTlqnqSofTbVx4oo",
-          "confidence": 1.0,
-          "matched": "Hudson Ingram",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Live Nation presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-15",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/josie-edwards-with-hudson-ingram-cafe-du-nord-tickets/14296744?pl=cafedunord&REFID=clientsitewp",
-      "ticket_status": null,
-      "event_page": "https://cafedunord.com/shows/2026-12-15-josie-edwards",
-      "room": null,
-      "age_rating": "All ages",
-      "note": null,
-      "description": "Josie Edwards is a rising folk-pop singer-songwriter based in Nashville, TN, whose sharp storytelling and unmistakable voice have earned her more than 100 million streams and a fast-growing audience online.",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1026,6 +981,40 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Congress the Band",
+          "apple_music": "https://music.apple.com/us/artist/congress-the-band/1763445097",
+          "spotify": "https://open.spotify.com/artist/4LuzeYhmxPW7iKWUXmyb10",
+          "confidence": 1.0,
+          "matched": "Congress The Band",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Live Nation presents"
+      ],
+      "set_format": null,
+      "date": "2027-03-14",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/congress-the-band-cafe-du-nord-tickets/15099173?pl=cafedunord&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-03-14-congress-the-band",
+      "room": null,
+      "age_rating": "All ages",
+      "note": null,
+      "description": "Congress The Band is bringing a new wave of rock out, and their shows are known as all-out ragers.",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Bo Staloch",
           "apple_music": "https://music.apple.com/us/artist/bo-staloch/1698048247",
           "spotify": "https://open.spotify.com/artist/2EtiCherSxAKu7mnbU8Poh",
@@ -1765,18 +1754,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 61,
-      "found": 59,
-      "exact": 56,
+      "unique_artists": 60,
+      "found": 58,
+      "exact": 55,
       "close": 1,
       "flagged": 2,
       "not_found": 2
     },
     "spotify": {
-      "unique_artists": 61,
-      "linked": 58,
+      "unique_artists": 60,
+      "linked": 57,
       "venue": 0,
-      "api": 58,
+      "api": 57,
       "feed": 0,
       "shows_with_link": 44
     }

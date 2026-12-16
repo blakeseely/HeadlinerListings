@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 23,
+  "scraped_at": "2026-12-16",
+  "count": 22,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "XLOV",
-          "apple_music": "https://music.apple.com/us/artist/xlov/1785613634",
-          "spotify": "https://open.spotify.com/artist/2b8aDRZFgUGWiUGchpWsyC",
-          "confidence": 1.0,
-          "matched": "XLOV",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "US TOUR 2026: San Francisco",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-15",
-      "doors": "6:30 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.axs.com/events/1651188/xlov-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.thewarfieldtheatre.com/events/detail/1651188",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Event Information SAN FRANCISCO, IT’S YOUR TURN! XLOV is bringing their electrifying energy to San Francisco for an unforgettable night of music, performance, and connection. Get ready to experience XLOV live as the stage, the crowd, and the city come together as one. Don’t miss it — 15 December 2026 Feel the energy. Join the crowd. Let’s make this night unforgettable",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1029,26 +997,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 23,
+      "music": 22,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 38,
-      "found": 31,
-      "exact": 29,
+      "unique_artists": 37,
+      "found": 30,
+      "exact": 28,
       "close": 1,
       "flagged": 1,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 38,
-      "linked": 33,
+      "unique_artists": 37,
+      "linked": 32,
       "venue": 0,
-      "api": 33,
+      "api": 32,
       "feed": 0,
-      "shows_with_link": 20
+      "shows_with_link": 19
     }
   }
 }

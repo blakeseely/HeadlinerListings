@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 53,
+  "scraped_at": "2026-12-16",
+  "count": 54,
   "shows": [
     {
       "event_type": "music",
@@ -387,16 +387,6 @@
           "spotify_source": "api"
         },
         {
-          "name": "DJ Matt Stout",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: DJ Smallz 732 @ 46%)",
-          "spotify_source": null
-        },
-        {
           "name": "Candle",
           "apple_music": "https://music.apple.com/us/artist/candle/63408371",
           "spotify": "https://open.spotify.com/artist/3R6c2tWDBeYB1GncjLMn9n",
@@ -405,6 +395,16 @@
           "apple_label": null,
           "spotify_label": "close match: Candlebox",
           "spotify_source": "api"
+        },
+        {
+          "name": "DJ Matt Stout",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: DJ Smallz 732 @ 46%)",
+          "spotify_source": null
         }
       ],
       "multi_artist": true,
@@ -1364,8 +1364,51 @@
       "doors": "8:00 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://wl.seetickets.us/event/gwenifer-raymond/714536?afflky=TheChapel",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/gwenifer-raymond/714536?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "S. Carey",
+          "apple_music": "https://music.apple.com/us/artist/s-carey/444298537",
+          "spotify": "https://open.spotify.com/artist/2LSJrlndCuTpdEluvYHc2E",
+          "confidence": 1.0,
+          "matched": "S. Carey",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Hrishikesh Hirway",
+          "apple_music": "https://music.apple.com/us/artist/hrishikesh-hirway/1539254262",
+          "spotify": "https://open.spotify.com/artist/2nMDfp8TJzahlTJr5Hvetf",
+          "confidence": 1.0,
+          "matched": "Hrishikesh Hirway",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-14",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/s-carey/713546?afflky=TheChapel",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/s-carey/713546?afflky=TheChapel",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -2155,26 +2198,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 53,
+      "music": 54,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 83,
-      "found": 67,
-      "exact": 60,
+      "unique_artists": 85,
+      "found": 69,
+      "exact": 62,
       "close": 4,
       "flagged": 3,
       "not_found": 16
     },
     "spotify": {
-      "unique_artists": 83,
-      "linked": 65,
+      "unique_artists": 85,
+      "linked": 67,
       "venue": 0,
-      "api": 65,
+      "api": 67,
       "feed": 0,
-      "shows_with_link": 49
+      "shows_with_link": 50
     }
   }
 }

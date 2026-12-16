@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 34,
+  "scraped_at": "2026-12-16",
+  "count": 35,
   "shows": [
     {
       "event_type": "music",
@@ -1004,6 +1004,49 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Mayday Parade",
+          "apple_music": "https://music.apple.com/us/artist/mayday-parade/192466619",
+          "spotify": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy",
+          "confidence": 1.0,
+          "matched": "Mayday Parade",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Arm’s Length and Taylor Acorn",
+          "apple_music": "https://music.apple.com/us/artist/arms-length/1474016594",
+          "spotify": null,
+          "confidence": 0.95,
+          "matched": "Arm's Length",
+          "apple_label": "compound bill — links to Arm's Length only",
+          "spotify_label": "no confident match (closest: Taylor Acorn @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "A Lesson In Romantics - 20 Year Anniversary Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-30",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.axs.com/events/1736928/mayday-parade-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "coming soon",
+      "event_page": "https://www.showboxpresents.com/events/detail/1736928",
+      "room": null,
+      "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Ricky Montgomery",
           "apple_music": "https://music.apple.com/us/artist/ricky-montgomery/885635994",
           "spotify": "https://open.spotify.com/artist/0ZUvK7zGdXLd78mQr3t1Tw",
@@ -1452,26 +1495,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 34,
+      "music": 35,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 58,
-      "found": 54,
-      "exact": 51,
+      "unique_artists": 60,
+      "found": 56,
+      "exact": 52,
       "close": 0,
-      "flagged": 3,
+      "flagged": 4,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 58,
-      "linked": 54,
+      "unique_artists": 60,
+      "linked": 55,
       "venue": 0,
-      "api": 54,
+      "api": 55,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 33
     }
   }
 }

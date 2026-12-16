@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 36,
+  "scraped_at": "2026-12-16",
+  "count": 38,
   "shows": [
     {
       "event_type": "music",
@@ -1778,6 +1778,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Pancakes & Booze Art Show",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: The Dresden Dolls @ 39%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-24",
+      "doors": "7:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/the-pancakes-booze-art-show-24-apr",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Macseal",
           "apple_music": "https://music.apple.com/us/artist/macseal/1052603729",
           "spotify": "https://open.spotify.com/artist/1b1pwTnc2DJVXGy8pniShT",
@@ -1886,6 +1918,59 @@
       "room": null,
       "age_rating": null,
       "note": "Promoted as “Mammoth NW Presents - El Corazon” (third-party series at this venue).",
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Korpiklaani",
+          "apple_music": "https://music.apple.com/us/artist/korpiklaani/35939436",
+          "spotify": "https://open.spotify.com/artist/521Yl3LUvD7G9dMRO4fpCy",
+          "confidence": 1.0,
+          "matched": "Korpiklaani",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "TrollfesT",
+          "apple_music": "https://music.apple.com/us/artist/trollfest/303702370",
+          "spotify": "https://open.spotify.com/artist/2GkRxQ8FEGrWxU8BjZKfmh",
+          "confidence": 1.0,
+          "matched": "TrollfesT",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Nine Treasures",
+          "apple_music": "https://music.apple.com/us/artist/nine-treasures/882164179",
+          "spotify": "https://open.spotify.com/artist/2ipMoKk1ZQMUlzPIOWbuTp",
+          "confidence": 1.0,
+          "matched": "Nine Treasures",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-01",
+      "doors": "6:00 pm",
+      "show_time": "6:30 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/korpiklaani-01-may",
+      "room": null,
+      "age_rating": null,
+      "note": null,
       "description": null,
       "artist_bio": null
     },
@@ -2030,26 +2115,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 36,
+      "music": 38,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 107,
-      "found": 94,
-      "exact": 92,
+      "unique_artists": 111,
+      "found": 97,
+      "exact": 95,
       "close": 0,
       "flagged": 2,
-      "not_found": 13
+      "not_found": 14
     },
     "spotify": {
-      "unique_artists": 107,
-      "linked": 92,
+      "unique_artists": 111,
+      "linked": 95,
       "venue": 0,
-      "api": 92,
+      "api": 95,
       "feed": 0,
-      "shows_with_link": 30
+      "shows_with_link": 31
     }
   }
 }

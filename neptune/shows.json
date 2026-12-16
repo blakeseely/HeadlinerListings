@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 100,
+  "scraped_at": "2026-12-16",
+  "count": 102,
   "shows": [
     {
       "event_type": "music",
@@ -2304,6 +2304,38 @@
       "artist_bio": "Sona Jobarteh is the first professional female Kora virtuoso to come from any of the West African Griot dynasties. Her lineage carries a formidable reputation for renowned Kora masters, most notable amongst these are her grandfather Amadu Bansang Jobarteh and her cousin, the legendary Toumani Diabaté. Sona is reputed for her skill as an instrumentalist, her distinctive voice, infectious melodies and her grace onstage, and she has rapidly achieved international success as a top class performer. The demand for Sona Jobarteh’s live performances has rocket in recent years, and 2019 saw her perform at some of the world’s most renowned festivals and venues such as the Hollywood Bowl in LA, WOMAD in Australia and New Zealand and Symphony Space in New York City, whilst also performing all over Europe, in China, Africa and Canada. Sona has the unique ability to touch audiences from all over the world and from all backgrounds and cultures, whilst also commanding the attention of sitting presidents and royalty alike. As a vocalist, Sona has featured in award-winning films such as the Hollywood movie Mandela: Long Walk to Freedom and The First Grader – the latter winning the “Discovery of the Year” prize at the Hollywood World Soundtrack Awards in 2012."
     },
     {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Shabaka",
+          "apple_music": "https://music.apple.com/us/artist/shabaka/1622105482",
+          "spotify": "https://open.spotify.com/artist/6ywMpa6AmGJpV5Sbyy58Js",
+          "confidence": 1.0,
+          "matched": "Shabaka",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-14",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/shabaka/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/shabaka/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Far from being a static exercise, SHABAKA’s live shows are inspired by hip-hop performances where the track booms through the system while the MC commands the stage. Playing both saxophone and flutes, Shabaka envisions a hybrid laboratory: stems dissected in real time, synthesizers and samplers manipulated onstage, improvisation layered over familiar frameworks. Performing as a duo with drummer Austin Williamson, he aims for elasticity. No two nights alike: landmarks within the set, yes, but freedom inside them."
+    },
+    {
       "event_type": "comedy",
       "needs_review": false,
       "headline_artists": [
@@ -2350,8 +2382,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Witch Ripper",
+          "apple_music": "https://music.apple.com/us/artist/witch-ripper/1370698164",
+          "spotify": "https://open.spotify.com/artist/3v6xMwgOKzEYpZNalgtqhI",
+          "confidence": 1.0,
+          "matched": "Witch Ripper",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -2462,6 +2505,38 @@
       "note": null,
       "description": null,
       "artist_bio": null
+    },
+    {
+      "event_type": "comedy",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Dara Ó Briain",
+          "apple_music": "https://books.apple.com/us/author/dara-o-briain/id269058438",
+          "spotify": "https://open.spotify.com/artist/64JqmyscFxMbI2CtzExa9O",
+          "confidence": 1.0,
+          "matched": "Dara O Briain",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-27",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/dara-o-briain/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/dara-o-briain/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Ireland's favorite comedian returns! After a massive, two-year tour across Britain, Ireland, Europe and Australia, the hugely popular Irish comedian, brings his hilarious blockbuster stand-up show to the US and Canada.Dara is a Taskmaster champion, host of BBC / TLC’s Mock The Week, a regular star of BBC’s Live at the Apollo, and many more. He’s released multiple, acclaimed stand-up specials across the BBC and Amazon Prime.He’s been one of the biggest and best comedians in Britain and Ireland for two decades, and his latest show is a widely acclaimed masterpiece of humour and storytelling.Having found his birth mother in his last stand-up show, Dara’s latest show shares the story of him searching for his birth father. All the while, doing his favorite thing: standing in a theatre, telling stories and creating madness with the audience. It’s moving, it’s chaotic, it’s Dara at his best."
     },
     {
       "event_type": "music",
@@ -3417,26 +3492,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 73,
-      "comedy": 20,
+      "music": 74,
+      "comedy": 21,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 90,
-      "found": 73,
-      "exact": 63,
+      "unique_artists": 93,
+      "found": 76,
+      "exact": 66,
       "close": 3,
       "flagged": 7,
       "not_found": 17
     },
     "spotify": {
-      "unique_artists": 90,
-      "linked": 68,
+      "unique_artists": 93,
+      "linked": 71,
       "venue": 0,
-      "api": 68,
+      "api": 71,
       "feed": 0,
-      "shows_with_link": 71
+      "shows_with_link": 73
     }
   }
 }

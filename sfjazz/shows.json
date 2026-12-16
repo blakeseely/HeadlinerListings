@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 86,
+  "scraped_at": "2026-12-16",
+  "count": 85,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Stella Cole",
-          "apple_music": "https://music.apple.com/us/artist/stella-cole/1543647772",
-          "spotify": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR",
-          "confidence": 1.0,
-          "matched": "Stella Cole",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-15",
-      "doors": null,
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/stella-cole/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/stella-cole/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2795,26 +2763,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 86,
+      "music": 85,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 59,
-      "found": 28,
-      "exact": 24,
+      "unique_artists": 58,
+      "found": 27,
+      "exact": 23,
       "close": 0,
       "flagged": 4,
       "not_found": 31
     },
     "spotify": {
-      "unique_artists": 59,
-      "linked": 39,
+      "unique_artists": 58,
+      "linked": 38,
       "venue": 0,
-      "api": 39,
+      "api": 38,
       "feed": 0,
-      "shows_with_link": 63
+      "shows_with_link": 62
     }
   }
 }

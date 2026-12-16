@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
+  "scraped_at": "2026-12-16",
   "count": 32,
   "shows": [
     {
@@ -55,8 +55,19 @@
           "spotify_source": "venue"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Totalna Tama",
+          "apple_music": "https://music.apple.com/us/artist/totalna-tama/6826935904",
+          "spotify": null,
+          "confidence": 1.0,
+          "matched": "Totalna Tama",
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Totalitär @ 67%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -64,7 +75,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://faithnomore.request.ticketmaster.com/splash?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://thefoxoakland.com/events/faith-no-more-261218",
       "room": null,
       "age_rating": "all ages",
@@ -223,13 +234,33 @@
           "spotify_source": "api"
         },
         {
-          "name": "The New Standard & More! Hosted by Big Court Music by D. Sharp",
+          "name": "The New Standard & More!",
+          "apple_music": "https://music.apple.com/us/artist/the-new-standard/1436950275",
+          "spotify": null,
+          "confidence": 0.8,
+          "matched": "The New Standard",
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: The New Standards @ 78%)",
+          "spotify_source": null
+        },
+        {
+          "name": "Hosted by Big Court",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Gordon Goodwin's Big Phat Band @ 33%)",
+          "spotify_label": "no confident match (closest: Big Country @ 53%)",
+          "spotify_source": null
+        },
+        {
+          "name": "Music by D. Sharp",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.7,
+          "matched": null,
+          "apple_label": "no confident match (closest: D Sharp @ 70%)",
+          "spotify_label": "no confident match (closest: Dee Dee Sharp @ 53%)",
           "spotify_source": null
         }
       ],
@@ -1335,15 +1366,15 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 50,
-      "found": 46,
-      "exact": 41,
-      "close": 1,
+      "unique_artists": 53,
+      "found": 48,
+      "exact": 42,
+      "close": 2,
       "flagged": 4,
-      "not_found": 4
+      "not_found": 5
     },
     "spotify": {
-      "unique_artists": 50,
+      "unique_artists": 53,
       "linked": 47,
       "venue": 34,
       "api": 13,

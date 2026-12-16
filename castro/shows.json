@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 49,
+  "scraped_at": "2026-12-16",
+  "count": 48,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Syd",
-          "apple_music": "https://music.apple.com/us/artist/syd/504550699",
-          "spotify": "https://open.spotify.com/artist/3jk39CGeaaSO3FPKNx1RUx",
-          "confidence": 1.0,
-          "matched": "Syd",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Jaymin",
-          "apple_music": "https://music.apple.com/us/artist/jaymin/1821260030",
-          "spotify": "https://open.spotify.com/artist/0E75S8bHq2dxcl9WGQvn94",
-          "confidence": 1.0,
-          "matched": "Jaymin",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-15",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/syd-beard-tour-san-francisco-california-12-15-2026/event/1C00652CF6CA7DE9?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://thecastro.com/events/syd-261215",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": "This event is",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -363,8 +320,8 @@
       "date": "2026-12-31",
       "doors": "9:00 pm",
       "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/horsegiirl-18-san-francisco-california-12-31-2026/event/1C00656D4871905F?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
+      "ticket_link": null,
+      "ticket_status": "sold out",
       "event_page": "https://thecastro.com/events/horsegiirl-261231",
       "room": null,
       "age_rating": null,
@@ -1787,26 +1744,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 48,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 59,
-      "found": 55,
-      "exact": 51,
+      "unique_artists": 57,
+      "found": 53,
+      "exact": 49,
       "close": 1,
       "flagged": 3,
       "not_found": 4
     },
     "spotify": {
-      "unique_artists": 59,
-      "linked": 54,
-      "venue": 45,
-      "api": 9,
+      "unique_artists": 57,
+      "linked": 52,
+      "venue": 44,
+      "api": 8,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 44
     }
   }
 }

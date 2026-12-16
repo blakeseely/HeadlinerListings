@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 44,
+  "scraped_at": "2026-12-16",
+  "count": 47,
   "shows": [
     {
       "event_type": "music",
@@ -431,6 +431,38 @@
       "event_page": "https://www.augusthallsf.com/tm-event/sf-sketchfest-how-long-gone-featuring-special-guest-glaive/",
       "room": null,
       "age_rating": "5 and Over",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Renaissance Orchestra",
+          "apple_music": "https://music.apple.com/us/artist/renaissance-rock-orchestra/890665487",
+          "spotify": null,
+          "confidence": 0.8,
+          "matched": "Renaissance Rock Orchestra",
+          "apple_label": "close match: Renaissance Rock Orchestra",
+          "spotify_label": "no confident match (closest: THE RENAISSANCE @ 75%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-28",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/the-renaissance-orchestra-san-francisco-california-01-28-2027/event/1C006588E069E6FF",
+      "ticket_status": "on sale",
+      "event_page": "https://www.augusthallsf.com/tm-event/the-renaissance-orchestra/",
+      "room": null,
+      "age_rating": "Ages 5+",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1401,6 +1433,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Spencer Sutherland",
+          "apple_music": "https://music.apple.com/us/artist/spencer-sutherland/769508624",
+          "spotify": "https://open.spotify.com/artist/6mjz3NMhNE5SK7GsbJIg6C",
+          "confidence": 1.0,
+          "matched": "Spencer Sutherland",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Lé Lovesick Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-01",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/spencer-sutherland-le-lovesick-tour-san-francisco-california-05-01-2027/event/1C00658AFF98A137",
+      "ticket_status": "on sale",
+      "event_page": "https://www.augusthallsf.com/tm-event/spencer-sutherland-le-lovesick-tour/",
+      "room": null,
+      "age_rating": "Ages 5+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Jacob Banks",
           "apple_music": "https://music.apple.com/us/artist/jacob-banks/625014171",
           "spotify": "https://open.spotify.com/artist/0AepkoQhYvkjEzzwIcGxdV",
@@ -1422,6 +1486,38 @@
       "ticket_link": "https://www.ticketmaster.com/jacob-banks-san-francisco-california-05-05-2027/event/1C006579E76FED66",
       "ticket_status": "on sale",
       "event_page": "https://www.augusthallsf.com/tm-event/jacob-banks/",
+      "room": null,
+      "age_rating": "Ages 5+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Rehash",
+          "apple_music": "https://music.apple.com/us/artist/rehash/1650992577",
+          "spotify": "https://open.spotify.com/artist/10WfoBIKKTSqCvkeG1XW9T",
+          "confidence": 1.0,
+          "matched": "Rehash",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-09",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/rehash-san-francisco-california-05-09-2027/event/1C00658ABA8DD2F1",
+      "ticket_status": "on sale",
+      "event_page": "https://www.augusthallsf.com/tm-event/rehash/",
       "room": null,
       "age_rating": "Ages 5+",
       "note": null,
@@ -1506,26 +1602,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 44,
+      "music": 47,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 34,
-      "found": 25,
-      "exact": 24,
+      "unique_artists": 37,
+      "found": 28,
+      "exact": 26,
       "close": 0,
-      "flagged": 1,
+      "flagged": 2,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 34,
-      "linked": 26,
+      "unique_artists": 37,
+      "linked": 28,
       "venue": 0,
-      "api": 26,
+      "api": 28,
       "feed": 0,
-      "shows_with_link": 27
+      "shows_with_link": 29
     }
   }
 }

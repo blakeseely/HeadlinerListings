@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-15",
-  "count": 35,
+  "scraped_at": "2026-12-16",
+  "count": 36,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "feeble little horse",
-          "apple_music": "https://music.apple.com/us/artist/feeble-little-horse/1564273208",
-          "spotify": "https://open.spotify.com/artist/2GJa7lPCjAB1rKXptXrfy8",
-          "confidence": 1.0,
-          "matched": "feeble little horse",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "MOP",
-          "apple_music": "https://music.apple.com/us/artist/mop/1664329629",
-          "spotify": "https://open.spotify.com/artist/4pgjEpAP1k4epnwZWmbHTf",
-          "confidence": 1.0,
-          "matched": "Mop",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "bitknot tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-15",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/feeble-little-horse-music-box-tickets/14936783?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -239,6 +196,90 @@
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/buckethead-music-box-tickets/14265074?REFID=bupwebsite",
       "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
+          "name": "THIS NEVER HAPPENED feat. MASSANE",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: This Never Happened @ 70%)",
+          "spotify_source": null
+        },
+        {
+          "name": "QRION",
+          "apple_music": "https://music.apple.com/us/artist/qrion/1001881694",
+          "spotify": "https://open.spotify.com/artist/0bGDTQ78MVgI5Snqo9KJZw",
+          "confidence": 1.0,
+          "matched": "Qrion",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "PARIS",
+          "apple_music": "https://music.apple.com/us/artist/paris/74242491",
+          "spotify": "https://open.spotify.com/artist/2EXpthNgSeTDeX8nGwxppp",
+          "confidence": 1.0,
+          "matched": "Paris",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2026-12-31",
+      "doors": null,
+      "show_time": "10:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/this-never-happened-feat-massane-music-box-tickets/15117353?REFID=bupwebsite",
+      "ticket_status": "not on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "DJ Mandy",
+          "apple_music": "https://music.apple.com/us/artist/dj-mandy/1822855677",
+          "spotify": "https://open.spotify.com/artist/4p2xDjEJLI7pgml2xOb3iT",
+          "confidence": 1.0,
+          "matched": "DJ Mandy",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-01",
+      "doors": null,
+      "show_time": "10:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/dj-mandy-music-box-tickets/15117363?REFID=bupwebsite",
+      "ticket_status": "not on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -642,17 +683,27 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Radio Thieves",
+          "apple_music": "https://music.apple.com/us/artist/among-radio-thieves/1450023602",
+          "spotify": "https://open.spotify.com/artist/5QjXyg0KGaQewlFAFemYoP",
+          "confidence": 0.8,
+          "matched": "Among Radio Thieves",
+          "apple_label": "close match: Among Radio Thieves",
+          "spotify_label": "close match: Among Radio Thieves",
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": false,
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-02-20",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/led-zepagain-music-box-tickets/14352054?REFID=bupwebsite",
+      "ticket_link": "https://www.ticketweb.com/event/led-zepagain-radio-thieves-music-box-tickets/14352054?REFID=bupwebsite",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1304,26 +1355,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 34,
+      "music": 35,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 48,
-      "found": 39,
-      "exact": 33,
+      "unique_artists": 51,
+      "found": 41,
+      "exact": 34,
       "close": 0,
-      "flagged": 6,
-      "not_found": 9
+      "flagged": 7,
+      "not_found": 10
     },
     "spotify": {
-      "unique_artists": 48,
-      "linked": 38,
+      "unique_artists": 51,
+      "linked": 40,
       "venue": 0,
-      "api": 38,
+      "api": 40,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 32
     }
   }
 }
