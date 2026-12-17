@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 85,
+  "scraped_at": "2026-12-17",
+  "count": 84,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Queen's Cartoonists",
-          "apple_music": "https://music.apple.com/us/artist/the-queens-cartoonists/1451513820",
-          "spotify": "https://open.spotify.com/artist/1PXKUTaNEECbGITkLHCgB1",
-          "confidence": 1.0,
-          "matched": "The Queen's Cartoonists",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": null,
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/the-queens-cartoonists/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/the-queens-cartoonists/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2763,26 +2731,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 85,
+      "music": 84,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 58,
-      "found": 27,
-      "exact": 23,
+      "unique_artists": 57,
+      "found": 26,
+      "exact": 22,
       "close": 0,
       "flagged": 4,
       "not_found": 31
     },
     "spotify": {
-      "unique_artists": 58,
-      "linked": 38,
+      "unique_artists": 57,
+      "linked": 37,
       "venue": 0,
-      "api": 38,
+      "api": 37,
       "feed": 0,
-      "shows_with_link": 62
+      "shows_with_link": 61
     }
   }
 }

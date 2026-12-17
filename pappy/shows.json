@@ -37,53 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
+  "scraped_at": "2026-12-17",
   "count": 70,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Vandals",
-          "apple_music": "https://music.apple.com/us/artist/the-vandals/3563419",
-          "spotify": "https://open.spotify.com/artist/4AqIRTZF6DDmKmdorgFug6",
-          "confidence": 1.0,
-          "matched": "The Vandals",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Bad Cop Bad Cop",
-          "apple_music": "https://music.apple.com/us/artist/bad-cop-bad-cop/335899358",
-          "spotify": "https://open.spotify.com/artist/226ZwHRFmxyMqgXCoEkUbq",
-          "confidence": 1.0,
-          "matched": "Bad Cop Bad Cop",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Pappy & Harriet's Presents:"
-      ],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-vandals-bad-cop-bad-pappy-harriets-tickets/14439424?theme=PappyandHarriets",
-      "ticket_status": "sold out",
-      "event_page": "https://www.ticketweb.com/event/the-vandals-bad-cop-bad-pappy-harriets-tickets/14439424?theme=PappyandHarriets",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -784,7 +740,7 @@
       "doors": "8:30 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/an-evening-with-the-english-pappy-harriets-tickets/15101253?theme=PappyandHarriets",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://www.ticketweb.com/event/an-evening-with-the-english-pappy-harriets-tickets/15101253?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
@@ -2524,6 +2480,40 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Glen Matlock & The Maestros",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Glenn Miller Orchestra @ 57%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Pappy & Harriet's Presents:"
+      ],
+      "set_format": null,
+      "date": "2027-04-15",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/glen-matlock-the-maestros-pappy-harriets-tickets/15101683?theme=PappyandHarriets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketweb.com/event/glen-matlock-the-maestros-pappy-harriets-tickets/15101683?theme=PappyandHarriets",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Robert Lester Folsom",
           "apple_music": "https://music.apple.com/us/artist/robert-lester-folsom/335681461",
           "spotify": "https://open.spotify.com/artist/5uQyXHg4ph7gNlnZHxt9kX",
@@ -2830,20 +2820,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 108,
-      "found": 92,
-      "exact": 88,
+      "unique_artists": 107,
+      "found": 90,
+      "exact": 86,
       "close": 3,
       "flagged": 1,
-      "not_found": 16
+      "not_found": 17
     },
     "spotify": {
-      "unique_artists": 108,
-      "linked": 93,
+      "unique_artists": 107,
+      "linked": 91,
       "venue": 0,
-      "api": 93,
+      "api": 91,
       "feed": 0,
-      "shows_with_link": 60
+      "shows_with_link": 59
     }
   }
 }

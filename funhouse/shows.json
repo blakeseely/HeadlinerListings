@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 26,
+  "scraped_at": "2026-12-17",
+  "count": 27,
   "shows": [
     {
       "event_type": "music",
@@ -509,6 +509,99 @@
       "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.elcorazonseattle.com/shows/almighty-conman-the-third-black-light-knights-carter-wilson-flatline-21-jan",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Wacken Metal Battle USA – Washington Preliminary Round",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Waking the Cadaver @ 18%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Demansia",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.75,
+          "matched": null,
+          "apple_label": "no confident match (closest: Dementia @ 75%)",
+          "spotify_label": "no confident match (closest: demxntia @ 75%)",
+          "spotify_source": null
+        },
+        {
+          "name": "City of Reign",
+          "apple_music": "https://music.apple.com/us/artist/city-of-reign/1457212245",
+          "spotify": "https://open.spotify.com/artist/5niRPcBLsvqLYQflAfl3Y9",
+          "confidence": 1.0,
+          "matched": "City Of Reign",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Electric Head",
+          "apple_music": "https://music.apple.com/us/artist/electric-head/1688559825",
+          "spotify": "https://open.spotify.com/artist/6RLEE3WBt4moQRHrz4RhSt",
+          "confidence": 1.0,
+          "matched": "Electric Head",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Invicta",
+          "apple_music": "https://music.apple.com/us/artist/invicta/1360140898",
+          "spotify": "https://open.spotify.com/artist/5VCTAmj635nmUbKZwXmcAL",
+          "confidence": 1.0,
+          "matched": "Invicta",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Cascadian Demise",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.667,
+          "matched": null,
+          "apple_label": "no confident match (closest: The Cascadian Divide @ 67%)",
+          "spotify_label": "no confident match (closest: Her Demise My Rise @ 41%)",
+          "spotify_source": null
+        },
+        {
+          "name": "On Your Six",
+          "apple_music": "https://music.apple.com/us/artist/on-your-six/1837805498",
+          "spotify": "https://open.spotify.com/artist/5tLG5wkkhQo8vEoA6oh5xk",
+          "confidence": 1.0,
+          "matched": "On Your Six",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-23",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/the-wacken-metal-battle-usa-washington-preliminary-round-23-jan",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1229,26 +1322,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 26,
+      "music": 27,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 59,
-      "found": 49,
-      "exact": 48,
+      "unique_artists": 66,
+      "found": 53,
+      "exact": 52,
       "close": 0,
       "flagged": 1,
-      "not_found": 10
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 59,
-      "linked": 48,
+      "unique_artists": 66,
+      "linked": 52,
       "venue": 0,
-      "api": 48,
+      "api": 52,
       "feed": 0,
-      "shows_with_link": 21
+      "shows_with_link": 22
     }
   }
 }

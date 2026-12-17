@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 45,
+  "scraped_at": "2026-12-17",
+  "count": 47,
   "shows": [
     {
       "event_type": "music",
@@ -1433,6 +1433,40 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "David J",
+          "apple_music": "https://music.apple.com/us/artist/david-j/1470678713",
+          "spotify": "https://open.spotify.com/artist/3PO1jRVb0lsv2140VTXOQo",
+          "confidence": 1.0,
+          "matched": "David J",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Live Nation presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-01",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/david-j-swedish-american-hall-tickets/15105633?pl=cafedunord&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-04-01-david-j",
+      "room": "Swedish American Hall (upstairs)",
+      "age_rating": null,
+      "note": null,
+      "description": "first come first served open seating David J brings his new album to the stage. It's a record about the connections that outlast everything, in life and in death: love found and lost, endings and new beginnings, requiems and revelations. Expect a night that's haunting, reflective and deeply moving, from one of post-punk's most enduring voices.",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Victoryland",
           "apple_music": "https://music.apple.com/us/artist/victoryland/1758051083",
           "spotify": "https://open.spotify.com/artist/63tTs259cHmrkQ7lGTmDdp",
@@ -1494,6 +1528,40 @@
       "age_rating": "All ages",
       "note": null,
       "description": "Arthur Hill has established himself as an artist in his own right. His two 2025 EPs, 'Missed Again' and 'In The Middle of Somewhere,' introduced his distinctive blend of witty lyricism, infectious pop and genuine emotional honesty, while his growing live presence has seen him…",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Brennan Wedl",
+          "apple_music": "https://music.apple.com/us/artist/brennan-wedl/1474530303",
+          "spotify": "https://open.spotify.com/artist/60YFU6VpDwNGQnFYU63Efh",
+          "confidence": 1.0,
+          "matched": "Brennan Wedl",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Live Nation presents"
+      ],
+      "set_format": null,
+      "date": "2027-04-08",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/brennan-wedl-swedish-american-hall-tickets/15108073?pl=cafedunord&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-04-08-brennan-wedl",
+      "room": "Swedish American Hall (upstairs)",
+      "age_rating": "All ages",
+      "note": null,
+      "description": "Brennan Wed brings unforgettable music that mixes punk, grunge and Americana into what she calls \"grungetry.\" Picture snarling rock songs with a Hole meets Sheryl Crow edge next to twangy, pedal-steel heartbreakers and sweet, sing-along anthems about friendship and following…",
       "artist_bio": null
     },
     {
@@ -1748,26 +1816,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 45,
+      "music": 47,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 60,
-      "found": 58,
-      "exact": 55,
+      "unique_artists": 62,
+      "found": 60,
+      "exact": 57,
       "close": 1,
       "flagged": 2,
       "not_found": 2
     },
     "spotify": {
-      "unique_artists": 60,
-      "linked": 57,
+      "unique_artists": 62,
+      "linked": 59,
       "venue": 0,
-      "api": 57,
+      "api": 59,
       "feed": 0,
-      "shows_with_link": 44
+      "shows_with_link": 46
     }
   }
 }

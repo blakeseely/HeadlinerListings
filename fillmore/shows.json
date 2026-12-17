@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 33,
+  "scraped_at": "2026-12-17",
+  "count": 32,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Yung Gravy",
-          "apple_music": "https://music.apple.com/us/artist/yung-gravy/1165036761",
-          "spotify": "https://open.spotify.com/artist/2YOYua8FpudSEiB9s88IgQ",
-          "confidence": 1.0,
-          "matched": "Yung Gravy",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Terror Reid",
-          "apple_music": "https://music.apple.com/us/artist/terror-reid/1221648816",
-          "spotify": "https://open.spotify.com/artist/5No9X0ZejwFDnD1dVllwQA",
-          "confidence": 1.0,
-          "matched": "TERROR REID",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "The Joyrider Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/yung-gravy-the-joyrider-tour-san-francisco-california-12-16-2026/event/1C006515F563DE3C",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/yung-gravy-the-joyrider-tour-san-francisco-california-12-16-2026/event/1C006515F563DE3C",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1407,6 +1364,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "ALO",
+          "apple_music": "https://music.apple.com/us/artist/alo/121829714",
+          "spotify": null,
+          "confidence": 1.0,
+          "matched": "ALO",
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Alonzo @ 67%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-20",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/alo-tour-damour-san-francisco-california-03-20-2027/event/1C00658F83DB69D7",
+      "ticket_status": null,
+      "event_page": "https://www.ticketmaster.com/alo-tour-damour-san-francisco-california-03-20-2027/event/1C00658F83DB69D7",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Grateful Shred",
           "apple_music": "https://music.apple.com/us/artist/grateful-shred/1454461227",
           "spotify": "https://open.spotify.com/artist/44G9mngUyQol4lNhoPIamb",
@@ -1465,62 +1454,30 @@
       "note": null,
       "description": "Doors 7:00pm / Show 8:00pm",
       "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "SZN4",
-          "apple_music": "https://music.apple.com/us/artist/szn4/1824035758",
-          "spotify": "https://open.spotify.com/artist/3aVcen0IJtz6svz8DVlpfc",
-          "confidence": 1.0,
-          "matched": "SZN4",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "I Fear Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-04-10",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/szn4-i-fear-tour-san-francisco-california-04-10-2027/event/1C00657E94266A25",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/szn4-i-fear-tour-san-francisco-california-04-10-2027/event/1C00657E94266A25",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm",
-      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 47,
-      "found": 40,
-      "exact": 38,
+      "unique_artists": 45,
+      "found": 38,
+      "exact": 36,
       "close": 0,
       "flagged": 2,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 47,
-      "linked": 42,
+      "unique_artists": 45,
+      "linked": 39,
       "venue": 0,
-      "api": 42,
+      "api": 39,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 27
     }
   }
 }

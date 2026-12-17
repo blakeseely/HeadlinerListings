@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 55,
+  "scraped_at": "2026-12-17",
+  "count": 56,
   "shows": [
     {
       "event_type": "music",
@@ -1151,6 +1151,40 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The Fourth Wall // Early Internet // Feeg",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Churgney Gurgney @ 32%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Holocene Presents"
+      ],
+      "set_format": null,
+      "date": "2027-02-17",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/59797106/the-fourth-wall-early-internet-feeg-21-portland-holocene?partner_id=100",
+      "ticket_status": "on sale",
+      "event_page": "https://www.holocene.org/events/2027-02-17-the-fourth-wall-early-internet-feeg",
+      "room": null,
+      "age_rating": "21+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Riria",
           "apple_music": "https://music.apple.com/us/artist/riria/6830296374",
           "spotify": "https://open.spotify.com/artist/1J6OD7vLbjEuFVgVRlusmS",
@@ -2021,21 +2055,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 52,
       "comedy": 2,
       "film": 0,
       "other": 2
     },
     "apple_music": {
-      "unique_artists": 69,
+      "unique_artists": 70,
       "found": 31,
       "exact": 30,
       "close": 0,
       "flagged": 1,
-      "not_found": 38
+      "not_found": 39
     },
     "spotify": {
-      "unique_artists": 69,
+      "unique_artists": 70,
       "linked": 31,
       "venue": 0,
       "api": 31,

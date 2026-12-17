@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 36,
+  "scraped_at": "2026-12-17",
+  "count": 35,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Venna",
-          "apple_music": "https://music.apple.com/us/artist/venna/1508130647",
-          "spotify": "https://open.spotify.com/artist/7qKJMpPZfyGHHwPgsjgFCP",
-          "confidence": 1.0,
-          "matched": "Venna",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Khal!l",
-          "apple_music": "https://music.apple.com/us/artist/khal-l/1472901286",
-          "spotify": "https://open.spotify.com/artist/4tlDGVrh821Y1AXIWarzNe",
-          "confidence": 1.0,
-          "matched": "Khal!l",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "North America Tour 26' Malik",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/venna-north-america-music-box-tickets/15018503?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1355,26 +1312,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 34,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 51,
-      "found": 41,
-      "exact": 34,
+      "unique_artists": 49,
+      "found": 39,
+      "exact": 32,
       "close": 0,
       "flagged": 7,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 51,
-      "linked": 40,
+      "unique_artists": 49,
+      "linked": 38,
       "venue": 0,
-      "api": 40,
+      "api": 38,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 31
     }
   }
 }

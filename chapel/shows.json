@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
+  "scraped_at": "2026-12-17",
   "count": 54,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Fred Barchetta (Rush Tribute)",
-          "apple_music": "https://music.apple.com/us/artist/red-barchetta/195038639",
-          "spotify": null,
-          "confidence": 0.963,
-          "matched": "Red Barchetta",
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Fred Durst @ 58%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Dream Off (Aerosmith Tribute)",
-          "apple_music": "https://music.apple.com/us/artist/dreamoff/1732315395",
-          "spotify": null,
-          "confidence": 0.941,
-          "matched": "DreamOff",
-          "apple_label": "close match: DreamOff",
-          "spotify_label": "no confident match (closest: Dream Fuzz @ 74%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/fred-barchetta-rush-tribute/711661?afflky=TheChapel",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/fred-barchetta-rush-tribute/711661?afflky=TheChapel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -191,7 +148,7 @@
       "doors": "7:30 pm",
       "show_time": "8:30 pm",
       "ticket_link": "https://wl.seetickets.us/event/ramones-x/705091?afflky=TheChapel",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://wl.seetickets.us/event/ramones-x/705091?afflky=TheChapel",
       "room": null,
       "age_rating": null,
@@ -679,7 +636,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://wl.seetickets.us/event/nora-brown-with-stephanie-coleman/706553?afflky=TheChapel",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://wl.seetickets.us/event/nora-brown-with-stephanie-coleman/706553?afflky=TheChapel",
       "room": null,
       "age_rating": null,
@@ -1302,6 +1259,49 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Mick Turner and Papa M",
+          "apple_music": "https://music.apple.com/us/artist/mick-turner/57675044",
+          "spotify": null,
+          "confidence": 0.95,
+          "matched": "Mick Turner",
+          "apple_label": "compound bill — links to Mick Turner only",
+          "spotify_label": "no confident match (closest: Tina Turner @ 48%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Josephine Foster",
+          "apple_music": "https://music.apple.com/us/artist/josephine-foster/65704045",
+          "spotify": "https://open.spotify.com/artist/1fVyf1LbeIEE4DUT4dZhHL",
+          "confidence": 1.0,
+          "matched": "Josephine Foster",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-04",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/mick-turner-and-papa-m/714849?afflky=TheChapel",
+      "ticket_status": null,
+      "event_page": "https://wl.seetickets.us/event/mick-turner-and-papa-m/714849?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "76th Street",
           "apple_music": "https://music.apple.com/us/artist/76th-street/911372797",
           "spotify": "https://open.spotify.com/artist/0UCzjO1IZ1PW2l5Z0Gmifr",
@@ -1407,7 +1407,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://wl.seetickets.us/event/s-carey/713546?afflky=TheChapel",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://wl.seetickets.us/event/s-carey/713546?afflky=TheChapel",
       "room": null,
       "age_rating": null,
@@ -2206,18 +2206,18 @@
     "apple_music": {
       "unique_artists": 85,
       "found": 69,
-      "exact": 62,
-      "close": 4,
+      "exact": 63,
+      "close": 3,
       "flagged": 3,
       "not_found": 16
     },
     "spotify": {
       "unique_artists": 85,
-      "linked": 67,
+      "linked": 68,
       "venue": 0,
-      "api": 67,
+      "api": 68,
       "feed": 0,
-      "shows_with_link": 50
+      "shows_with_link": 51
     }
   }
 }

@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 73,
+  "scraped_at": "2026-12-17",
+  "count": 72,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Swervedriver",
-          "apple_music": "https://music.apple.com/us/artist/swervedriver/388347",
-          "spotify": "https://open.spotify.com/artist/0Sd7X8SxWV0AyDLbvd4uEu",
-          "confidence": 1.0,
-          "matched": "Swervedriver",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Waves Crashing",
-          "apple_music": "https://music.apple.com/us/artist/waves-crashing/1486433313",
-          "spotify": "https://open.spotify.com/artist/6PeLe26WdRC09gYqPmBpNg",
-          "confidence": 1.0,
-          "matched": "Waves Crashing",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "raise at 35",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": "7:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1443845/swervedriver-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/swervedriver-tickets-1443845",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2943,7 +2900,7 @@
       "doors": "7:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1738368/bon-entendeur-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/bon-entendeur-tickets-1738368",
       "room": null,
       "age_rating": "21 & Over",
@@ -2954,26 +2911,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 73,
+      "music": 72,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 126,
-      "found": 115,
-      "exact": 105,
+      "unique_artists": 124,
+      "found": 113,
+      "exact": 103,
       "close": 2,
       "flagged": 8,
       "not_found": 11
     },
     "spotify": {
-      "unique_artists": 126,
-      "linked": 111,
+      "unique_artists": 124,
+      "linked": 109,
       "venue": 0,
-      "api": 111,
+      "api": 109,
       "feed": 0,
-      "shows_with_link": 67
+      "shows_with_link": 66
     }
   }
 }

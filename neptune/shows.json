@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 102,
+  "scraped_at": "2026-12-17",
+  "count": 101,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Criminal Presents",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Black Criminal Presents DeCRIM @ 70%)",
-          "spotify_label": "no confident match (closest: Black Criminal Presents DeCRIM @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Phoebe Judge",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.762,
-          "matched": null,
-          "apple_label": "no confident match (closest: Phoebe Jo @ 76%)",
-          "spotify_label": "no confident match (closest: Phoebe Bridgers @ 74%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "An Evening",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "The premise of the podcast Criminal has always been to tell stories about people \"who’ve done wrong, been wronged, or gotten caught somewhere in the middle.\" In this all-new, intimate, and darkly funny show, host Phoebe Judge tells those stories about herself and the people she loves. Growing up in an eccentric, unpredictable family in Chicago, Judge began discovering family secrets. Judge shares how those secrets have shaped her life - including the work she does as a journalist and host of a true crime podcast.Phoebe Judge is the host and co-creator of Criminal, This is Love, and Phoebe Reads a Mystery. Criminal was named the “best true crime podcast of all time” by Entertainment Weekly, while The New York Times has called it a “venerated series” that has “grown only more impressive with time.” This Is Love has been named one of the year’s best podcasts by Time, which wrote that “listening can feel like a contact high,” and has been praised by The Guardian as “beautifully paced, with memorable details.” Previously, Phoebe was a host at WUNC North Carolina Public Radio, a producer for The Story with Dick Gordon, and a reporter based on the Mississippi Gulf Coast. She covered the BP oil spill and the aftermath of Hurricane Katrina for Mississippi Public Broadcasting and National Public Radio. Phoebe’s work has won multiple Edward R. Murrow and Associated Press awards."
-    },
     {
       "event_type": "other",
       "needs_review": false,
@@ -3492,21 +3449,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 74,
+      "music": 73,
       "comedy": 21,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 93,
+      "unique_artists": 91,
       "found": 76,
       "exact": 66,
       "close": 3,
       "flagged": 7,
-      "not_found": 17
+      "not_found": 15
     },
     "spotify": {
-      "unique_artists": 93,
+      "unique_artists": 91,
       "linked": 71,
       "venue": 0,
       "api": 71,

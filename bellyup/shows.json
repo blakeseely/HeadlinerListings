@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-16",
-  "count": 119,
+  "scraped_at": "2026-12-17",
+  "count": 120,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Venice Christmas Show",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: The Christmas Collective @ 61%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-16",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-venice-christmas-show-belly-up-tickets/14219864?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1078,7 +1046,7 @@
       "doors": null,
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-english-beat-smoke-belly-up-tickets/14359964?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -1150,28 +1118,78 @@
     },
     {
       "event_type": "music",
-      "needs_review": false,
+      "needs_review": true,
       "headline_artists": [
         {
-          "name": "Fiesta Del Sol",
+          "name": "Fiesta Del Sol Battle of the Bands",
           "apple_music": null,
           "spotify": null,
-          "confidence": 0.7,
+          "confidence": 0.0,
           "matched": null,
-          "apple_label": "no confident match (closest: Fiestas del Sol @ 70%)",
-          "spotify_label": "no confident match (closest: Fiestas del Sol @ 70%)",
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Chicano Batman @ 38%)",
           "spotify_source": null
+        },
+        {
+          "name": "Projekt X",
+          "apple_music": "https://music.apple.com/us/artist/projekt-x/1063778466",
+          "spotify": "https://open.spotify.com/artist/1xdvGbH8hbYbwmiib8zHjM",
+          "confidence": 1.0,
+          "matched": "Projekt X",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Signal For Pilot",
+          "apple_music": "https://music.apple.com/us/artist/signal-for-pilot/543620354",
+          "spotify": "https://open.spotify.com/artist/6Lnmneud5RtvDaMg6jgbI8",
+          "confidence": 1.0,
+          "matched": "Signal for Pilot",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "The Dimes",
+          "apple_music": "https://music.apple.com/us/artist/the-dimes/1851152410",
+          "spotify": "https://open.spotify.com/artist/5Xy8GpNg0gRhWPMXTViLse",
+          "confidence": 1.0,
+          "matched": "The Dimes",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "The Dysfunktionals",
+          "apple_music": "https://music.apple.com/us/artist/the-dysfunctionals/958363648",
+          "spotify": null,
+          "confidence": 0.944,
+          "matched": "The Dysfunctionals",
+          "apple_label": "close match: The Dysfunctionals",
+          "spotify_label": "no confident match (closest: The Distillers @ 62%)",
+          "spotify_source": null
+        },
+        {
+          "name": "Sylvie Rose",
+          "apple_music": "https://music.apple.com/us/artist/sylvie-rose/1549299053",
+          "spotify": "https://open.spotify.com/artist/76REl8yA8XgOy2wrzyVEzn",
+          "confidence": 1.0,
+          "matched": "sylvie rose",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Battle of the Bands",
+      "multi_artist": true,
+      "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-01-11",
       "doors": null,
       "show_time": "6:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/fiesta-del-sol-belly-up-tickets/14359514?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/fiesta-del-sol-battle-of-belly-up-tickets/14359514?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -4498,6 +4516,70 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "The White Buffalo",
+          "apple_music": "https://music.apple.com/us/artist/the-white-buffalo/81654323",
+          "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT",
+          "confidence": 1.0,
+          "matched": "The White Buffalo",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-07-09",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-white-buffalo-belly-up-tickets/14451394?REFID=bupwebsite&theme=bellyup",
+      "ticket_status": "not on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The White Buffalo",
+          "apple_music": "https://music.apple.com/us/artist/the-white-buffalo/81654323",
+          "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT",
+          "confidence": 1.0,
+          "matched": "The White Buffalo",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-07-10",
+      "doors": null,
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-white-buffalo-belly-up-tickets/14451404?REFID=bupwebsite&theme=bellyup",
+      "ticket_status": "not on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Windhand",
           "apple_music": "https://music.apple.com/us/artist/windhand/529673181",
           "spotify": "https://open.spotify.com/artist/6wE3e84Zg41JF04Z39i5wv",
@@ -4539,26 +4621,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 119,
+      "music": 120,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 162,
-      "found": 123,
-      "exact": 104,
+      "unique_artists": 167,
+      "found": 129,
+      "exact": 109,
       "close": 4,
-      "flagged": 15,
-      "not_found": 39
+      "flagged": 16,
+      "not_found": 38
     },
     "spotify": {
-      "unique_artists": 162,
-      "linked": 128,
+      "unique_artists": 167,
+      "linked": 133,
       "venue": 0,
-      "api": 128,
+      "api": 133,
       "feed": 0,
-      "shows_with_link": 93
+      "shows_with_link": 96
     }
   }
 }
