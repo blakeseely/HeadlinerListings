@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 23,
+  "scraped_at": "2026-12-18",
+  "count": 22,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Victoria Monét",
-          "apple_music": "https://music.apple.com/us/artist/victoria-mon%C3%A9t/540070252",
-          "spotify": "https://open.spotify.com/artist/63XBtGSEZINSyXylZxEUbv",
-          "confidence": 1.0,
-          "matched": "Victoria Monét",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-17",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-san-francisco-california-12-17-2026/event/1C006523E4C75D1A?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://billgrahamcivic.com/events/victoria-monet-261217",
-      "room": null,
-      "age_rating": "All ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Multi-hyphenate superstar and 3x Grammy-award winner Victoria Monét has been stealthily— and steadily— trailblazing her own gilded path in music for over a decade. She released her long-awaited debut album in 2023, JAGUAR II, and the extended version, JAGUAR II: Deluxe, in 2024. With JAGUAR II, Monét delivered a handful of singles from the album including her culture defining hit single “On My Mama” – its iconic music video garnering over 107 million views. “On My Mama” earned three #1 spots on the R&B / Hip-Hop radio and charted in the Top 40. She publicly received praise from music industry titans like Beyoncé, Janet Jackson, Cardi B, Bruno Mars, SZA, Adele, Kelly Rowland, Ariana Grande, Ciara, Zendaya and more. A critical darling, Victoria’s debut album was named the #1 Best of 2023 by The Hollywood Reporter and included on Best of 2023 lists by everyone from Barack Obama, Jay-Z, NPR, TIME, Rolling Stone, CLASH, VOGUE, ELLE, Harper’s BAZAAR, Billboard, AP and many more. She was also featured on the 2024 cover of Variety’s Grammy Issue and received both the “Rising Star” Award and “Triple Threat” Award at their annual Hitmakers event. Monét’s resounding breakthrough success with JAGUAR II resulted in two 2024 NAACP Image Awards for Outstanding Album and Outstanding New Artist, five 2024 BET Award nominations (including two wins for BET HER and Video of The Year), the 2024 Hitmaker Award at Billboard Power Players, TIME Magazine’s 2024 TIME100 Next Gen"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -222,8 +190,8 @@
       "date": "2027-01-01",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/illenium-18-san-francisco-california-01-01-2027/event/1C00653D9D023EF4?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
+      "ticket_link": null,
+      "ticket_status": "sold out",
       "event_page": "https://billgrahamcivic.com/events/illenium-270101",
       "room": null,
       "age_rating": "18+",
@@ -1061,26 +1029,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 23,
+      "music": 22,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 47,
-      "found": 37,
-      "exact": 36,
+      "unique_artists": 46,
+      "found": 36,
+      "exact": 35,
       "close": 0,
       "flagged": 1,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 47,
-      "linked": 38,
-      "venue": 27,
+      "unique_artists": 46,
+      "linked": 37,
+      "venue": 26,
       "api": 11,
       "feed": 0,
-      "shows_with_link": 14
+      "shows_with_link": 13
     }
   }
 }

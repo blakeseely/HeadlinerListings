@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 101,
+  "scraped_at": "2026-12-18",
+  "count": 102,
   "shows": [
     {
       "event_type": "other",
@@ -2510,8 +2510,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "aron!",
+          "apple_music": "https://music.apple.com/us/artist/aron/1673838787",
+          "spotify": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg",
+          "confidence": 1.0,
+          "matched": "aron!",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
@@ -2623,7 +2634,7 @@
       "presenters": [],
       "set_format": null,
       "date": "2027-05-01",
-      "doors": "5:00 pm",
+      "doors": null,
       "show_time": "6:00 pm",
       "ticket_link": "https://www.stgpresents.org/events/kelsey-cook/",
       "ticket_status": "on sale",
@@ -2632,7 +2643,39 @@
       "age_rating": "All Ages",
       "note": null,
       "description": null,
-      "artist_bio": "Kelsey Cook is the daughter of an International Yo-Yo Champion and a Professional Foosball player, which gave her zero chance of having a normal career one day. Kelsey's newest Netflix stand-up special \"Happy Hour\" reached the Top 5 Most Watched TV Shows in the U.S. in its first week. Her 2025 special \"Mark Your Territory\" debuted on Hulu and YouTube, and recently crossed 1.7 million views. Her first special \"The Hustler\" has amassed over 4.4 million views, also residing on Hulu and YouTube. She's performed on The Tonight Show with Jimmy Fallon multiple times, and has also appeared on Good Morning America, CBS' After Midnight, CBS' The Talk, Comedy Central's This is Not Happening, EPIX's Unprotected Sets, and more. She is currently on \"Reasonable Bedtime Tour,\" headlining over 40 cities across the country. Kelsey also co-hosts the Pretend Problems Podcast with her husband and fellow comedian, Chad Daniels. Her foosball web-series Wrists of Fury currently has over twenty episodes where Kelsey hustles fellow comedians who don't know she's a World Champion foosball player."
+      "artist_bio": "Kelsey Cook is the daughter of an International Yo-Yo Champion and a Professional Foosball player, which gave her zero chance of having a normal career one day.Kelsey's newest Netflix stand-up special \"Happy Hour\" reached the Top 5 Most Watched TV Shows in the U.S. in its first week. Her 2025 special \"Mark Your Territory\" debuted on Hulu and YouTube, and recently crossed 1.7 million views. Her first special \"The Hustler\" has amassed over 4.4 million views, also residing on Hulu and YouTube. She's performed on The Tonight Show with Jimmy Fallon multiple times, and has also appeared on Good Morning America, CBS' After Midnight, CBS' The Talk, Comedy Central's This is Not Happening, EPIX's Unprotected Sets, and more.She is currently on \"Reasonable Bedtime Tour,\" headlining over 40 cities across the country. Kelsey also co-hosts the Pretend Problems Podcast with her husband and fellow comedian, Chad Daniels.Her foosball web-series Wrists of Fury currently has over twenty episodes where Kelsey hustles fellow comedians who don't know she's a World Champion foosball player."
+    },
+    {
+      "event_type": "comedy",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Kelsey Cook",
+          "apple_music": "https://music.apple.com/us/artist/kelsey-cook/1435497310",
+          "spotify": "https://open.spotify.com/artist/2cE7toraGKDwhrbOYgW1zx",
+          "confidence": 1.0,
+          "matched": "Kelsey Cook",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-05-01",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.stgpresents.org/events/kelsey-cook/",
+      "ticket_status": "on sale",
+      "event_page": "https://www.stgpresents.org/events/kelsey-cook/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Kelsey Cook is the daughter of an International Yo-Yo Champion and a Professional Foosball player, which gave her zero chance of having a normal career one day.Kelsey's newest Netflix stand-up special \"Happy Hour\" reached the Top 5 Most Watched TV Shows in the U.S. in its first week. Her 2025 special \"Mark Your Territory\" debuted on Hulu and YouTube, and recently crossed 1.7 million views. Her first special \"The Hustler\" has amassed over 4.4 million views, also residing on Hulu and YouTube. She's performed on The Tonight Show with Jimmy Fallon multiple times, and has also appeared on Good Morning America, CBS' After Midnight, CBS' The Talk, Comedy Central's This is Not Happening, EPIX's Unprotected Sets, and more.She is currently on \"Reasonable Bedtime Tour,\" headlining over 40 cities across the country. Kelsey also co-hosts the Pretend Problems Podcast with her husband and fellow comedian, Chad Daniels.Her foosball web-series Wrists of Fury currently has over twenty episodes where Kelsey hustles fellow comedians who don't know she's a World Champion foosball player."
     },
     {
       "event_type": "music",
@@ -3450,25 +3493,25 @@
   "stats": {
     "event_types": {
       "music": 73,
-      "comedy": 21,
+      "comedy": 22,
       "film": 0,
       "other": 7
     },
     "apple_music": {
-      "unique_artists": 91,
-      "found": 76,
-      "exact": 66,
+      "unique_artists": 92,
+      "found": 77,
+      "exact": 67,
       "close": 3,
       "flagged": 7,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 91,
-      "linked": 71,
+      "unique_artists": 92,
+      "linked": 72,
       "venue": 0,
-      "api": 71,
+      "api": 72,
       "feed": 0,
-      "shows_with_link": 73
+      "shows_with_link": 74
     }
   }
 }

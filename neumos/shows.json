@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
+  "scraped_at": "2026-12-18",
   "count": 72,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Takuya Nakamura",
-          "apple_music": "https://music.apple.com/us/artist/takuya-nakamura/328475107",
-          "spotify": "https://open.spotify.com/artist/2dsG3u5vUZSGpQGEsq1unH",
-          "confidence": 1.0,
-          "matched": "Takuya Nakamura",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "RP Boo",
-          "apple_music": "https://music.apple.com/us/artist/rp-boo/404956999",
-          "spotify": "https://open.spotify.com/artist/678aHai0twQ5ZJcqO1KYWl",
-          "confidence": 1.0,
-          "matched": "RP Boo",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Shape The Future",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-17",
-      "doors": "7:00 pm",
-      "show_time": null,
-      "ticket_link": "https://www.axs.com/events/1601822/takuya-nakamura-tickets?skin=neumos",
-      "ticket_status": "on sale",
-      "event_page": "https://www.neumos.com/events/detail/takuya-nakamura-tickets-1601822",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -332,6 +289,38 @@
       "ticket_link": "https://www.axs.com/events/1708186/r-e-p-o-s-a-d-o-tickets?skin=neumos",
       "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/r-e-p-o-s-a-d-o-tickets-1708186",
+      "room": null,
+      "age_rating": "21 & Over",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Britney Spears Dance Party!",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.7,
+          "matched": null,
+          "apple_label": "no confident match (closest: Britney Spears @ 70%)",
+          "spotify_label": "no confident match (closest: Britney Spears @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Celebrating 20 Years of \"Blackout\"",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-08",
+      "doors": "10:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1752737/britney-spears-dance-party-tickets?skin=neumos",
+      "ticket_status": "on sale",
+      "event_page": "https://www.neumos.com/events/detail/britney-spears-dance-party-tickets-1752737",
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
@@ -1224,7 +1213,7 @@
       "doors": "7:00 pm",
       "show_time": null,
       "ticket_link": "https://www.axs.com/events/1744557/lady-radiator-tickets?skin=neumos",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/lady-radiator-tickets-1744557",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -2917,20 +2906,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 124,
-      "found": 113,
-      "exact": 103,
+      "unique_artists": 123,
+      "found": 111,
+      "exact": 101,
       "close": 2,
       "flagged": 8,
-      "not_found": 11
+      "not_found": 12
     },
     "spotify": {
-      "unique_artists": 124,
-      "linked": 109,
+      "unique_artists": 123,
+      "linked": 107,
       "venue": 0,
-      "api": 109,
+      "api": 107,
       "feed": 0,
-      "shows_with_link": 66
+      "shows_with_link": 65
     }
   }
 }

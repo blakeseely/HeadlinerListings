@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 47,
+  "scraped_at": "2026-12-18",
+  "count": 48,
   "shows": [
     {
       "event_type": "music",
@@ -1433,6 +1433,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Absolutely",
+          "apple_music": "https://music.apple.com/us/artist/absolutely/1690413236",
+          "spotify": "https://open.spotify.com/artist/4ellgkPyhbJetngXmHX5Zh",
+          "confidence": 1.0,
+          "matched": "Absolutely",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Paracosm the Tour",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-30",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/absolutely-paracosm-the-tour-san-francisco-california-04-30-2027/event/1C00658FE0902156",
+      "ticket_status": "on sale",
+      "event_page": "https://www.augusthallsf.com/tm-event/absolutely/",
+      "room": null,
+      "age_rating": "Ages 5+",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Spencer Sutherland",
           "apple_music": "https://music.apple.com/us/artist/spencer-sutherland/769508624",
           "spotify": "https://open.spotify.com/artist/6mjz3NMhNE5SK7GsbJIg6C",
@@ -1602,26 +1634,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 47,
+      "music": 48,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 37,
-      "found": 28,
-      "exact": 26,
+      "unique_artists": 38,
+      "found": 29,
+      "exact": 27,
       "close": 0,
       "flagged": 2,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 37,
-      "linked": 28,
+      "unique_artists": 38,
+      "linked": 29,
       "venue": 0,
-      "api": 28,
+      "api": 29,
       "feed": 0,
-      "shows_with_link": 29
+      "shows_with_link": 30
     }
   }
 }

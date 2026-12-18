@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
+  "scraped_at": "2026-12-18",
   "count": 28,
   "shows": [
     {
@@ -69,7 +69,7 @@
       "ticket_status": "on sale",
       "event_page": "https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/",
       "room": null,
-      "age_rating": "ages 21 +",
+      "age_rating": "Ages 21 and up",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -89,19 +89,8 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [
-        {
-          "name": "KatzPascale",
-          "apple_music": "https://music.apple.com/us/artist/katzpascale/1822411561",
-          "spotify": "https://open.spotify.com/artist/23vJAg53gio3DsY5jJof5H",
-          "confidence": 1.0,
-          "matched": "KatzPascale",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
+      "support_artists": [],
+      "multi_artist": false,
       "show_title": "Iconoclasts Tour",
       "presenters": [
         "Monqui Presents"
@@ -114,7 +103,7 @@
       "ticket_status": "on sale",
       "event_page": "https://wonderballroom.com/event/anna-von-hausswolff-iconoclasts-tour/wonder-ballroom/portland-oregon/",
       "room": null,
-      "age_rating": "all ages",
+      "age_rating": "All Ages",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -179,19 +168,8 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [
-        {
-          "name": "Ronnie and The Redwoods",
-          "apple_music": "https://music.apple.com/us/artist/ronnie-and-the-redwoods/1542755327",
-          "spotify": "https://open.spotify.com/artist/2kq7p43YKXuz0WxEIVU2Uu",
-          "confidence": 1.0,
-          "matched": "Ronnie and The Redwoods",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
+      "support_artists": [],
+      "multi_artist": false,
       "show_title": null,
       "presenters": [
         "Monqui Presents"
@@ -202,7 +180,7 @@
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/66286427/whiteymorgan-and-the-78s-portland-wonder-ballroom?partner_id=100",
       "ticket_status": "on sale",
-      "event_page": "https://wonderballroom.com/event/whitey-morgan-and-the-78s-2/wonder-ballroom/portland-oregon/",
+      "event_page": "https://wonderballroom.com/event/whitey-morgan-and-the-78s/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -238,7 +216,7 @@
       "ticket_status": "on sale",
       "event_page": "https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/",
       "room": null,
-      "age_rating": "ages 21 +",
+      "age_rating": "Ages 21 and up",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -258,8 +236,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Stygian Bough and Spirit Possession",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.7,
+          "matched": null,
+          "apple_label": "no confident match (closest: Spirit Possession @ 70%)",
+          "spotify_label": "no confident match (closest: Spirit Possession @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Soundcontrol PDX and Monqui Presents"
@@ -292,8 +281,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "KBong & Johnny Cosmic",
+          "apple_music": "https://music.apple.com/us/artist/johnny-cosmic/555351939",
+          "spotify": "https://open.spotify.com/artist/2vtlgbA3ueA1OowfBPHyLL",
+          "confidence": 0.8,
+          "matched": "Johnny Cosmic",
+          "apple_label": "close match: Johnny Cosmic",
+          "spotify_label": "close match: Johnny Cosmic",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "WINTER 2027",
       "presenters": [
         "Monqui Presents"
@@ -326,8 +326,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Moody Joody",
+          "apple_music": "https://music.apple.com/us/artist/moody-joody/1523178182",
+          "spotify": "https://open.spotify.com/artist/0ndpuECxVStTsHhzq4Euxz",
+          "confidence": 1.0,
+          "matched": "Moody Joody",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "Do You Need to Be Entertained Tour",
       "presenters": [
         "Monqui Presents"
@@ -360,8 +371,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Willowake and Dear Cincinnati",
+          "apple_music": "https://music.apple.com/us/artist/willowake/1641476289",
+          "spotify": "https://open.spotify.com/artist/1DdLuQwxYMLYx7QJ0ZwNsC",
+          "confidence": 0.95,
+          "matched": "Willowake",
+          "apple_label": "compound bill — links to Willowake only",
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "Jack Kays And His Band",
       "presenters": [
         "Mammoth NW Presents"
@@ -406,7 +428,7 @@
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/88452422/caroline-rose-portland-wonder-ballroom?partner_id=100",
       "ticket_status": "on sale",
-      "event_page": "https://wonderballroom.com/event/caroline-rose-2/wonder-ballroom/portland-oregon/",
+      "event_page": "https://wonderballroom.com/event/caroline-rose/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -442,7 +464,7 @@
       "ticket_status": "on sale",
       "event_page": "https://wonderballroom.com/event/strongboi-headline-tour-2027/wonder-ballroom/portland-oregon/",
       "room": null,
-      "age_rating": "all ages",
+      "age_rating": "All Ages",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -644,7 +666,7 @@
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/41494787/sleaford-mods-portland-wonder-ballroom?partner_id=100",
       "ticket_status": "on sale",
-      "event_page": "https://wonderballroom.com/event/sleaford-mods-2/wonder-ballroom/portland-oregon/",
+      "event_page": "https://wonderballroom.com/event/sleaford-mods/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -700,19 +722,8 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [
-        {
-          "name": "the booyah! kids",
-          "apple_music": "https://music.apple.com/us/artist/the-booyah-kids/1440250228",
-          "spotify": "https://open.spotify.com/artist/0ypSujQpBRgRAeOS7YzhnP",
-          "confidence": 1.0,
-          "matched": "the booyah! kids",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
+      "support_artists": [],
+      "multi_artist": false,
       "show_title": "4 Dear Life Tour",
       "presenters": [
         "Monqui Presents"
@@ -757,7 +768,7 @@
       "show_time": "7:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/39373519/destroy-boys-portland-wonder-ballroom?partner_id=100",
       "ticket_status": "on sale",
-      "event_page": "https://wonderballroom.com/event/destroy-boys-2/wonder-ballroom/portland-oregon/",
+      "event_page": "https://wonderballroom.com/event/destroy-boys/wonder-ballroom/portland-oregon/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -949,19 +960,8 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [
-        {
-          "name": "Musical Guest Hunter Metts",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Hunter Metts @ 70%)",
-          "spotify_label": "no confident match (closest: Hunter Metts @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
+      "support_artists": [],
+      "multi_artist": false,
       "show_title": null,
       "presenters": [
         "Monqui Presents"
@@ -974,7 +974,7 @@
       "ticket_status": "sold out",
       "event_page": "https://wonderballroom.com/event/hazlett/wonder-ballroom/portland-oregon/",
       "room": null,
-      "age_rating": "all ages",
+      "age_rating": "All Ages",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1059,9 +1059,9 @@
     "apple_music": {
       "unique_artists": 33,
       "found": 26,
-      "exact": 26,
+      "exact": 24,
       "close": 0,
-      "flagged": 0,
+      "flagged": 2,
       "not_found": 7
     },
     "spotify": {
@@ -1070,7 +1070,7 @@
       "venue": 0,
       "api": 27,
       "feed": 0,
-      "shows_with_link": 24
+      "shows_with_link": 23
     }
   }
 }

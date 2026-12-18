@@ -37,61 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
+  "scraped_at": "2026-12-18",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "IGNITE",
-          "apple_music": "https://music.apple.com/us/artist/ignite/19303538",
-          "spotify": "https://open.spotify.com/artist/48ErVeccMDF5UiHA4TdGWr",
-          "confidence": 1.0,
-          "matched": "IGNITE",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "YEAR OF THE COBRA",
-          "apple_music": "https://music.apple.com/us/artist/year-of-the-cobra/1476455581",
-          "spotify": "https://open.spotify.com/artist/1EVrYCCBDAobe64D8pUG0h",
-          "confidence": 1.0,
-          "matched": "Year Of The Cobra",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "MARROWER",
-          "apple_music": "https://music.apple.com/us/artist/marrower/1734074477",
-          "spotify": "https://open.spotify.com/artist/4XsZ3QS3wYQENsKXqHjiE5",
-          "confidence": 1.0,
-          "matched": "MARROWER",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-17",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/ignite-year-of-the-brick-and-mortar-music-hall-tickets/14367794?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/ignite-year-of-the-cobra-marrower/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -414,6 +362,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Lightris & Ekebabyy",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/1BTzfMY27qhCFQpTeTUbCi",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "close match: Lightris",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-22",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/lightris-ekebabyy-brick-and-mortar-music-hall-tickets/15055803?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/lightris-ekebabyy/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Exploding onto the scene in early 2026 with the viral song Kwik Trip, Milwaukee artist Lightris quickly made a name for himself, creating one-of-a-kind songs using an eclectic mix of sounds, including but not limited to Dembow, New Jack Swing, and Milwaukee hip-hop."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "44phantom",
           "apple_music": "https://music.apple.com/us/artist/44phantom/1472282683",
           "spotify": "https://open.spotify.com/artist/1vwwjIPFeYoRfAUCqqO6cZ",
@@ -539,7 +519,7 @@
       "date": "2027-01-31",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/tony-jupiter-brick-and-mortar-music-hall-tickets/15058753?theme=bnm&REFID=clientsitewp",
+      "ticket_link": "https://www.ticketweb.com/event/tony-jupiter-chicano-mosh-brick-and-mortar-music-hall-tickets/15058753?theme=bnm&REFID=clientsitewp",
       "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/tony-jupiter/",
       "room": null,
@@ -823,18 +803,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 29,
-      "found": 25,
-      "exact": 24,
+      "unique_artists": 27,
+      "found": 22,
+      "exact": 21,
       "close": 0,
       "flagged": 1,
-      "not_found": 4
+      "not_found": 5
     },
     "spotify": {
-      "unique_artists": 29,
-      "linked": 26,
+      "unique_artists": 27,
+      "linked": 24,
       "venue": 11,
-      "api": 15,
+      "api": 13,
       "feed": 0,
       "shows_with_link": 20
     }

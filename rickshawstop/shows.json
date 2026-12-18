@@ -37,64 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 57,
+  "scraped_at": "2026-12-18",
+  "count": 55,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Starcrawler",
-          "apple_music": "https://music.apple.com/us/artist/starcrawler/1155687276",
-          "spotify": "https://open.spotify.com/artist/0ZhtrY2Lt1s9klwm03lu8i",
-          "confidence": 1.0,
-          "matched": "Starcrawler",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "STARZDUST",
-          "apple_music": "https://music.apple.com/us/artist/starzdust/1843795505",
-          "spotify": "https://open.spotify.com/artist/0kD2D6v6GeetJOk48A6ick",
-          "confidence": 1.0,
-          "matched": "Starzdust",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Tess & The Details",
-          "apple_music": "https://music.apple.com/us/artist/tess-the-details/1701362258",
-          "spotify": "https://open.spotify.com/artist/3WbXOUMrFsCgJnBnypV3Ql",
-          "confidence": 1.0,
-          "matched": "Tess & The Details",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "popscene + rickshaw stop co-presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-17",
-      "doors": "7:00 pm",
-      "show_time": "7:45 pm",
-      "ticket_link": "https://wl.eventim.us/event/starcrawler/709372",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.eventim.us/event/starcrawler/709372",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1877,38 +1822,6 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "ABSOLUTELY",
-          "apple_music": "https://music.apple.com/us/artist/absolutely/1690413236",
-          "spotify": "https://open.spotify.com/artist/4ellgkPyhbJetngXmHX5Zh",
-          "confidence": 1.0,
-          "matched": "Absolutely",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-04-30",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/absolutely/713652",
-      "ticket_status": "sold out",
-      "event_page": "https://wl.seetickets.us/event/absolutely/713652",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
           "name": "PISS",
           "apple_music": "https://music.apple.com/us/artist/piss/6796357519",
           "spotify": "https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf",
@@ -2067,26 +1980,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 57,
+      "music": 55,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 73,
-      "found": 58,
-      "exact": 56,
+      "unique_artists": 70,
+      "found": 55,
+      "exact": 53,
       "close": 0,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 73,
-      "linked": 59,
+      "unique_artists": 70,
+      "linked": 56,
       "venue": 0,
-      "api": 59,
+      "api": 56,
       "feed": 0,
-      "shows_with_link": 46
+      "shows_with_link": 44
     }
   }
 }

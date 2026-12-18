@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
+  "scraped_at": "2026-12-18",
   "count": 45,
   "shows": [
     {
@@ -68,49 +68,6 @@
       "event_page": "https://www.showboxpresents.com/events/detail/1690260",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Jkyl & Hyde",
-          "apple_music": "https://music.apple.com/us/artist/jkyl-hyde/1281696918",
-          "spotify": "https://open.spotify.com/artist/23AH13eC6V0NB0QCkV6206",
-          "confidence": 1.0,
-          "matched": "Jkyl & Hyde",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Klo and Nghtrunr",
-          "apple_music": "https://music.apple.com/us/artist/klo/1503314246",
-          "spotify": "https://open.spotify.com/artist/2QlABGwVVmqOu8SHMyyZMq",
-          "confidence": 0.8,
-          "matched": "Klo",
-          "apple_label": "compound bill — links to Klo only",
-          "spotify_label": "close match: Klo",
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-19",
-      "doors": "9:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.axs.com/events/1601658/jkyl-hyde-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1601658",
-      "room": null,
-      "age_rating": "18 & Over",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -154,6 +111,49 @@
       "event_page": "https://www.showboxpresents.com/events/detail/1612168",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Jkyl & Hyde",
+          "apple_music": "https://music.apple.com/us/artist/jkyl-hyde/1281696918",
+          "spotify": "https://open.spotify.com/artist/23AH13eC6V0NB0QCkV6206",
+          "confidence": 1.0,
+          "matched": "Jkyl & Hyde",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Klo and Nghtrunr",
+          "apple_music": "https://music.apple.com/us/artist/klo/1503314246",
+          "spotify": "https://open.spotify.com/artist/2QlABGwVVmqOu8SHMyyZMq",
+          "confidence": 0.8,
+          "matched": "Klo",
+          "apple_label": "compound bill — links to Klo only",
+          "spotify_label": "close match: Klo",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-02",
+      "doors": "9:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.axs.com/events/1601658/jkyl-hyde-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+      "ticket_status": "on sale",
+      "event_page": "https://www.showboxpresents.com/events/detail/1601658",
+      "room": null,
+      "age_rating": "18 & Over",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -344,8 +344,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "support from Kyle Dion",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Kyle Dion @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
       "show_title": "THE OLD FLAMES TOUR",
       "presenters": [],
       "set_format": null,
@@ -1759,15 +1770,15 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 68,
+      "unique_artists": 69,
       "found": 63,
       "exact": 59,
       "close": 1,
       "flagged": 3,
-      "not_found": 5
+      "not_found": 6
     },
     "spotify": {
-      "unique_artists": 68,
+      "unique_artists": 69,
       "linked": 62,
       "venue": 0,
       "api": 62,

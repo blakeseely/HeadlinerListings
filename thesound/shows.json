@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
+  "scraped_at": "2026-12-18",
   "count": 24,
   "shows": [
     {
@@ -150,8 +150,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Magoo",
+          "apple_music": "https://music.apple.com/us/artist/magoo/1703500618",
+          "spotify": "https://open.spotify.com/artist/5WekSJls7QTlBwgvrUvVDy",
+          "confidence": 1.0,
+          "matched": "Magoo",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "Winter Tour 2027",
       "presenters": [],
       "set_format": null,
@@ -987,18 +998,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 40,
-      "found": 34,
-      "exact": 32,
+      "unique_artists": 41,
+      "found": 35,
+      "exact": 33,
       "close": 1,
       "flagged": 1,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 40,
-      "linked": 37,
+      "unique_artists": 41,
+      "linked": 38,
       "venue": 0,
-      "api": 37,
+      "api": 38,
       "feed": 0,
       "shows_with_link": 22
     }

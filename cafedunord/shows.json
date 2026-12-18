@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
+  "scraped_at": "2026-12-18",
   "count": 47,
   "shows": [
     {
@@ -100,8 +100,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Alice Wetterlund",
+          "apple_music": "https://music.apple.com/us/artist/alice-wetterlund/1354855845",
+          "spotify": "https://open.spotify.com/artist/0ztGFo5zZuYfwq9UazBoaA",
+          "confidence": 1.0,
+          "matched": "Alice Wetterlund",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "SF Sketchfest 2027 presents"
@@ -1822,18 +1833,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 62,
-      "found": 60,
-      "exact": 57,
+      "unique_artists": 63,
+      "found": 61,
+      "exact": 58,
       "close": 1,
       "flagged": 2,
       "not_found": 2
     },
     "spotify": {
-      "unique_artists": 62,
-      "linked": 59,
+      "unique_artists": 63,
+      "linked": 60,
       "venue": 0,
-      "api": 59,
+      "api": 60,
       "feed": 0,
       "shows_with_link": 46
     }

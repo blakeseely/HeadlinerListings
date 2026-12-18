@@ -37,43 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 70,
+  "scraped_at": "2026-12-18",
+  "count": 69,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Drugdealer",
-          "apple_music": "https://music.apple.com/us/artist/drugdealer/1131207634",
-          "spotify": "https://open.spotify.com/artist/0tMnuEXTeJeHbslcV8OybJ",
-          "confidence": 1.0,
-          "matched": "Drugdealer",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "(((folkYEAH!))) Presents:"
-      ],
-      "set_format": null,
-      "date": "2026-12-17",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/drugdealer-pappy-harriets-tickets/14441934?theme=PappyandHarriets",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketweb.com/event/drugdealer-pappy-harriets-tickets/14441934?theme=PappyandHarriets",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -241,7 +207,7 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Pappy’s Open Mic Night",
+          "name": "Pappy's Open Mic Night",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
@@ -2814,26 +2780,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 70,
+      "music": 69,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 107,
-      "found": 90,
-      "exact": 86,
+      "unique_artists": 106,
+      "found": 89,
+      "exact": 85,
       "close": 3,
       "flagged": 1,
       "not_found": 17
     },
     "spotify": {
-      "unique_artists": 107,
-      "linked": 91,
+      "unique_artists": 106,
+      "linked": 90,
       "venue": 0,
-      "api": 91,
+      "api": 90,
       "feed": 0,
-      "shows_with_link": 59
+      "shows_with_link": 58
     }
   }
 }

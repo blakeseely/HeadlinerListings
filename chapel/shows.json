@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 54,
+  "scraped_at": "2026-12-18",
+  "count": 55,
   "shows": [
     {
       "event_type": "music",
@@ -1195,6 +1195,49 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Broken Compass",
+          "apple_music": "https://music.apple.com/us/artist/broken-compass/1445039273",
+          "spotify": "https://open.spotify.com/artist/3W25n3PuI9H9NlcQ2ui8m3",
+          "confidence": 1.0,
+          "matched": "Broken Compass",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Scott Gates",
+          "apple_music": "https://music.apple.com/us/artist/scott-gates/121027287",
+          "spotify": "https://open.spotify.com/artist/0HM4Y2ms3KNQ2H2I8e0Gfd",
+          "confidence": 1.0,
+          "matched": "Scott Gates",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-25",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://wl.seetickets.us/event/broken-compass/714831?afflky=TheChapel",
+      "ticket_status": "on sale",
+      "event_page": "https://wl.seetickets.us/event/broken-compass/714831?afflky=TheChapel",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Brainstory and Pearl & The Oysters",
           "apple_music": null,
           "spotify": "https://open.spotify.com/artist/7ovvjgqrTeuMxbzIykUqDs",
@@ -2198,26 +2241,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 54,
+      "music": 55,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 85,
-      "found": 69,
-      "exact": 63,
+      "unique_artists": 87,
+      "found": 71,
+      "exact": 65,
       "close": 3,
       "flagged": 3,
       "not_found": 16
     },
     "spotify": {
-      "unique_artists": 85,
-      "linked": 68,
+      "unique_artists": 87,
+      "linked": 70,
       "venue": 0,
-      "api": 68,
+      "api": 70,
       "feed": 0,
-      "shows_with_link": 51
+      "shows_with_link": 52
     }
   }
 }

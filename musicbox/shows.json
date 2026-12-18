@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 35,
+  "scraped_at": "2026-12-18",
+  "count": 36,
   "shows": [
     {
       "event_type": "music",
@@ -1014,15 +1014,26 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
+      "support_artists": [
+        {
+          "name": "aron!",
+          "apple_music": "https://music.apple.com/us/artist/aron/1673838787",
+          "spotify": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg",
+          "confidence": 1.0,
+          "matched": "aron!",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": "Howl Tour",
       "presenters": [],
       "set_format": null,
       "date": "2027-04-21",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/mei-semones-music-box-tickets/14344984?REFID=bupwebsite",
+      "ticket_link": "https://www.ticketweb.com/event/mei-semones-howl-music-box-tickets/14344984?REFID=bupwebsite",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1308,30 +1319,62 @@
       "note": null,
       "description": null,
       "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "The Flatliners",
+          "apple_music": "https://music.apple.com/us/artist/the-flatliners/41735804",
+          "spotify": "https://open.spotify.com/artist/6bx5jeXP6LSRVY29adUFdB",
+          "confidence": 1.0,
+          "matched": "The Flatliners",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "Cold World Goes West",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-10-15",
+      "doors": null,
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/the-flatliners-cold-music-box-tickets/15121003?REFID=bupwebsite",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 34,
+      "music": 35,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 49,
-      "found": 39,
-      "exact": 32,
+      "unique_artists": 51,
+      "found": 41,
+      "exact": 34,
       "close": 0,
       "flagged": 7,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 49,
-      "linked": 38,
+      "unique_artists": 51,
+      "linked": 40,
       "venue": 0,
-      "api": 38,
+      "api": 40,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 32
     }
   }
 }

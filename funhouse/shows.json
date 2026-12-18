@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 27,
+  "scraped_at": "2026-12-18",
+  "count": 28,
   "shows": [
     {
       "event_type": "music",
@@ -488,13 +488,13 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Almighty Conman the Third / Black Light Knights / Carter Wilson / Flatline",
+          "name": "Almighty Conman the Third / Black Light Knights / Flatline / Carter Wilson",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Connor Price @ 19%)",
+          "spotify_label": "no confident match (closest: Coleman Lane @ 23%)",
           "spotify_source": null
         }
       ],
@@ -1067,6 +1067,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "DJ Swiftie",
+          "apple_music": "https://music.apple.com/us/artist/dj-swifty/888011854",
+          "spotify": "https://open.spotify.com/artist/3dDqAivWWyTzgfBcJcUVfq",
+          "confidence": 0.842,
+          "matched": "Dj Swifty",
+          "apple_label": "close match: Dj Swifty",
+          "spotify_label": "close match: DJ Scifie",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "T.S. Dance Party",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-03-25",
+      "doors": "6:30 pm",
+      "show_time": "7:30 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/dj-swiftie-t-s-dance-party-25-mar",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Forever Grey",
           "apple_music": "https://music.apple.com/us/artist/forever-grey/1161830153",
           "spotify": "https://open.spotify.com/artist/3HSpbkijRqVAa1bn0hyEfz",
@@ -1322,26 +1354,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 27,
+      "music": 28,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 66,
-      "found": 53,
+      "unique_artists": 67,
+      "found": 54,
       "exact": 52,
       "close": 0,
-      "flagged": 1,
+      "flagged": 2,
       "not_found": 13
     },
     "spotify": {
-      "unique_artists": 66,
-      "linked": 52,
+      "unique_artists": 67,
+      "linked": 53,
       "venue": 0,
-      "api": 52,
+      "api": 53,
       "feed": 0,
-      "shows_with_link": 22
+      "shows_with_link": 23
     }
   }
 }

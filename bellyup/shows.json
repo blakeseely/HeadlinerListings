@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 120,
+  "scraped_at": "2026-12-18",
+  "count": 119,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Milk Carton Kids",
-          "apple_music": "https://music.apple.com/us/artist/the-milk-carton-kids/447349428",
-          "spotify": "https://open.spotify.com/artist/7fxtWEwKKrFaykKItspdYg",
-          "confidence": 1.0,
-          "matched": "The Milk Carton Kids",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Rosi Golan",
-          "apple_music": "https://music.apple.com/us/artist/rosi-golan/275025650",
-          "spotify": "https://open.spotify.com/artist/1eggYygEtBl6TJv5CtkYn7",
-          "confidence": 1.0,
-          "matched": "Rosi Golan",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Lost Cause Lover Fool HOLIDAY TOUR",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-17",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-milk-carton-kids-belly-up-tickets/14311904?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "sold out",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -139,7 +96,7 @@
       "doors": null,
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/gin-blossoms-belly-up-tickets/14262904?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": null,
+      "ticket_status": "sold out",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -2221,17 +2178,27 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "Jesse Roper",
+          "apple_music": "https://music.apple.com/us/artist/jesse-roper/960053045",
+          "spotify": "https://open.spotify.com/artist/0YnrslYN9hfy5ZRCQUjMMt",
+          "confidence": 1.0,
+          "matched": "Jesse Roper",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": false,
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-02-09",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/eddie-9v-belly-up-tickets/14447644?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/eddie-9v-jesse-roper-belly-up-tickets/14447644?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -2915,8 +2882,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Nattali Rize (Solo)",
+          "apple_music": "https://music.apple.com/us/artist/nattali-rize/975070685",
+          "spotify": "https://open.spotify.com/artist/0FomusKA1QZNUY5EdQdBbv",
+          "confidence": 1.0,
+          "matched": "Nattali Rize",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "Music Is The Cure Tour",
       "presenters": [],
       "set_format": null,
@@ -4621,7 +4599,7 @@
   ],
   "stats": {
     "event_types": {
-      "music": 120,
+      "music": 119,
       "comedy": 0,
       "film": 0,
       "other": 0
@@ -4640,7 +4618,7 @@
       "venue": 0,
       "api": 133,
       "feed": 0,
-      "shows_with_link": 96
+      "shows_with_link": 95
     }
   }
 }

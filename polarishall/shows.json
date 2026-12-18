@@ -37,43 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-17",
-  "count": 48,
+  "scraped_at": "2026-12-18",
+  "count": 49,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Home For The Holidays",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/2A4YAeUVDUcyOZ0GPTL3WF",
-          "confidence": 0.457,
-          "matched": null,
-          "apple_label": "no confident match (closest: The Beach Boys @ 46%)",
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "45TH PARALLEL UNIVERSE PRESENTS"
-      ],
-      "set_format": null,
-      "date": "2026-12-17",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/87684712",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -154,6 +120,40 @@
       "doors": "8:00 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/49920507",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Stomptown",
+          "apple_music": "https://music.apple.com/us/artist/stomptown-revival/563263845",
+          "spotify": "https://open.spotify.com/artist/47dV2hVmB2LS0HCR8o5UeH",
+          "confidence": 0.95,
+          "matched": "Stomptown Revival",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Stomptown Dance Association Presents"
+      ],
+      "set_format": null,
+      "date": "2027-01-09",
+      "doors": "6:00 pm",
+      "show_time": "7:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/92800626",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -417,7 +417,7 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Generación Suicida",
+          "name": "Generacion Suicida",
           "apple_music": "https://music.apple.com/us/artist/generacion-suicida/1435450803",
           "spotify": "https://open.spotify.com/artist/4mviM2J8Dy8kE2RgEGqu6l",
           "confidence": 1.0,
@@ -1562,6 +1562,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "WAAX",
+          "apple_music": "https://music.apple.com/us/artist/waax/919952344",
+          "spotify": "https://open.spotify.com/artist/1KaaogmGXWK1Qi3WR81Tmi",
+          "confidence": 1.0,
+          "matched": "WAAX",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-17",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/32363175",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Coming Together",
           "apple_music": "https://music.apple.com/us/artist/coming-together/387464386",
           "spotify": "https://open.spotify.com/artist/2eCM71UY6hKfwgNNrTq4Qg",
@@ -1797,26 +1829,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 48,
+      "music": 49,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 67,
-      "found": 54,
-      "exact": 50,
-      "close": 1,
+      "unique_artists": 68,
+      "found": 56,
+      "exact": 51,
+      "close": 2,
       "flagged": 3,
-      "not_found": 13
+      "not_found": 12
     },
     "spotify": {
-      "unique_artists": 67,
-      "linked": 57,
+      "unique_artists": 68,
+      "linked": 58,
       "venue": 0,
-      "api": 57,
+      "api": 58,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 43
     }
   }
 }
