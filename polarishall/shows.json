@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 49,
+  "scraped_at": "2026-12-19",
+  "count": 51,
   "shows": [
     {
       "event_type": "music",
@@ -319,6 +319,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "80s New Wave Video Dance Attack",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.3,
+          "matched": null,
+          "apple_label": "no confident match (closest: New Order @ 30%)",
+          "spotify_label": "no confident match (closest: New Order @ 30%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "ALL REQUESTS!",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-23",
+      "doors": "8:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/44805600",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Nat & Alex Wolff",
           "apple_music": "https://music.apple.com/us/artist/nat-alex-wolff/470903139",
           "spotify": "https://open.spotify.com/artist/32fNbCzrzfsTbMHjznvm4S",
@@ -404,6 +436,38 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.etix.com/ticket/p/49234574",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Ages and Ages",
+          "apple_music": "https://music.apple.com/us/artist/ages-and-ages/738114080",
+          "spotify": "https://open.spotify.com/artist/3DozezNrsIE37kJJfHhS9M",
+          "confidence": 1.0,
+          "matched": "Ages and Ages",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-12",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/59294158",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1829,26 +1893,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 68,
-      "found": 56,
-      "exact": 51,
+      "unique_artists": 70,
+      "found": 57,
+      "exact": 52,
       "close": 2,
       "flagged": 3,
-      "not_found": 12
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 68,
-      "linked": 58,
+      "unique_artists": 70,
+      "linked": 59,
       "venue": 0,
-      "api": 58,
+      "api": 59,
       "feed": 0,
-      "shows_with_link": 43
+      "shows_with_link": 44
     }
   }
 }

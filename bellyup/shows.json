@@ -37,73 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 119,
+  "scraped_at": "2026-12-19",
+  "count": 117,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "BETAMAXX Happy Hour",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/6vNQcK5GY7IHShnGWsS3iD",
-          "confidence": 0.538,
-          "matched": null,
-          "apple_label": "no confident match (closest: Betamax @ 54%)",
-          "spotify_label": "close match: Happy Hour",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": null,
-      "show_time": "5:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/betamaxx-happy-hour-belly-up-tickets/14328624?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Gin Blossoms",
-          "apple_music": "https://music.apple.com/us/artist/gin-blossoms/94763",
-          "spotify": "https://open.spotify.com/artist/6kXp61QMZFPcKMcRPqoiVj",
-          "confidence": 1.0,
-          "matched": "Gin Blossoms",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/gin-blossoms-belly-up-tickets/14262904?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "sold out",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1913,7 +1849,7 @@
       "doors": null,
       "show_time": "7:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/sounds-of-laurel-canyon-a-belly-up-tickets/14368694?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -3596,7 +3532,7 @@
       "doors": null,
       "show_time": "7:30 pm",
       "ticket_link": "https://www.ticketweb.com/event/jayski-and-the-dawn-feat-belly-up-tickets/15105783?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale soon",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -4158,9 +4094,9 @@
       "set_format": null,
       "date": "2027-04-21",
       "doors": null,
-      "show_time": "8:00 pm",
+      "show_time": "7:30 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-motels-true-stories-belly-up-tickets/15088523?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale soon",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -4513,7 +4449,7 @@
       "doors": null,
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-white-buffalo-belly-up-tickets/14451394?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "not on sale",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -4545,7 +4481,7 @@
       "doors": null,
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-white-buffalo-belly-up-tickets/14451404?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "not on sale",
+      "ticket_status": "on sale",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -4599,26 +4535,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 119,
+      "music": 117,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 167,
+      "unique_artists": 166,
       "found": 129,
       "exact": 109,
       "close": 4,
       "flagged": 16,
-      "not_found": 38
+      "not_found": 37
     },
     "spotify": {
-      "unique_artists": 167,
-      "linked": 133,
+      "unique_artists": 166,
+      "linked": 132,
       "venue": 0,
-      "api": 133,
+      "api": 132,
       "feed": 0,
-      "shows_with_link": 95
+      "shows_with_link": 93
     }
   }
 }

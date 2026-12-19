@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 45,
+  "scraped_at": "2026-12-19",
+  "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "JUNHEE",
-          "apple_music": "https://music.apple.com/us/artist/junhee/1832614751",
-          "spotify": "https://open.spotify.com/artist/19edNqjH3rTGrvHs9VF9Xe",
-          "confidence": 1.0,
-          "matched": "JUNHEE",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.axs.com/events/1690260/junhee-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1690260",
-      "room": null,
-      "age_rating": "All Ages to Enter, 21 & Over to Drink",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -652,7 +620,7 @@
       "doors": "9:00 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://www.axs.com/events/1738393/ravenscoon-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1738393",
       "room": null,
       "age_rating": "18 & Over",
@@ -1710,7 +1678,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.axs.com/events/1738347/a-heartwell-ending-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1738347",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1764,26 +1732,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 45,
+      "music": 44,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 69,
-      "found": 63,
-      "exact": 59,
+      "unique_artists": 68,
+      "found": 62,
+      "exact": 58,
       "close": 1,
       "flagged": 3,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 69,
-      "linked": 62,
+      "unique_artists": 68,
+      "linked": 61,
       "venue": 0,
-      "api": 62,
+      "api": 61,
       "feed": 0,
-      "shows_with_link": 42
+      "shows_with_link": 41
     }
   }
 }

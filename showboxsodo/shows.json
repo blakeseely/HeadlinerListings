@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 35,
+  "scraped_at": "2026-12-19",
+  "count": 34,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "COLORS Presents",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.324,
-          "matched": null,
-          "apple_label": "no confident match (closest: Florence + the Machine @ 32%)",
-          "spotify_label": "no confident match (closest: COLORS @ 57%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "R&B ONLY",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.axs.com/events/1606975/colors-presents-r-b-only-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "on sale",
-      "event_page": "https://www.showboxpresents.com/events/detail/1606975",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1034,7 +1002,7 @@
       "doors": "6:00 pm",
       "show_time": "7:00 pm",
       "ticket_link": "https://www.axs.com/events/1736928/mayday-parade-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-      "ticket_status": "coming soon",
+      "ticket_status": "on sale",
       "event_page": "https://www.showboxpresents.com/events/detail/1736928",
       "room": null,
       "age_rating": "All Ages to Enter, 21 & Over to Drink",
@@ -1495,21 +1463,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 34,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "found": 56,
       "exact": 52,
       "close": 0,
       "flagged": 4,
-      "not_found": 4
+      "not_found": 3
     },
     "spotify": {
-      "unique_artists": 60,
+      "unique_artists": 59,
       "linked": 55,
       "venue": 0,
       "api": 55,

@@ -37,64 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 55,
+  "scraped_at": "2026-12-19",
+  "count": 54,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Milk & Bone",
-          "apple_music": "https://music.apple.com/us/artist/milk-bone/675265030",
-          "spotify": "https://open.spotify.com/artist/4fmvA5uVlZUNsje29D1PaW",
-          "confidence": 1.0,
-          "matched": "Milk & Bone",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Chloe Saavedra",
-          "apple_music": "https://music.apple.com/us/artist/chloe-saavedra/1409857512",
-          "spotify": "https://open.spotify.com/artist/2xUdw3i7hhy8Twz2vDwV2Y",
-          "confidence": 1.0,
-          "matched": "Chloe Saavedra",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "PRXZM",
-          "apple_music": "https://music.apple.com/us/artist/prxzm/995751469",
-          "spotify": "https://open.spotify.com/artist/2uYisEeWBn5hp3e8ObdeUV",
-          "confidence": 1.0,
-          "matched": "PRXZM",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Rickshaw Stop + Live Nation co-present"
-      ],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/milk-and-bone/703435",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/milk-and-bone/703435",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -470,7 +415,7 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "SEB LOWE",
+          "name": "Seb Lowe",
           "apple_music": "https://music.apple.com/us/artist/seb-lowe/1595247915",
           "spotify": "https://open.spotify.com/artist/3ebD7fhAtxAuVaIxi1T2BJ",
           "confidence": 1.0,
@@ -480,10 +425,23 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "US TOUR 2027",
-      "presenters": [],
+      "support_artists": [
+        {
+          "name": "Kate Couriel",
+          "apple_music": "https://music.apple.com/us/artist/kate-couriel/1641873543",
+          "spotify": "https://open.spotify.com/artist/30i6UykrCFZQaAkolPjuU2",
+          "confidence": 1.0,
+          "matched": "Kate Couriel",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [
+        "Popscene + Rickshaw Stop co-present"
+      ],
       "set_format": null,
       "date": "2027-01-15",
       "doors": "8:00 pm",
@@ -492,7 +450,7 @@
       "ticket_status": "sold out",
       "event_page": "https://wl.seetickets.us/event/seb-lowe-us-tour-2027/705780",
       "room": null,
-      "age_rating": null,
+      "age_rating": "All Ages",
       "note": null,
       "description": null,
       "artist_bio": null
@@ -1457,7 +1415,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketmaster.com/event/1c00658bd1345297",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.ticketmaster.com/event/1c00658bd1345297",
       "room": null,
       "age_rating": null,
@@ -1980,26 +1938,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 55,
+      "music": 54,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 70,
-      "found": 55,
-      "exact": 53,
+      "unique_artists": 68,
+      "found": 53,
+      "exact": 51,
       "close": 0,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 70,
-      "linked": 56,
+      "unique_artists": 68,
+      "linked": 54,
       "venue": 0,
-      "api": 56,
+      "api": 54,
       "feed": 0,
-      "shows_with_link": 44
+      "shows_with_link": 43
     }
   }
 }

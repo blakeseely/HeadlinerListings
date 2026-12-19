@@ -37,54 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 36,
+  "scraped_at": "2026-12-19",
+  "count": 35,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "ACQUISITION SOCAL",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Social Distortion @ 41%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "BEASTBOI and CARELESS CASTLE",
-          "apple_music": "https://music.apple.com/us/artist/beastboi/1122790740",
-          "spotify": "https://open.spotify.com/artist/3AIJLK5M4FWwSx23YvOgvC",
-          "confidence": 0.95,
-          "matched": "Beastboi",
-          "apple_label": "compound bill — links to Beastboi only",
-          "spotify_label": "close match: Careless Castle",
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "KOMPANY (IN THE ROUND)"
-      ],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": null,
-      "show_time": "10:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/kompany-in-the-round-presents-music-box-tickets/14376214?REFID=bupwebsite",
-      "ticket_status": "not on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -918,8 +873,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Eklypse",
+          "apple_music": "https://music.apple.com/us/artist/eklypse/1731588896",
+          "spotify": "https://open.spotify.com/artist/2JufkpGNEnL1QthZkmcCbj",
+          "confidence": 1.0,
+          "matched": "EKLYPSE",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "The Conspiracy Theory Tour",
       "presenters": [],
       "set_format": null,
@@ -1355,26 +1321,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 34,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 51,
+      "unique_artists": 50,
       "found": 41,
-      "exact": 34,
+      "exact": 35,
       "close": 0,
-      "flagged": 7,
-      "not_found": 10
+      "flagged": 6,
+      "not_found": 9
     },
     "spotify": {
-      "unique_artists": 51,
+      "unique_artists": 50,
       "linked": 40,
       "venue": 0,
       "api": 40,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 31
     }
   }
 }

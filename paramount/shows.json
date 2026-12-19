@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
+  "scraped_at": "2026-12-19",
   "count": 114,
   "shows": [
     {
@@ -2157,13 +2157,13 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Jesse & Joy",
+          "name": "&Joy",
           "apple_music": "https://music.apple.com/us/artist/jesse-joy/167779502",
-          "spotify": "https://open.spotify.com/artist/1mX1TWKpNxDSAH16LgDfiR",
-          "confidence": 1.0,
+          "spotify": "https://open.spotify.com/artist/6iH6aIbOCOdO3Ja6JeyOm1",
+          "confidence": 0.8,
           "matched": "Jesse & Joy",
-          "apple_label": null,
-          "spotify_label": null,
+          "apple_label": "close match: Jesse & Joy",
+          "spotify_label": "close match: Joy",
           "spotify_source": "api"
         }
       ],
@@ -2182,7 +2182,7 @@
       "age_rating": "All Ages",
       "note": null,
       "description": null,
-      "artist_bio": "Jesse & Joy are one of the most recognized and influential duos in Spanish-language music. Siblings Jesseand Joy Huerta have captivated millions of fans across Latin America, the U.S., and beyond with their signature blend of pop, heartfelt ballads, and emotionally driven storytelling. Winners of multiple GRAMMY and Latin GRAMMY Awards, the duo has built an enduring career with a catalog that continues to resonate across generations. As Jesse takes a break from touring, Joy is stepping into an exciting new chapter, bringing their beloved music to audiences on her own while continuing to celebrate the songs and legacy they have built together."
+      "artist_bio": "Jesse & Joy are one of the most recognized and influential duos in Spanish-language music. Siblings Jesseand Joy Huerta have captivated millions of fans across Latin America, the U.S., and beyond with their signature blend of pop, heartfelt ballads, and emotionally driven storytelling.Winners of multiple GRAMMY and Latin GRAMMY Awards, the duo has built an enduring career with a catalog that continues to resonate across generations. As Jesse takes a break from touring, Joy is stepping into an exciting new chapter, bringing their beloved music to audiences on her own while continuing to celebrate the songs and legacy they have built together."
     },
     {
       "event_type": "music",
@@ -2725,7 +2725,7 @@
       "age_rating": "All Ages",
       "note": null,
       "description": null,
-      "artist_bio": "Few artists have redefined the emotional possibilities of modern pop as completely as Tove Lo. Emerging from Stockholm with a diaristic style and a defiant openness around sex, addiction, and vulnerability, she quickly became both a pop outlier and a generational touchstone, earning global hits, critical acclaim, and a devoted audience drawn to her unfiltered perspective. Beyond her own catalog, she has shaped the sound of contemporary pop as a sought-after songwriter, bringing that same emotional complexity to artists across the pop spectrum. Here is a singular artist who has never flinched from the uncomfortable, and who has continually evolved her sound to match the emotional stakes of her writing. After years of locating truth somewhere between hedonism and vulnerability, her sixth album ESTRUS (meaning female mammal in heat, of course) dives into an even deeper, uncharted level of honesty. It is a record full of thrashy emo chic rooted in instinct that feels like both a reinvention and a return to the core of Tove Lo’s mission statement: making people feel everything all at once. Fans will notice that this is the longest Lo has ever taken between albums. Her last album, Dirt Femme (2022), documented many life-altering changes: she acted in her first film, went independent, and got married. After the dust settled, Lo was unsure where to head next. In these intervening years, she was filled with questions she had no idea how to resolve, let alone transmute into pop music. She searched for some kind of clarity with longtime collaborator Ludvig Söderberg. After a couple of years, she realized that not having the answer “was the answer in itself.” “I’ve got a lot of feelings but no solutions,” she sings over the opener’s dirty, metallic production. It sets the defining manifesto of this album, which can be summed up in a few words: contradictions that cannot be resolved. On ESTRUS, Lo draws a finer line across the opposites that have always existed in her work: hap…"
+      "artist_bio": "Few artists have redefined the emotional possibilities of modern pop as completely as Tove Lo. Emerging from Stockholm with a diaristic style and a defiant openness around sex, addiction, and vulnerability, she quickly became both a pop outlier and a generational touchstone, earning global hits, critical acclaim, and a devoted audience drawn to her unfiltered perspective. Beyond her own catalog, she has shaped the sound of contemporary pop as a sought-after songwriter, bringing that same emotional complexity to artists across the pop spectrum. Here is a singular artist who has never flinched from the uncomfortable, and who has continually evolved her sound to match the emotional stakes of her writing.After years of locating truth somewhere between hedonism and vulnerability, her sixth album ESTRUS (meaning female mammal in heat, of course) dives into an even deeper, uncharted level of honesty. It is a record full of thrashy emo chic rooted in instinct that feels like both a reinvention and a return to the core of Tove Lo’s mission statement: making people feel everything all at once.Fans will notice that this is the longest Lo has ever taken between albums. Her last album, Dirt Femme (2022), documented many life-altering changes: she acted in her first film, went independent, and got married. After the dust settled, Lo was unsure where to head next. In these intervening years, she was filled with questions she had no idea how to resolve, let alone transmute into pop music. She searched for some kind of clarity with longtime collaborator Ludvig Söderberg. After a couple of years, she realized that not having the answer “was the answer in itself.”“I’ve got a lot of feelings but no solutions,” she sings over the opener’s dirty, metallic production. It sets the defining manifesto of this album, which can be summed up in a few words: contradictions that cannot be resolved.On ESTRUS, Lo draws a finer line across the opposites that have always existed in her work: happine…"
     },
     {
       "event_type": "music",
@@ -3827,9 +3827,9 @@
     "apple_music": {
       "unique_artists": 66,
       "found": 48,
-      "exact": 40,
+      "exact": 39,
       "close": 1,
-      "flagged": 7,
+      "flagged": 8,
       "not_found": 18
     },
     "spotify": {

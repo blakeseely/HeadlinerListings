@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 33,
+  "scraped_at": "2026-12-19",
+  "count": 32,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Death Angel",
-          "apple_music": "https://music.apple.com/us/artist/death-angel/20826107",
-          "spotify": "https://open.spotify.com/artist/6KVc8Llznru8n9LVCYe9dz",
-          "confidence": 1.0,
-          "matched": "Death Angel",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Another 11th Annual Death Angel Xmas Show",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/death-angel-another-11th-annual-death-san-francisco-california-12-18-2026/event/1C00651CBAE1F3E6",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/death-angel-another-11th-annual-death-san-francisco-california-12-18-2026/event/1C00651CBAE1F3E6",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 7:00pm / Show 8:00pm",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1383,7 +1351,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketmaster.com/alo-tour-damour-san-francisco-california-03-20-2027/event/1C00658F83DB69D7",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.ticketmaster.com/alo-tour-damour-san-francisco-california-03-20-2027/event/1C00658F83DB69D7",
       "room": null,
       "age_rating": null,
@@ -1490,26 +1458,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 46,
-      "found": 39,
-      "exact": 37,
+      "unique_artists": 45,
+      "found": 38,
+      "exact": 36,
       "close": 0,
       "flagged": 2,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 46,
-      "linked": 40,
+      "unique_artists": 45,
+      "linked": 39,
       "venue": 0,
-      "api": 40,
+      "api": 39,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 27
     }
   }
 }

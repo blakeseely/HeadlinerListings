@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
+  "scraped_at": "2026-12-19",
   "count": 22,
   "shows": [
     {
@@ -127,6 +127,16 @@
           "spotify": "https://open.spotify.com/artist/7q7lcKyRzbFGozvjfwjtHZ",
           "confidence": 1.0,
           "matched": "MACHAKI",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "SHRIKE!",
+          "apple_music": "https://music.apple.com/us/artist/shrike/1372830950",
+          "spotify": "https://open.spotify.com/artist/2GMLdYP5d5AmnFkyxOv3FN",
+          "confidence": 1.0,
+          "matched": "Shrike!",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -1003,18 +1013,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 37,
-      "found": 30,
-      "exact": 28,
+      "unique_artists": 38,
+      "found": 31,
+      "exact": 29,
       "close": 1,
       "flagged": 1,
       "not_found": 7
     },
     "spotify": {
-      "unique_artists": 37,
-      "linked": 32,
+      "unique_artists": 38,
+      "linked": 33,
       "venue": 0,
-      "api": 32,
+      "api": 33,
       "feed": 0,
       "shows_with_link": 19
     }

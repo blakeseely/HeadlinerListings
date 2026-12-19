@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 28,
+  "scraped_at": "2026-12-19",
+  "count": 29,
   "shows": [
     {
       "event_type": "music",
@@ -1249,6 +1249,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "Stu Hamm - Traveling Companion Solo Tour – Bass & Storytelling",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Stu Hamm @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-27",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/stu-hamm-traveling-companion-solo-tour-bass-storytelling-27-apr",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Magic Giant",
           "apple_music": "https://music.apple.com/us/artist/magic-giant/796605196",
           "spotify": "https://open.spotify.com/artist/7eaa5bidliPI0djFYv166f",
@@ -1354,21 +1386,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 28,
+      "music": 29,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 67,
+      "unique_artists": 68,
       "found": 54,
       "exact": 52,
       "close": 0,
       "flagged": 2,
-      "not_found": 13
+      "not_found": 14
     },
     "spotify": {
-      "unique_artists": 67,
+      "unique_artists": 68,
       "linked": 53,
       "venue": 0,
       "api": 53,

@@ -37,73 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
+  "scraped_at": "2026-12-19",
   "count": 69,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Mini Trees",
-          "apple_music": "https://music.apple.com/us/artist/mini-trees/1406964789",
-          "spotify": "https://open.spotify.com/artist/5gmk49M0KriLVEWOqAoqjH",
-          "confidence": 1.0,
-          "matched": "Mini Trees",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Illuminati Hotties",
-          "apple_music": "https://music.apple.com/us/artist/illuminati-hotties/1264905232",
-          "spotify": "https://open.spotify.com/artist/3ztRX1UoIOsFqpD7dB6R8O",
-          "confidence": 1.0,
-          "matched": "illuminati hotties",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Baths",
-          "apple_music": "https://music.apple.com/us/artist/baths/375178987",
-          "spotify": "https://open.spotify.com/artist/5zS8r5hRRk1jzD41yYS1NO",
-          "confidence": 1.0,
-          "matched": "Baths",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Charlie Havenick",
-          "apple_music": "https://music.apple.com/us/artist/charlie-havenick/1531423885",
-          "spotify": "https://open.spotify.com/artist/3pKBOpNvBfoytn7fNArMHi",
-          "confidence": 1.0,
-          "matched": "Charlie Havenick",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Sid The Cat Presents:"
-      ],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": "8:00 pm",
-      "show_time": "8:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/mini-trees-illuminati-hotties-baths-pappy-harriets-tickets/14441964?theme=PappyandHarriets",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketweb.com/event/mini-trees-illuminati-hotties-baths-pappy-harriets-tickets/14441964?theme=PappyandHarriets",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -810,6 +746,40 @@
       "ticket_link": "https://www.ticketweb.com/event/the-greyboy-allstars-pappy-harriets-tickets/14442304?theme=PappyandHarriets",
       "ticket_status": "on sale",
       "event_page": "https://www.ticketweb.com/event/the-greyboy-allstars-pappy-harriets-tickets/14442304?theme=PappyandHarriets",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Nick Oliveri",
+          "apple_music": "https://music.apple.com/us/artist/nick-oliveri/3201250",
+          "spotify": "https://open.spotify.com/artist/5WCFj64gXT7nJwOEEzc0Wf",
+          "confidence": 1.0,
+          "matched": "Nick Oliveri",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Pappy & Harriet's Presents:"
+      ],
+      "set_format": null,
+      "date": "2027-01-23",
+      "doors": "8:30 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/an-evening-with-nick-oliveri-pappy-harriets-tickets/15125873?theme=PappyandHarriets",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketweb.com/event/an-evening-with-nick-oliveri-pappy-harriets-tickets/15125873?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -2786,18 +2756,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 106,
-      "found": 89,
-      "exact": 85,
+      "unique_artists": 103,
+      "found": 86,
+      "exact": 82,
       "close": 3,
       "flagged": 1,
       "not_found": 17
     },
     "spotify": {
-      "unique_artists": 106,
-      "linked": 90,
+      "unique_artists": 103,
+      "linked": 87,
       "venue": 0,
-      "api": 90,
+      "api": 87,
       "feed": 0,
       "shows_with_link": 58
     }

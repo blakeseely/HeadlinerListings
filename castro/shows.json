@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-18",
-  "count": 49,
+  "scraped_at": "2026-12-19",
+  "count": 48,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Venna",
-          "apple_music": "https://music.apple.com/us/artist/venna/1508130647",
-          "spotify": "https://open.spotify.com/artist/7qKJMpPZfyGHHwPgsjgFCP",
-          "confidence": 1.0,
-          "matched": "Venna",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Khal!l",
-          "apple_music": "https://music.apple.com/us/artist/khal-l/1472901286",
-          "spotify": "https://open.spotify.com/artist/4tlDGVrh821Y1AXIWarzNe",
-          "confidence": 1.0,
-          "matched": "Khal!l",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-18",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/venna-san-francisco-california-12-18-2026/event/1C0065044E87CABE?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://thecastro.com/events/venna-261218",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": "After two EPs and an illuminating start to his career, Grammy Award-winning saxophonist Venna releases his debut album, MALIK. For Venna, it’s been a whirlwind of a journey to arrive at this point. He’s spent the better part of three years on the road touring, while coming back to London intermittently. In the spaces he finds himself in as a musician, he’s often the youngest in the room. This period gave him the confidence to embark on this next stage of his career. “Every experience, every memory, every conversation, anything new, any encounter has influenced how this album sounds. I might like a particular guitar tone from it, and then I bring it into my world. Everything has come and conjured into one place, and it’s beautiful to also hear and see,” Venna says. Speaking on how he found the words to sing: “Does anyone really have the words to say? I don’t know. I don’t know if I had the words to say. I just conjured words and thoughts and tried to make art out of it.” Featuring vocals from Jorja Smith, Cari, Leon Thomas, Smino, MIKE, and himself, MALIK is where listeners can get lost and find themselves again. The album also features a long list of musicians including Rocco Palla",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -111,7 +68,7 @@
       "event_page": "https://thecastro.com/events/david-archuleta-261219",
       "room": null,
       "age_rating": "all ages",
-      "note": "The Warm Me Up Holiday Tour",
+      "note": "The Warm Me Up Holiday Tour An Evening With",
       "description": "Since first stepping into the pop spotlight at age 17, Miami-born singer/songwriter David Archuleta has embodied the kind of genuine star power that can’t be manufactured. After years of dazzling audiences with his radiant personality and phenomenal voice; a journey that’s included turning out multiple platinum-selling hits, achieving global acclaim, and emerging as an undeniable fixture in pop-culture. As witnessed on his Earthly Delights EP and headlining tour throughout 2025, the collection of works included the worldwide hit single,“Crème Brulée,” that has surpassed over 8 million streams, “Dulce Amore” & “Can I Call You,”David continues to share new sides of himself. He shares, “I’m in my indulgence mode when it comes to giving into my sensuality. Something I always villainized before. There’s something sweet about being naughty. And it’s actually helped me to get in touch with more tender vulnerable parts of myself. So Earthly Delights took in the pleasures of what I always thought would keep me out of heaven.” His latest triumphs include…winning the 2024 GLAAD Media Award for Outstanding Breakthrough Music Artist, being honored by the HRC/Human Rights Campaign in 2025 with t",
       "artist_bio": null
     },
@@ -416,8 +373,8 @@
       "date": "2027-01-17",
       "doors": "5:30 pm",
       "show_time": "6:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/george-michael-the-the-castro-theatre-tickets/14445624?theme=APESCASTRO&REFID=clientsitewp?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
+      "ticket_link": null,
+      "ticket_status": "sold out",
       "event_page": "https://thecastro.com/events/george-michael-the-faith-tour",
       "room": null,
       "age_rating": null,
@@ -480,8 +437,8 @@
       "date": "2027-01-22",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/conan-obrien-and-the-vigodas-san-francisco-california-01-22-2027/event/1C00658FEB9D3AD1?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
+      "ticket_link": null,
+      "ticket_status": "sold out",
       "event_page": "https://thecastro.com/events/conan-obrien-and-the-vigodas-270122",
       "room": null,
       "age_rating": null,
@@ -1798,26 +1755,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 48,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 60,
-      "found": 55,
-      "exact": 50,
+      "unique_artists": 58,
+      "found": 53,
+      "exact": 48,
       "close": 1,
       "flagged": 4,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 60,
-      "linked": 54,
-      "venue": 44,
+      "unique_artists": 58,
+      "linked": 52,
+      "venue": 42,
       "api": 10,
       "feed": 0,
-      "shows_with_link": 45
+      "shows_with_link": 44
     }
   }
 }
