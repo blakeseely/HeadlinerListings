@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-19",
-  "count": 54,
+  "scraped_at": "2026-12-20",
+  "count": 53,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "RAMONES X",
-          "apple_music": "https://music.apple.com/us/artist/ramones/60715",
-          "spotify": "https://open.spotify.com/artist/1co4F2pPNH8JjTutZkmgSm",
-          "confidence": 0.875,
-          "matched": "Ramones",
-          "apple_label": "close match: Ramones",
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Living Eyes",
-          "apple_music": "https://music.apple.com/us/artist/living-eyes/458941913",
-          "spotify": "https://open.spotify.com/artist/7HayfK9TdkzSojqCg20iRq",
-          "confidence": 1.0,
-          "matched": "Living Eyes",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-19",
-      "doors": "7:30 pm",
-      "show_time": "8:30 pm",
-      "ticket_link": "https://wl.seetickets.us/event/ramones-x/705091?afflky=TheChapel",
-      "ticket_status": "sold out",
-      "event_page": "https://wl.seetickets.us/event/ramones-x/705091?afflky=TheChapel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2168,7 +2125,7 @@
   ],
   "stats": {
     "event_types": {
-      "music": 54,
+      "music": 53,
       "comedy": 0,
       "film": 0,
       "other": 0
@@ -2187,7 +2144,7 @@
       "venue": 0,
       "api": 67,
       "feed": 0,
-      "shows_with_link": 51
+      "shows_with_link": 50
     }
   }
 }

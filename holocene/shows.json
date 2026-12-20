@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-19",
-  "count": 56,
+  "scraped_at": "2026-12-20",
+  "count": 55,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Laffy Taffy: Nice and Naughty Edition",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.16,
-          "matched": null,
-          "apple_label": "no confident match (closest: KIDZ BOP Kids @ 16%)",
-          "spotify_label": "no confident match (closest: Taffy @ 24%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-19",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/86956224/laffy-taffy-nice-and-naughty-edition-21-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2026-12-19-laffy-taffy-nice-and-naughty-edition",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2055,21 +2023,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 50,
       "comedy": 2,
       "film": 0,
       "other": 3
     },
     "apple_music": {
-      "unique_artists": 70,
+      "unique_artists": 69,
       "found": 30,
       "exact": 29,
       "close": 0,
       "flagged": 1,
-      "not_found": 40
+      "not_found": 39
     },
     "spotify": {
-      "unique_artists": 70,
+      "unique_artists": 69,
       "linked": 30,
       "venue": 0,
       "api": 30,

@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-19",
+  "scraped_at": "2026-12-20",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Nueve Lio",
-          "apple_music": "https://music.apple.com/us/artist/nueve-lio/1475405952",
-          "spotify": "https://open.spotify.com/artist/7cKm260VTIxmFu0I202kFI",
-          "confidence": 1.0,
-          "matched": "Nueve Lio",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Night 2",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-19",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14380454?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "sold out",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/nueve-lio-night-2/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -201,7 +169,7 @@
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/-c-breezy-quartet-taco-brick-and-mortar-music-hall-tickets/15090473?theme=bnm&REFID=clientsitewp",
-      "ticket_status": null,
+      "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/c-breezy-quartet-taco-mosh-pvjr/",
       "room": null,
       "age_rating": "All Ages",
@@ -793,6 +761,38 @@
       "note": null,
       "description": null,
       "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "CAPYAC",
+          "apple_music": "https://music.apple.com/us/artist/capyac/1053194753",
+          "spotify": "https://open.spotify.com/artist/5QP5fl1l4e9NmKmkMUOTF5",
+          "confidence": 1.0,
+          "matched": "CAPYAC",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-26",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/capyac-brick-and-mortar-music-hall-tickets/15089143?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/capyac/",
+      "room": null,
+      "age_rating": "Ages 18 and up",
+      "note": null,
+      "description": null,
+      "artist_bio": "Born in Austin, rebuilt in Berlin and LA, the trio has spent the last decade mutating funk, house, and techno into something theatrical and raw. Their latest album - Sobbing Ecstasy– hits harder: glossier; sadder; sharper: It’s for sweating out grief at 3AM, crying in the strobes, kissing strangers you’ll never see again."
     }
   ],
   "stats": {
@@ -803,17 +803,17 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 28,
-      "found": 22,
-      "exact": 21,
+      "unique_artists": 29,
+      "found": 23,
+      "exact": 22,
       "close": 0,
       "flagged": 1,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 28,
-      "linked": 25,
-      "venue": 11,
+      "unique_artists": 29,
+      "linked": 26,
+      "venue": 12,
       "api": 14,
       "feed": 0,
       "shows_with_link": 20

@@ -37,54 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-19",
-  "count": 36,
+  "scraped_at": "2026-12-20",
+  "count": 35,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Takuya Nakamura",
-          "apple_music": "https://music.apple.com/us/artist/takuya-nakamura/328475107",
-          "spotify": "https://open.spotify.com/artist/2dsG3u5vUZSGpQGEsq1unH",
-          "confidence": 1.0,
-          "matched": "Takuya Nakamura",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "RP Boo",
-          "apple_music": "https://music.apple.com/us/artist/rp-boo/404956999",
-          "spotify": "https://open.spotify.com/artist/678aHai0twQ5ZJcqO1KYWl",
-          "confidence": 1.0,
-          "matched": "RP Boo",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Shape The Future / North America Tour",
-      "presenters": [
-        "Goldenvoice & KALW Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-19",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424546803755",
-      "ticket_status": "on sale",
-      "event_page": "https://theregencyballroom.com/events/detail?event_id=1601808",
-      "room": null,
-      "age_rating": "18 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1499,26 +1454,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 36,
+      "music": 35,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 58,
-      "found": 53,
-      "exact": 53,
+      "unique_artists": 56,
+      "found": 51,
+      "exact": 51,
       "close": 0,
       "flagged": 0,
       "not_found": 5
     },
     "spotify": {
-      "unique_artists": 58,
-      "linked": 53,
+      "unique_artists": 56,
+      "linked": 51,
       "venue": 0,
-      "api": 49,
+      "api": 47,
       "feed": 4,
-      "shows_with_link": 31
+      "shows_with_link": 30
     }
   }
 }

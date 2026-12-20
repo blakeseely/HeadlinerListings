@@ -37,142 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-19",
-  "count": 41,
+  "scraped_at": "2026-12-20",
+  "count": 40,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "RAIN CITY DOOM FEST 2026 (DAY 2)",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Rain City Drive @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "YOB",
-          "apple_music": "https://music.apple.com/us/artist/yob/39276097",
-          "spotify": "https://open.spotify.com/artist/1hiIe6hmDchjc246cpoAOM",
-          "confidence": 1.0,
-          "matched": "YOB",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Christian Mistress",
-          "apple_music": "https://music.apple.com/us/artist/christian-mistress/385042629",
-          "spotify": "https://open.spotify.com/artist/0fEyv0n8MBgXZQLOMcHbZO",
-          "confidence": 1.0,
-          "matched": "Christian Mistress",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Early Moods",
-          "apple_music": "https://music.apple.com/us/artist/early-moods/1494277066",
-          "spotify": "https://open.spotify.com/artist/4x8y8i7a2jC5QVtNGTRn9i",
-          "confidence": 1.0,
-          "matched": "Early Moods",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Witch Ripper",
-          "apple_music": "https://music.apple.com/us/artist/witch-ripper/1370698164",
-          "spotify": "https://open.spotify.com/artist/3v6xMwgOKzEYpZNalgtqhI",
-          "confidence": 1.0,
-          "matched": "Witch Ripper",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Sorcia",
-          "apple_music": "https://music.apple.com/us/artist/sorcia/690180817",
-          "spotify": "https://open.spotify.com/artist/1Yy3XvKls9yjdnRQAhcrK5",
-          "confidence": 1.0,
-          "matched": "Sorcia",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Heiress",
-          "apple_music": "https://music.apple.com/us/artist/heiress/435823906",
-          "spotify": "https://open.spotify.com/artist/3sKj3Oc9JJog5J5XIAxi7v",
-          "confidence": 1.0,
-          "matched": "Heiress",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Sun Crow",
-          "apple_music": "https://music.apple.com/us/artist/sun-crow/1537341716",
-          "spotify": "https://open.spotify.com/artist/5RsGTkPrSGRTERy7ZPONB0",
-          "confidence": 1.0,
-          "matched": "Sun Crow",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Vacancy Floor",
-          "apple_music": "https://music.apple.com/us/artist/vacancy-floor/1831414423",
-          "spotify": "https://open.spotify.com/artist/43CElP48t7Qij3g1KEbrHA",
-          "confidence": 1.0,
-          "matched": "Vacancy Floor",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Bathypelagic",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: MAGIC! @ 44%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Tigers On Opium",
-          "apple_music": "https://music.apple.com/us/artist/tigers-on-opium/1318024349",
-          "spotify": "https://open.spotify.com/artist/345jBtj5f3Rq1h3KFOCIYy",
-          "confidence": 1.0,
-          "matched": "Tigers on Opium",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-19",
-      "doors": "5:30 pm",
-      "show_time": "6:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/rain-city-doom-fest-2026-day-2-19-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2062,26 +1929,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 41,
+      "music": 40,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 109,
-      "found": 94,
-      "exact": 92,
+      "unique_artists": 98,
+      "found": 85,
+      "exact": 83,
       "close": 0,
       "flagged": 2,
-      "not_found": 15
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 109,
-      "linked": 94,
+      "unique_artists": 98,
+      "linked": 85,
       "venue": 0,
-      "api": 94,
+      "api": 85,
       "feed": 0,
-      "shows_with_link": 33
+      "shows_with_link": 32
     }
   }
 }

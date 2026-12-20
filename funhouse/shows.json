@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-19",
-  "count": 29,
+  "scraped_at": "2026-12-20",
+  "count": 30,
   "shows": [
     {
       "event_type": "music",
@@ -130,6 +130,38 @@
       "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.elcorazonseattle.com/shows/karaoke-29-dec",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Lambert House Benefit: Accidental Stuntman / Fetus Joe / FUCK YOU! / Head Plague",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Lamb of God @ 18%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-01",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/lambert-house-benefit-accidental-stuntman-fetus-joe-fuck-you-head-plague-01-jan",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1386,21 +1418,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 29,
+      "music": 30,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 68,
+      "unique_artists": 69,
       "found": 54,
       "exact": 52,
       "close": 0,
       "flagged": 2,
-      "not_found": 14
+      "not_found": 15
     },
     "spotify": {
-      "unique_artists": 68,
+      "unique_artists": 69,
       "linked": 53,
       "venue": 0,
       "api": 53,
