@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-20",
-  "count": 45,
+  "scraped_at": "2026-12-21",
+  "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Alyssa Edwards – A Very Alyssa Christmas",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Alyssa Miles @ 35%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Lady Camden",
-          "apple_music": "https://music.apple.com/us/artist/lady-camden/1645170415",
-          "spotify": "https://open.spotify.com/artist/4kVNd3S4aWi9YP83tY5itN",
-          "confidence": 1.0,
-          "matched": "Lady Camden",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-20",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/alyssa-edwards-a-very-alyssa-christmas-san-francisco-california-12-20-2026/event/1C006544B3CE425E?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://thecastro.com/events/alyssa-edwards-271220",
-      "room": null,
-      "age_rating": "18+",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1659,26 +1616,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 45,
+      "music": 44,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 55,
-      "found": 50,
-      "exact": 45,
+      "unique_artists": 53,
+      "found": 49,
+      "exact": 44,
       "close": 1,
       "flagged": 4,
-      "not_found": 5
+      "not_found": 4
     },
     "spotify": {
-      "unique_artists": 55,
-      "linked": 49,
+      "unique_artists": 53,
+      "linked": 48,
       "venue": 41,
-      "api": 8,
+      "api": 7,
       "feed": 0,
-      "shows_with_link": 41
+      "shows_with_link": 40
     }
   }
 }

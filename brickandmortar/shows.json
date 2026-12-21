@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-20",
+  "scraped_at": "2026-12-21",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Nueve Lio",
-          "apple_music": "https://music.apple.com/us/artist/nueve-lio/1475405952",
-          "spotify": "https://open.spotify.com/artist/7cKm260VTIxmFu0I202kFI",
-          "confidence": 1.0,
-          "matched": "Nueve Lio",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Night 3",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-20",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14402964?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "sold out",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/nueve-lio-night-3/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -793,6 +761,49 @@
       "note": null,
       "description": null,
       "artist_bio": "Born in Austin, rebuilt in Berlin and LA, the trio has spent the last decade mutating funk, house, and techno into something theatrical and raw. Their latest album - Sobbing Ecstasy– hits harder: glossier; sadder; sharper: It’s for sweating out grief at 3AM, crying in the strobes, kissing strangers you’ll never see again."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Claud",
+          "apple_music": "https://music.apple.com/us/artist/claud/1379788306",
+          "spotify": "https://open.spotify.com/artist/5MaQlvNGOaTj39apHsXVq1",
+          "confidence": 1.0,
+          "matched": "Claud",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Evil Adeline",
+          "apple_music": "https://music.apple.com/us/artist/evil-adeline/1806045927",
+          "spotify": "https://open.spotify.com/artist/1ECkxQh8rsOcuOChE5Flzi",
+          "confidence": 1.0,
+          "matched": "Evil Adeline",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-27",
+      "doors": "8:00 pm",
+      "show_time": "9:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/claud-evil-adeline-brick-and-mortar-music-hall-tickets/14324294?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/claud/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -803,18 +814,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 29,
-      "found": 23,
-      "exact": 22,
+      "unique_artists": 30,
+      "found": 24,
+      "exact": 23,
       "close": 0,
       "flagged": 1,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 29,
-      "linked": 26,
-      "venue": 12,
-      "api": 14,
+      "unique_artists": 30,
+      "linked": 27,
+      "venue": 11,
+      "api": 16,
       "feed": 0,
       "shows_with_link": 20
     }

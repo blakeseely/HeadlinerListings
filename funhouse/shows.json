@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-20",
+  "scraped_at": "2026-12-21",
   "count": 30,
   "shows": [
     {
@@ -1259,8 +1259,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "FAN CLUB",
+          "apple_music": "https://music.apple.com/us/artist/fan-club/1755676198",
+          "spotify": "https://open.spotify.com/artist/2JFwkoR2ELggvyOGRlDrbb",
+          "confidence": 1.0,
+          "matched": "Fan Club",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "Midnight City Dispatch Tour 2027",
       "presenters": [],
       "set_format": null,
@@ -1424,18 +1435,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 69,
-      "found": 54,
-      "exact": 52,
+      "unique_artists": 70,
+      "found": 55,
+      "exact": 53,
       "close": 0,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 69,
-      "linked": 53,
+      "unique_artists": 70,
+      "linked": 54,
       "venue": 0,
-      "api": 53,
+      "api": 54,
       "feed": 0,
       "shows_with_link": 23
     }

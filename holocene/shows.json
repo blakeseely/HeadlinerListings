@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-20",
-  "count": 55,
+  "scraped_at": "2026-12-21",
+  "count": 54,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Siouxsie and the Banshees @ 33%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-20",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/45458927/gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precious-machinery-siouxsie-and-the-banshees-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2023,21 +1991,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 50,
+      "music": 49,
       "comedy": 2,
       "film": 0,
       "other": 3
     },
     "apple_music": {
-      "unique_artists": 69,
+      "unique_artists": 68,
       "found": 30,
       "exact": 29,
       "close": 0,
       "flagged": 1,
-      "not_found": 39
+      "not_found": 38
     },
     "spotify": {
-      "unique_artists": 69,
+      "unique_artists": 68,
       "linked": 30,
       "venue": 0,
       "api": 30,

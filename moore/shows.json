@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-20",
-  "count": 45,
+  "scraped_at": "2026-12-21",
+  "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "An Evening",
-          "apple_music": "https://music.apple.com/us/artist/an-evening-redness/1601547711",
-          "spotify": "https://open.spotify.com/artist/2KxHnYL5e5VZCrVOYrSbY6",
-          "confidence": 0.8,
-          "matched": "An Evening Redness",
-          "apple_label": "close match: An Evening Redness",
-          "spotify_label": "close match: An Evening Redness",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Peter Billingsley and a Christmas Story",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.475,
-          "matched": null,
-          "apple_label": "no confident match (closest: The A Christmas Story Live! Full Ensemble @ 48%)",
-          "spotify_label": "no confident match (closest: Peter Phillips @ 42%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-20",
-      "doors": "6:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Celebrate the holiday season with an unforgettable evening featuring a screening of the beloved classic \"A Christmas Story\" followed by a moderated interview and audience Q&A from its iconic star Peter Billingsley, a.k.a. Ralphie! Relive the Christmas classic on the big screen through all the hilarious mishaps and heartwarming moments. Following the film, Peter Billingsley – the actor who immortalized Ralphie – takes center stage for an intimate and nostalgic conversation about his experiences making this holiday classic, his unique behind-the-scenes stories, memorable moments, and how the movie has remained a cultural phenomenon for decades. Audience members will have the opportunity to ask questions during this rare appearance, making it a truly interactive celebration for fans of all ages and generations. A limited number of VIP packages include pre-show meet-and-greet photo opportunity with Peter himself. Don't miss this chance to celebrate \"A Christmas Story\" with the star who brought the magic to life! Peter Billingsley Throughout a career spanning four decades, Peter has achieved success both in front and behind the camera producing such films as the first Iron Man, The Break-Up, Four Christmases, and directing the Vince Vaughn starrer Couples Retreat. In 2022 he co-wrote, produced and starred in a Christmas Story Christmas for Warner Bros. His television producing credits include Bill Burr's F is For Family and Jon Favreau’s Dinner For Five. Billingsley began his acting career at the age of three, in some of the '70s most memorable television commercials and became a pop-culture icon when he played Ralphie in A Christmas Story. Billingsley has been nominated for three Emmys, and a Tony Award."
-    },
     {
       "event_type": "other",
       "needs_review": false,
@@ -1589,26 +1546,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 24,
+      "music": 23,
       "comedy": 11,
       "film": 0,
       "other": 10
     },
     "apple_music": {
-      "unique_artists": 46,
-      "found": 36,
+      "unique_artists": 44,
+      "found": 35,
       "exact": 30,
       "close": 1,
-      "flagged": 5,
-      "not_found": 10
+      "flagged": 4,
+      "not_found": 9
     },
     "spotify": {
-      "unique_artists": 46,
-      "linked": 34,
+      "unique_artists": 44,
+      "linked": 33,
       "venue": 0,
-      "api": 34,
+      "api": 33,
       "feed": 0,
-      "shows_with_link": 26
+      "shows_with_link": 25
     }
   }
 }

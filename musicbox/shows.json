@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-20",
-  "count": 35,
+  "scraped_at": "2026-12-21",
+  "count": 34,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Dyego",
-          "apple_music": "https://music.apple.com/us/artist/dyego/1622808992",
-          "spotify": "https://open.spotify.com/artist/56bkZKcxAWFBuODAyLBwd3",
-          "confidence": 1.0,
-          "matched": "dyego",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "BluNites and The Sols",
-          "apple_music": "https://music.apple.com/us/artist/blunites/1303894060",
-          "spotify": null,
-          "confidence": 0.8,
-          "matched": "BluNites",
-          "apple_label": "compound bill — links to BluNites only",
-          "spotify_label": "no confident match (closest: The Dresden Dolls @ 42%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Holiday Show and Toy Drive",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-20",
-      "doors": null,
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/dyego-holiday-show-music-box-tickets/15053603?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Intent of this condition is to allow sale and service of food to minors in a bona fide public eating place with reasonable conditions placed to prevent curfew violations, protect the minors from alcohol and other criminal activity.",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1321,26 +1278,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 34,
+      "music": 33,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 50,
-      "found": 41,
-      "exact": 35,
+      "unique_artists": 48,
+      "found": 39,
+      "exact": 34,
       "close": 0,
-      "flagged": 6,
+      "flagged": 5,
       "not_found": 9
     },
     "spotify": {
-      "unique_artists": 50,
-      "linked": 40,
+      "unique_artists": 48,
+      "linked": 39,
       "venue": 0,
-      "api": 40,
+      "api": 39,
       "feed": 0,
-      "shows_with_link": 31
+      "shows_with_link": 30
     }
   }
 }
