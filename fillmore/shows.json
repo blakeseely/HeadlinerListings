@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-21",
-  "count": 32,
+  "scraped_at": "2026-12-22",
+  "count": 33,
   "shows": [
     {
       "event_type": "music",
@@ -1264,30 +1264,62 @@
       "note": null,
       "description": "COMMUNITY TICKET A limited number of reduced-price tickets are reserved for community members who face financial barriers to attending. We recognize that access to live music and queer community spaces isn&#x27;t always equitable, particularly for BIPOC, trans, nonbinary, and other historically marginalized communities. If the standard ticket price presents a financial barrier for you, this tier is here to help. We ask that those who can comfortably afford General Admission leave these tickets available for others. All tickets include the same access to the show. MEET AND GREET = COMMUNITY SUPPORT For those who have the means and want to support a little more. Purchasing a Community Sponsorship Package (Meet &amp; Greet) helps directly subsidize our reduced-price Community Tickets, lowering financial barriers &amp; making room for more members of our community",
       "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Los Auténticos Decadentes",
+          "apple_music": "https://music.apple.com/us/artist/los-aut%C3%A9nticos-decadentes/180334665",
+          "spotify": "https://open.spotify.com/artist/3HrbmsYpKjWH1lzhad7alj",
+          "confidence": 1.0,
+          "matched": "Los Auténticos Decadentes",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": "USA TOUR 2027",
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-22",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketmaster.com/los-autenticos-decadentes-usa-tour-2027-san-francisco-california-04-22-2027/event/1C006589B118BEC4",
+      "ticket_status": "on sale",
+      "event_page": "https://www.ticketmaster.com/los-autenticos-decadentes-usa-tour-2027-san-francisco-california-04-22-2027/event/1C006589B118BEC4",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": "Doors 7:00pm / Show 8:00pm",
+      "artist_bio": null
     }
   ],
   "stats": {
     "event_types": {
-      "music": 31,
+      "music": 32,
       "comedy": 0,
       "film": 0,
       "other": 1
     },
     "apple_music": {
-      "unique_artists": 39,
-      "found": 33,
-      "exact": 30,
+      "unique_artists": 40,
+      "found": 34,
+      "exact": 31,
       "close": 0,
       "flagged": 3,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 39,
-      "linked": 34,
+      "unique_artists": 40,
+      "linked": 35,
       "venue": 0,
-      "api": 34,
+      "api": 35,
       "feed": 0,
-      "shows_with_link": 27
+      "shows_with_link": 28
     }
   }
 }

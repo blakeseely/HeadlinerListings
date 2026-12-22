@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-21",
+  "scraped_at": "2026-12-22",
   "count": 51,
   "shows": [
     {
@@ -1101,19 +1101,19 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Jesse & Joy",
+          "name": "& Joy",
           "apple_music": "https://music.apple.com/us/artist/jesse-joy/167779502",
           "spotify": "https://open.spotify.com/artist/1mX1TWKpNxDSAH16LgDfiR",
-          "confidence": 1.0,
+          "confidence": 0.8,
           "matched": "Jesse & Joy",
-          "apple_label": null,
-          "spotify_label": null,
+          "apple_label": "close match: Jesse & Joy",
+          "spotify_label": "close match: Jesse & Joy",
           "spotify_source": "api"
         }
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": null,
+      "show_title": "El Amor De Mexico",
       "presenters": [],
       "set_format": null,
       "date": "2027-04-14",
@@ -1121,7 +1121,7 @@
       "show_time": "8:00 pm",
       "ticket_link": "https://portland5.evenue.net/cgi-bin/ncommerce3/SEGetEventList?groupCode=JJAMOR&linkID=pcpa&shopperContext=&caller=&appCode=",
       "ticket_status": "on sale",
-      "event_page": "https://www.portland5.com/event/jesse-joy",
+      "event_page": "https://www.portland5.com/event/joy-el-amor-de-mexico",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -1683,9 +1683,9 @@
     "apple_music": {
       "unique_artists": 15,
       "found": 9,
-      "exact": 7,
+      "exact": 6,
       "close": 1,
-      "flagged": 1,
+      "flagged": 2,
       "not_found": 6
     },
     "spotify": {

@@ -37,61 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-21",
-  "count": 115,
+  "scraped_at": "2026-12-22",
+  "count": 114,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Nancarrow",
-          "apple_music": "https://music.apple.com/us/artist/nancarrow/517717150",
-          "spotify": "https://open.spotify.com/artist/0QxCZ0yxQfGubYWiiCrtPD",
-          "confidence": 1.0,
-          "matched": "Nancarrow",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Brawley",
-          "apple_music": "https://music.apple.com/us/artist/brawley/1588145457",
-          "spotify": "https://open.spotify.com/artist/4LaACLqugXYKbArO7Tikzd",
-          "confidence": 1.0,
-          "matched": "Brawley",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Matt Axton & Badmoon",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/4bkfH4s6A0y3NRwSjb0Duw",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "close match: Matt Axton",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-21",
-      "doors": null,
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/nancarrow-brawley-matt-axton-belly-up-tickets/14342244?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Holiday Honky-Tonk #8 Celebrate the season with Nancarrow, Brawley, and Matt Axton! There'll be loads of original country music and holiday tunes to get you in the spirit. Honky-tonk, two-step, or line-dance the night away and party for a great cause…San Diego Food Bank. Bring non-perishable food items (canned, dried, or boxed) to exchange for raffle tickets and win one of our great sponsored prizes.",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2350,8 +2298,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Colton Mortensen",
+          "apple_music": "https://music.apple.com/us/artist/colton-mortensen/6798818594",
+          "spotify": "https://open.spotify.com/artist/47tDbYDhiEwr8XAicXjsIi",
+          "confidence": 1.0,
+          "matched": "Colton Mortensen",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "The Version of Me You Get Tour",
       "presenters": [],
       "set_format": null,
@@ -4450,26 +4409,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 115,
+      "music": 114,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 162,
-      "found": 125,
-      "exact": 106,
+      "unique_artists": 160,
+      "found": 124,
+      "exact": 105,
       "close": 4,
       "flagged": 15,
-      "not_found": 37
+      "not_found": 36
     },
     "spotify": {
-      "unique_artists": 162,
-      "linked": 128,
+      "unique_artists": 160,
+      "linked": 126,
       "venue": 0,
-      "api": 128,
+      "api": 126,
       "feed": 0,
-      "shows_with_link": 91
+      "shows_with_link": 90
     }
   }
 }

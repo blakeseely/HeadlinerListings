@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-21",
-  "count": 70,
+  "scraped_at": "2026-12-22",
+  "count": 71,
   "shows": [
     {
       "event_type": "music",
@@ -363,6 +363,38 @@
       "ticket_link": "https://www.axs.com/events/1704263/bazaar-tickets?skin=neumos",
       "ticket_status": "on sale",
       "event_page": "https://www.neumos.com/events/detail/bazaar-tickets-1704263",
+      "room": null,
+      "age_rating": "21 & Over",
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Emo Nite",
+          "apple_music": "https://music.apple.com/us/artist/emo-nite/6800940717",
+          "spotify": "https://open.spotify.com/artist/5yLt3AwPEISSiNTpdDPbDU",
+          "confidence": 1.0,
+          "matched": "Emo Nite",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-15",
+      "doors": "9:00 pm",
+      "show_time": null,
+      "ticket_link": "https://www.axs.com/events/1749289/emo-nite-tickets?skin=neumos",
+      "ticket_status": "on sale",
+      "event_page": "https://www.neumos.com/events/detail/emo-nite-tickets-1749289",
       "room": null,
       "age_rating": "21 & Over",
       "note": null,
@@ -2825,26 +2857,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 70,
+      "music": 71,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 120,
-      "found": 109,
-      "exact": 99,
+      "unique_artists": 121,
+      "found": 110,
+      "exact": 100,
       "close": 2,
       "flagged": 8,
       "not_found": 11
     },
     "spotify": {
-      "unique_artists": 120,
-      "linked": 105,
+      "unique_artists": 121,
+      "linked": 106,
       "venue": 0,
-      "api": 105,
+      "api": 106,
       "feed": 0,
-      "shows_with_link": 64
+      "shows_with_link": 65
     }
   }
 }

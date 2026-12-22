@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-21",
+  "scraped_at": "2026-12-22",
   "count": 28,
   "shows": [
     {
@@ -168,8 +168,19 @@
           "spotify_source": null
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Ronnie and The Redwoods",
+          "apple_music": "https://music.apple.com/us/artist/ronnie-and-the-redwoods/1542755327",
+          "spotify": "https://open.spotify.com/artist/2kq7p43YKXuz0WxEIVU2Uu",
+          "confidence": 1.0,
+          "matched": "Ronnie and The Redwoods",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Monqui Presents"
@@ -654,8 +665,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Buddy Winkoop",
+          "apple_music": "https://music.apple.com/us/artist/buddy-wynkoop/1513689940",
+          "spotify": "https://open.spotify.com/artist/56Y4IMRJDQcagdjb8J47Ns",
+          "confidence": 0.923,
+          "matched": "Buddy Wynkoop",
+          "apple_label": "close match: Buddy Wynkoop",
+          "spotify_label": "close match: Buddy Wynkoop",
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Monqui Presents"
@@ -722,8 +744,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "the booyah! kids",
+          "apple_music": "https://music.apple.com/us/artist/the-booyah-kids/1440250228",
+          "spotify": "https://open.spotify.com/artist/0ypSujQpBRgRAeOS7YzhnP",
+          "confidence": 1.0,
+          "matched": "the booyah! kids",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": "4 Dear Life Tour",
       "presenters": [
         "Monqui Presents"
@@ -960,8 +993,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Musical Guest Hunter Metts",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.7,
+          "matched": null,
+          "apple_label": "no confident match (closest: Hunter Metts @ 70%)",
+          "spotify_label": "no confident match (closest: Hunter Metts @ 70%)",
+          "spotify_source": null
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Monqui Presents"
@@ -1057,20 +1101,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 33,
-      "found": 26,
-      "exact": 24,
+      "unique_artists": 37,
+      "found": 29,
+      "exact": 26,
       "close": 0,
-      "flagged": 2,
-      "not_found": 7
+      "flagged": 3,
+      "not_found": 8
     },
     "spotify": {
-      "unique_artists": 33,
-      "linked": 27,
+      "unique_artists": 37,
+      "linked": 30,
       "venue": 0,
-      "api": 27,
+      "api": 30,
       "feed": 0,
-      "shows_with_link": 23
+      "shows_with_link": 24
     }
   }
 }
