@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-22",
-  "count": 34,
+  "scraped_at": "2026-12-23",
+  "count": 33,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Buckethead",
-          "apple_music": "https://music.apple.com/us/artist/buckethead/81938625",
-          "spotify": "https://open.spotify.com/artist/0fDF0jjmdouCIeWhNnblwV",
-          "confidence": 1.0,
-          "matched": "Buckethead",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-22",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/buckethead-music-box-tickets/14265074?REFID=bupwebsite",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -158,7 +126,7 @@
     },
     {
       "event_type": "music",
-      "needs_review": false,
+      "needs_review": true,
       "headline_artists": [
         {
           "name": "Seapoodle",
@@ -166,6 +134,16 @@
           "spotify": "https://open.spotify.com/artist/3aysnZxcchrzVqg5WUtcZB",
           "confidence": 1.0,
           "matched": "Seapoodle",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Sandollar",
+          "apple_music": "https://music.apple.com/us/artist/sandollar/739933046",
+          "spotify": "https://open.spotify.com/artist/5uHzTbTdUPeRaYdcn4qlsG",
+          "confidence": 1.0,
+          "matched": "Sandollar",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -188,8 +166,8 @@
       "set_format": null,
       "date": "2027-01-06",
       "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/seapoodle-pocket-change-music-box-tickets/14420404?REFID=bupwebsite",
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.ticketweb.com/event/seapoodle-sandollar-pocket-change-music-box-tickets/14420404?REFID=bupwebsite",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -203,35 +181,25 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Trouble Man - Marvin Gaye Tribute",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Marvin Gaye @ 70%)",
-          "spotify_label": "no confident match (closest: Marvin Gaye @ 70%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Kogee Soul Presents: The Sounds of Philly Soul",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
+          "name": "Trouble Man",
+          "apple_music": "https://music.apple.com/us/artist/trouble-man/28445882",
+          "spotify": "https://open.spotify.com/artist/0ztjVBmFk6OuHq6XBBwMI9",
+          "confidence": 1.0,
+          "matched": "Trouble Man",
           "apple_label": null,
-          "spotify_label": "no confident match (closest: The Soul of Philly @ 70%)",
-          "spotify_source": null
+          "spotify_label": "close match: Trouble Maker",
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
+      "multi_artist": false,
+      "show_title": "A Tribute to Marvin Gaye, Kogee Soul Presents: The Sounds of Philly Soul",
       "presenters": [],
       "set_format": null,
       "date": "2027-01-08",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/trouble-man-marvin-music-box-tickets/14221594?REFID=bupwebsite",
+      "ticket_link": "https://www.ticketweb.com/event/trouble-man-a-music-box-tickets/14221594?REFID=bupwebsite",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -650,7 +618,7 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "The Garcia Project (Tribute To The Jerry Garcia Band)",
+          "name": "The Garcia Project",
           "apple_music": "https://music.apple.com/us/artist/the-garcia-project/1490889521",
           "spotify": "https://open.spotify.com/artist/0G6W0sFupIzwJ2i53K53um",
           "confidence": 1.0,
@@ -662,13 +630,13 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": null,
+      "show_title": "A Tribute to Jerry Garcia",
       "presenters": [],
       "set_format": null,
       "date": "2027-03-05",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-garcia-project-tribute-to-music-box-tickets/14325354?REFID=bupwebsite",
+      "ticket_link": "https://www.ticketweb.com/event/the-garcia-project-music-box-tickets/14325354?REFID=bupwebsite",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1278,24 +1246,24 @@
   ],
   "stats": {
     "event_types": {
-      "music": 33,
+      "music": 32,
       "comedy": 1,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 48,
-      "found": 39,
-      "exact": 34,
+      "unique_artists": 47,
+      "found": 40,
+      "exact": 35,
       "close": 0,
       "flagged": 5,
-      "not_found": 9
+      "not_found": 7
     },
     "spotify": {
-      "unique_artists": 48,
-      "linked": 39,
+      "unique_artists": 47,
+      "linked": 40,
       "venue": 0,
-      "api": 39,
+      "api": 40,
       "feed": 0,
       "shows_with_link": 30
     }

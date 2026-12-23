@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-22",
+  "scraped_at": "2026-12-23",
   "count": 114,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Never Die Young",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/4CEodsztYWTpMR4Irll63K",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "The James Taylor and Carole King Holiday Show",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-22",
-      "doors": null,
-      "show_time": "7:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/never-die-young-belly-up-tickets/14300534?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -203,7 +171,7 @@
       "doors": null,
       "show_time": "7:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/the-steely-damned-2-belly-up-tickets/15000833?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": null,
       "room": null,
       "age_rating": null,
@@ -363,27 +331,17 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
-        {
-          "name": "Fooz Fighters",
-          "apple_music": "https://music.apple.com/us/artist/foo-fighters/6906197",
-          "spotify": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD",
-          "confidence": 0.96,
-          "matched": "Foo Fighters",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
+      "multi_artist": false,
+      "show_title": "A Tribute to No Doubt, Fooz Fighters",
       "presenters": [],
       "set_format": null,
       "date": "2027-01-01",
       "doors": null,
       "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/no-duh-fooz-fighters-belly-up-tickets/14366524?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/no-duh-a-belly-up-tickets/14366524?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -429,35 +387,25 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Desperado (The Nation's Premier Eagles Tribute)",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/2TGVjpvESKKcDbddx92VXe",
-          "confidence": 0.0,
-          "matched": null,
+          "name": "Desperado",
+          "apple_music": "https://music.apple.com/us/artist/desperado/1157765552",
+          "spotify": "https://open.spotify.com/artist/5k5Tv6n7P2ki7PDFSosGZd",
+          "confidence": 1.0,
+          "matched": "Desperado",
           "apple_label": null,
           "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Fleetwood Max",
-          "apple_music": "https://music.apple.com/us/artist/fleetwood-mac/158038",
-          "spotify": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X",
-          "confidence": 0.923,
-          "matched": "Fleetwood Mac",
-          "apple_label": "close match: Fleetwood Mac",
-          "spotify_label": "close match: Fleetwood Mac",
           "spotify_source": "api"
         }
       ],
       "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
+      "multi_artist": false,
+      "show_title": "A Tribute to Eagles, Fleetwood Max",
       "presenters": [],
       "set_format": null,
       "date": "2027-01-02",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/desperado-the-nations-premier-eagles-belly-up-tickets/14300064?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/desperado-a-tribute-belly-up-tickets/14300064?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -1265,6 +1213,58 @@
     },
     {
       "event_type": "music",
+      "needs_review": true,
+      "headline_artists": [
+        {
+          "name": "Cast Invade",
+          "apple_music": "https://music.apple.com/us/artist/cast-invade/1778363271",
+          "spotify": "https://open.spotify.com/artist/0MWSIFarb9PDo0GwGqK5er",
+          "confidence": 1.0,
+          "matched": "Cast Invade",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "The Thieves About",
+          "apple_music": "https://music.apple.com/us/artist/the-thieves-about/1262284492",
+          "spotify": "https://open.spotify.com/artist/3kFloHHDoTVszbrQdcoTIY",
+          "confidence": 1.0,
+          "matched": "The Thieves About",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "MojoPin",
+          "apple_music": "https://music.apple.com/us/artist/mojopin/1810598073",
+          "spotify": "https://open.spotify.com/artist/3usFvx6b4KhEgxsqxtjusu",
+          "confidence": 1.0,
+          "matched": "MojoPin",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-01-20",
+      "doors": null,
+      "show_time": "7:30 pm",
+      "ticket_link": "https://www.ticketweb.com/event/cast-invade-the-thieves-about-belly-up-tickets/15138143?REFID=bupwebsite&theme=bellyup",
+      "ticket_status": "on sale",
+      "event_page": null,
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
       "needs_review": false,
       "headline_artists": [
         {
@@ -1905,19 +1905,19 @@
           "spotify_source": "api"
         },
         {
-          "name": "*Xceptional ABBA",
+          "name": "Xceptional ABBA",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: ABBA @ 40%)",
+          "spotify_label": "no confident match (closest: ABBA @ 42%)",
           "spotify_source": null
         }
       ],
       "support_artists": [],
       "multi_artist": true,
-      "show_title": "Tribute to ABBA*",
+      "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-02-06",
@@ -2168,27 +2168,17 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
-        },
-        {
-          "name": "Through Being Cool",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Andrew Underberg @ 29%)",
-          "spotify_source": null
         }
       ],
       "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
+      "multi_artist": false,
+      "show_title": "A Tribute to Oingo Boingo, Through Being Cool - A Tribute to Devo",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-13",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/dead-mans-party-through-being-belly-up-tickets/14314214?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/dead-mans-party-belly-up-tickets/14314214?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -2479,25 +2469,25 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "\"By George\"",
+          "name": "By George",
           "apple_music": "https://music.apple.com/us/artist/by-george/1531650548",
-          "spotify": null,
-          "confidence": 0.9,
+          "spotify": "https://open.spotify.com/artist/697Sw8H6CCCys4JeK1871o",
+          "confidence": 1.0,
           "matched": "By George",
-          "apple_label": "close match: By George",
-          "spotify_label": "no confident match (closest: George Winston @ 48%)",
-          "spotify_source": null
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "A George Harrison Celebration",
+      "show_title": "The Music of George Harrison",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-23",
       "doors": null,
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/by-george-a-belly-up-tickets/14445084?REFID=bupwebsite&theme=bellyup",
+      "ticket_link": "https://www.ticketweb.com/event/by-george-the-belly-up-tickets/14445084?REFID=bupwebsite&theme=bellyup",
       "ticket_status": "on sale",
       "event_page": null,
       "room": null,
@@ -4415,20 +4405,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 160,
-      "found": 124,
-      "exact": 105,
-      "close": 4,
-      "flagged": 15,
-      "not_found": 36
+      "unique_artists": 159,
+      "found": 126,
+      "exact": 110,
+      "close": 3,
+      "flagged": 13,
+      "not_found": 33
     },
     "spotify": {
-      "unique_artists": 160,
-      "linked": 126,
+      "unique_artists": 159,
+      "linked": 127,
       "venue": 0,
-      "api": 126,
+      "api": 127,
       "feed": 0,
-      "shows_with_link": 90
+      "shows_with_link": 91
     }
   }
 }

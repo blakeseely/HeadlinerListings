@@ -37,61 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-22",
+  "scraped_at": "2026-12-23",
   "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Torpedo Wharf",
-          "apple_music": "https://music.apple.com/us/artist/torpedo-wharf/1839172402",
-          "spotify": "https://open.spotify.com/artist/49eAygBlgCUsjutskDhzBN",
-          "confidence": 1.0,
-          "matched": "Torpedo Wharf",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        },
-        {
-          "name": "Otoliths",
-          "apple_music": "https://music.apple.com/us/artist/otoliths/1869804255",
-          "spotify": "https://open.spotify.com/artist/0QYNOVb6ZURF0eh0fFyHd8",
-          "confidence": 1.0,
-          "matched": "Otoliths",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        },
-        {
-          "name": "Send for Help",
-          "apple_music": "https://music.apple.com/us/artist/send-for-help/99402312",
-          "spotify": "https://open.spotify.com/artist/4FNk4HMjgop1K6PRsCXS7c",
-          "confidence": 1.0,
-          "matched": "Send for Help",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-22",
-      "doors": "7:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/torpedo-wharf-otoliths-brick-and-mortar-music-hall-tickets/15067973?theme=bnm&REFID=clientsitewp",
-      "ticket_status": "on sale",
-      "event_page": "https://www.brickandmortarmusic.com/tm-event/torpedo-wharf-otoliths-send-for-help/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Join us at Brick & Mortar Music Hall on Tuesday, December 22 for a special night of live music with Torpedo Wharf, Otoliths, and Send for Help, supporting the SF-Marin Food Bank. A portion of all ticket proceeds will be donated to the food bank, and we're encouraging everyone attending to bring canned goods or nonperishable pantry items for our food drive. As a thank-you to everyone who comes out, we'll be holding a special holiday raffle before the Torpedo Wharf set. Join us for a night of music, and help feed our neighbors this holiday season."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -266,25 +214,46 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Lightris & Ekebabyy",
-          "apple_music": null,
+          "name": "Lightris",
+          "apple_music": "https://music.apple.com/us/artist/lightris/1817303014",
           "spotify": "https://open.spotify.com/artist/1BTzfMY27qhCFQpTeTUbCi",
-          "confidence": 0.0,
-          "matched": null,
+          "confidence": 1.0,
+          "matched": "Lightris",
           "apple_label": null,
-          "spotify_label": "close match: Lightris",
+          "spotify_label": null,
+          "spotify_source": "venue"
+        }
+      ],
+      "support_artists": [
+        {
+          "name": "Big Frank",
+          "apple_music": "https://music.apple.com/us/artist/big-frank/1483651483",
+          "spotify": "https://open.spotify.com/artist/74irCxKhiFe4wVAikTFrB8",
+          "confidence": 1.0,
+          "matched": "Big Frank",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Sunny Low",
+          "apple_music": "https://music.apple.com/us/artist/sunny-lowlife/1566700009",
+          "spotify": "https://open.spotify.com/artist/1xGj3xMknfgZTXhBYzwdag",
+          "confidence": 0.818,
+          "matched": "Sunny LowLife",
+          "apple_label": "close match: Sunny LowLife",
+          "spotify_label": "close match: Sunny Lou",
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "multi_artist": true,
       "show_title": null,
       "presenters": [],
       "set_format": null,
       "date": "2027-01-22",
       "doors": "8:00 pm",
       "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/lightris-ekebabyy-brick-and-mortar-music-hall-tickets/15055803?theme=bnm&REFID=clientsitewp",
+      "ticket_link": "https://www.ticketweb.com/event/lightris-w-big-frank-brick-and-mortar-music-hall-tickets/15055803?theme=bnm&REFID=clientsitewp",
       "ticket_status": "on sale",
       "event_page": "https://www.brickandmortarmusic.com/tm-event/lightris-ekebabyy/",
       "room": null,
@@ -804,6 +773,38 @@
       "note": null,
       "description": null,
       "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Carpool Tunnel",
+          "apple_music": "https://music.apple.com/us/artist/carpool-tunnel/1251294901",
+          "spotify": "https://open.spotify.com/artist/1Gzl5Z2qCVDIYnlR1q6EjM",
+          "confidence": 1.0,
+          "matched": "Carpool Tunnel",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-28",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/carpool-tunnel-brick-and-mortar-music-hall-tickets/15090043?theme=bnm&REFID=clientsitewp",
+      "ticket_status": "on sale",
+      "event_page": "https://www.brickandmortarmusic.com/tm-event/carpool-tunnel/",
+      "room": null,
+      "age_rating": "All Ages",
+      "note": null,
+      "description": null,
+      "artist_bio": "Set by Google Analytics to tell visitors apart by assigning a randomly generated number. This helps us understand how many people visit our site and how they use it, so we can improve it."
     }
   ],
   "stats": {
@@ -815,17 +816,17 @@
     },
     "apple_music": {
       "unique_artists": 30,
-      "found": 24,
+      "found": 25,
       "exact": 23,
       "close": 0,
-      "flagged": 1,
-      "not_found": 6
+      "flagged": 2,
+      "not_found": 5
     },
     "spotify": {
       "unique_artists": 30,
       "linked": 27,
-      "venue": 11,
-      "api": 16,
+      "venue": 9,
+      "api": 18,
       "feed": 0,
       "shows_with_link": 20
     }

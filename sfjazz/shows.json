@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-22",
-  "count": 80,
+  "scraped_at": "2026-12-23",
+  "count": 79,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Maurice MOBETTA Brown Holiday Spectacular",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Maurice Mobetta Brown @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-22",
-      "doors": null,
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.sfjazz.org/tickets/productions/26-27/maurice-mobetta-brown-holiday-spectacular/",
-      "ticket_status": null,
-      "event_page": "https://www.sfjazz.org/tickets/productions/26-27/maurice-mobetta-brown-holiday-spectacular/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2603,21 +2571,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 80,
+      "music": 79,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 54,
+      "unique_artists": 53,
       "found": 26,
       "exact": 22,
       "close": 0,
       "flagged": 4,
-      "not_found": 28
+      "not_found": 27
     },
     "spotify": {
-      "unique_artists": 54,
+      "unique_artists": 53,
       "linked": 37,
       "venue": 0,
       "api": 37,

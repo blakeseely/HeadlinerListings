@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-22",
+  "scraped_at": "2026-12-23",
   "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "KARAOKE",
-          "apple_music": "https://music.apple.com/us/artist/karaoke/80103704",
-          "spotify": "https://open.spotify.com/artist/00h8Jj4O2sib47wARwfRTR",
-          "confidence": 1.0,
-          "matched": "Karaoke",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-22",
-      "doors": "7:00 pm",
-      "show_time": "7:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/karaoke-22-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -973,6 +941,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "James Bruner",
+          "apple_music": "https://music.apple.com/us/artist/james-bruner/1456976491",
+          "spotify": "https://open.spotify.com/artist/26Kq1x6b7bXarXRGCaxbP4",
+          "confidence": 1.0,
+          "matched": "James Bruner",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-20",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/james-bruner-20-feb",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "DUUNES",
           "apple_music": "https://music.apple.com/us/artist/duunes/1699212364",
           "spotify": "https://open.spotify.com/artist/42naoAm7826YcWJsnXlNhk",
@@ -1435,18 +1435,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 70,
-      "found": 55,
-      "exact": 53,
+      "unique_artists": 71,
+      "found": 56,
+      "exact": 54,
       "close": 0,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 70,
-      "linked": 54,
+      "unique_artists": 71,
+      "linked": 55,
       "venue": 0,
-      "api": 54,
+      "api": 55,
       "feed": 0,
       "shows_with_link": 23
     }
