@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-23",
+  "scraped_at": "2026-12-24",
   "count": 30,
   "shows": [
     {
@@ -822,6 +822,16 @@
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
+        },
+        {
+          "name": "End of Small Sanctuary",
+          "apple_music": "https://music.apple.com/us/artist/end-of-small-sanctuary/1777627407",
+          "spotify": "https://open.spotify.com/artist/3ATnFre3Ol4iRhqbKCUrMd",
+          "confidence": 1.0,
+          "matched": "End of Small Sanctuary",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "multi_artist": true,
@@ -1435,18 +1445,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 71,
-      "found": 56,
-      "exact": 54,
+      "unique_artists": 72,
+      "found": 57,
+      "exact": 55,
       "close": 0,
       "flagged": 2,
       "not_found": 15
     },
     "spotify": {
-      "unique_artists": 71,
-      "linked": 55,
+      "unique_artists": 72,
+      "linked": 56,
       "venue": 0,
-      "api": 55,
+      "api": 56,
       "feed": 0,
       "shows_with_link": 23
     }

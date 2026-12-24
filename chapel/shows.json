@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-23",
-  "count": 52,
+  "scraped_at": "2026-12-24",
+  "count": 51,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Fabulous Bud E. Luv Christmas Extravaganza",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: The Fabulous Thunderbirds @ 45%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Lady OFLO",
-          "apple_music": "https://music.apple.com/us/artist/lady-oflo/1599546467",
-          "spotify": "https://open.spotify.com/artist/0KOGLp31rPJR5Ft389cG2U",
-          "confidence": 1.0,
-          "matched": "Lady OFLO",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-23",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extravaganza/710438?afflky=TheChapel",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extravaganza/710438?afflky=TheChapel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2082,26 +2039,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 52,
+      "music": 51,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 80,
-      "found": 66,
-      "exact": 61,
+      "unique_artists": 78,
+      "found": 65,
+      "exact": 60,
       "close": 3,
       "flagged": 2,
-      "not_found": 14
+      "not_found": 13
     },
     "spotify": {
-      "unique_artists": 80,
-      "linked": 65,
+      "unique_artists": 78,
+      "linked": 64,
       "venue": 0,
-      "api": 65,
+      "api": 64,
       "feed": 0,
-      "shows_with_link": 49
+      "shows_with_link": 48
     }
   }
 }

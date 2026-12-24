@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-23",
-  "count": 114,
+  "scraped_at": "2026-12-24",
+  "count": 113,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Abbey Road Christmas Show",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: The Abbey Road Ensemble @ 70%)",
-          "spotify_label": "no confident match (closest: Abbey Road Ensemble @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-23",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/abbey-road-christmas-show-belly-up-tickets/14221404?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4399,21 +4367,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 114,
+      "music": 113,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 159,
+      "unique_artists": 158,
       "found": 126,
       "exact": 110,
       "close": 3,
       "flagged": 13,
-      "not_found": 33
+      "not_found": 32
     },
     "spotify": {
-      "unique_artists": 159,
+      "unique_artists": 158,
       "linked": 127,
       "venue": 0,
       "api": 127,
