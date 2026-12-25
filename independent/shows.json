@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-24",
+  "scraped_at": "2026-12-25",
   "count": 93,
   "shows": [
     {
@@ -117,7 +117,7 @@
       "date": "2026-12-31",
       "doors": "8:30 pm",
       "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/thievery-corporation-the-independent-tickets/14403154?pl=independentsf&REFID=clientsitewp",
+      "ticket_link": null,
       "ticket_status": null,
       "event_page": "https://www.theindependentsf.com/tm-event/thievery-corporation/",
       "room": null,
@@ -898,7 +898,7 @@
           "matched": "Michael Wilbur",
           "apple_label": null,
           "spotify_label": null,
-          "spotify_source": "api"
+          "spotify_source": "venue"
         }
       ],
       "multi_artist": true,
@@ -3504,8 +3504,8 @@
     "spotify": {
       "unique_artists": 126,
       "linked": 110,
-      "venue": 87,
-      "api": 23,
+      "venue": 88,
+      "api": 22,
       "feed": 0,
       "shows_with_link": 88
     }

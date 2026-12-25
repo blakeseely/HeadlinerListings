@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-24",
+  "scraped_at": "2026-12-25",
   "count": 65,
   "shows": [
     {
@@ -123,7 +123,7 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Brosquitos",
+          "name": "BrosQuitos",
           "apple_music": "https://music.apple.com/us/artist/brosquitos/1598575883",
           "spotify": "https://open.spotify.com/artist/5D7RZ1N7PVJKwSC3QTbGHp",
           "confidence": 1.0,
@@ -133,14 +133,14 @@
           "spotify_source": "api"
         },
         {
-          "name": "Jul!an and The Band",
+          "name": "Jul!ian + The Band",
           "apple_music": null,
-          "spotify": null,
-          "confidence": 0.562,
+          "spotify": "https://open.spotify.com/artist/2SJLGPoAJhy9Id6N8oAftk",
+          "confidence": 0.5,
           "matched": null,
-          "apple_label": "no confident match (closest: Jul!an Javari @ 56%)",
-          "spotify_label": "no confident match (closest: JULIE AND THE SOUL DIA BAND @ 70%)",
-          "spotify_source": null
+          "apple_label": "no confident match (closest: Julia Michaels @ 50%)",
+          "spotify_label": "close match: Juliàn",
+          "spotify_source": "api"
         },
         {
           "name": "Vinyl Spins",
@@ -163,9 +163,9 @@
       "date": "2026-12-30",
       "doors": "7:00 pm",
       "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/brosquitos-julan-and-the-band-pappy-harriets-tickets/15057673?theme=PappyandHarriets",
+      "ticket_link": "https://www.ticketweb.com/event/brosquitos-julian-the-band-pappy-harriets-tickets/15057673?theme=PappyandHarriets",
       "ticket_status": "on sale",
-      "event_page": "https://www.ticketweb.com/event/brosquitos-julan-and-the-band-pappy-harriets-tickets/15057673?theme=PappyandHarriets",
+      "event_page": "https://www.ticketweb.com/event/brosquitos-julian-the-band-pappy-harriets-tickets/15057673?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
       "note": null,
@@ -801,14 +801,14 @@
           "spotify_source": "api"
         },
         {
-          "name": "AC Saphire",
+          "name": "Ac Sapphire",
           "apple_music": "https://music.apple.com/us/artist/ac-sapphire/1491783021",
-          "spotify": null,
-          "confidence": 0.952,
+          "spotify": "https://open.spotify.com/artist/3B3zIhRqyIfh4sL2giyifl",
+          "confidence": 1.0,
           "matched": "Ac Sapphire",
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Saphir @ 75%)",
-          "spotify_source": null
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
@@ -1113,7 +1113,7 @@
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Kr3ture",
+          "name": "KR3TURE",
           "apple_music": "https://music.apple.com/us/artist/kr3ture/1097553287",
           "spotify": "https://open.spotify.com/artist/5Da6Z6taYuywICqGUwocwu",
           "confidence": 1.0,
@@ -1757,14 +1757,14 @@
           "spotify_source": "api"
         },
         {
-          "name": "Salami Rose Joe Lewis",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Salami Rose Joe Louis @ 70%)",
-          "spotify_label": "no confident match (closest: Salami Rose Joe Louis @ 70%)",
-          "spotify_source": null
+          "name": "Salami Rose Joe Louis",
+          "apple_music": "https://music.apple.com/us/artist/salami-rose-joe-louis/1055288813",
+          "spotify": "https://open.spotify.com/artist/6EHS9kZ9PpeXaJ4wZO3FSX",
+          "confidence": 1.0,
+          "matched": "Salami Rose Joe Louis",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
         }
       ],
       "support_artists": [],
@@ -2591,17 +2591,17 @@
     },
     "apple_music": {
       "unique_artists": 97,
-      "found": 82,
-      "exact": 78,
-      "close": 3,
+      "found": 83,
+      "exact": 80,
+      "close": 2,
       "flagged": 1,
-      "not_found": 15
+      "not_found": 14
     },
     "spotify": {
       "unique_artists": 97,
-      "linked": 83,
+      "linked": 86,
       "venue": 0,
-      "api": 83,
+      "api": 86,
       "feed": 0,
       "shows_with_link": 56
     }
