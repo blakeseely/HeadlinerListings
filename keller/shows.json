@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-26",
-  "count": 51,
+  "scraped_at": "2026-12-27",
+  "count": 50,
   "shows": [
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Professor Brian Cox – Emergence",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.7,
-          "matched": null,
-          "apple_label": "no confident match (closest: Prof. Brian Cox. @ 70%)",
-          "spotify_label": "no confident match (closest: Brian Cox @ 70%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-01-17",
-      "doors": "6:30 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://portland5.evenue.net/cgi-bin/ncommerce3/SEGetEventList?groupCode=COX&linkID=pcpa&shopperContext=&caller=&appCode=",
-      "ticket_status": "on sale",
-      "event_page": "https://www.portland5.com/event/professor-brian-cox-emergence",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "other",
       "needs_review": false,
@@ -1678,18 +1646,18 @@
       "music": 12,
       "comedy": 6,
       "film": 0,
-      "other": 33
+      "other": 32
     },
     "apple_music": {
-      "unique_artists": 15,
+      "unique_artists": 14,
       "found": 9,
       "exact": 6,
       "close": 1,
       "flagged": 2,
-      "not_found": 6
+      "not_found": 5
     },
     "spotify": {
-      "unique_artists": 15,
+      "unique_artists": 14,
       "linked": 8,
       "venue": 0,
       "api": 8,

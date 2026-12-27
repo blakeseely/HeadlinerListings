@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-26",
+  "scraped_at": "2026-12-27",
   "count": 30,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Boydream",
-          "apple_music": "https://music.apple.com/us/artist/boydream/1598696559",
-          "spotify": "https://open.spotify.com/artist/1di04o6FOVSnNQmuWA1iSE",
-          "confidence": 1.0,
-          "matched": "BOYDREAM",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-26",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/boydream-26-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1302,6 +1270,38 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "420 Stoner Metal Show: FarReaches / Hexecutioner / Electric Head / CofGod",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Electric Wizard @ 25%)",
+          "spotify_source": null
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-04-20",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": null,
+      "ticket_status": null,
+      "event_page": "https://www.elcorazonseattle.com/shows/420-stoner-metal-show-farreaches-hexecutioner-electric-head-cofgod-20-apr",
+      "room": null,
+      "age_rating": null,
+      "note": null,
+      "description": null,
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "Stu Hamm - Traveling Companion Solo Tour – Bass & Storytelling",
           "apple_music": null,
           "spotify": null,
@@ -1446,19 +1446,19 @@
     },
     "apple_music": {
       "unique_artists": 72,
-      "found": 57,
-      "exact": 55,
+      "found": 56,
+      "exact": 54,
       "close": 0,
       "flagged": 2,
-      "not_found": 15
+      "not_found": 16
     },
     "spotify": {
       "unique_artists": 72,
-      "linked": 56,
+      "linked": 55,
       "venue": 0,
-      "api": 56,
+      "api": 55,
       "feed": 0,
-      "shows_with_link": 23
+      "shows_with_link": 22
     }
   }
 }
