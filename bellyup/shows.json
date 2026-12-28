@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-27",
-  "count": 112,
+  "scraped_at": "2026-12-28",
+  "count": 111,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Easy Wind",
-          "apple_music": "https://music.apple.com/us/artist/of-easy-wind/1770099902",
-          "spotify": null,
-          "confidence": 0.8,
-          "matched": "of easy wind",
-          "apple_label": "close match: of easy wind",
-          "spotify_label": "no confident match (closest: Easykid @ 75%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "A Jerry Christmas",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-27",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/easy-wind-a-belly-up-tickets/15000693?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4324,21 +4292,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 112,
+      "music": 111,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 156,
-      "found": 126,
+      "unique_artists": 155,
+      "found": 125,
       "exact": 110,
       "close": 3,
-      "flagged": 13,
+      "flagged": 12,
       "not_found": 30
     },
     "spotify": {
-      "unique_artists": 156,
+      "unique_artists": 155,
       "linked": 126,
       "venue": 0,
       "api": 126,

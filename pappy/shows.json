@@ -37,53 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-27",
-  "count": 65,
+  "scraped_at": "2026-12-28",
+  "count": 64,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Dustbowl Revival",
-          "apple_music": "https://music.apple.com/us/artist/dustbowl-revival/449354360",
-          "spotify": "https://open.spotify.com/artist/3cB0nIIeIGSuMlw6rnu1dm",
-          "confidence": 1.0,
-          "matched": "Dustbowl Revival",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Abby Posner",
-          "apple_music": "https://music.apple.com/us/artist/abby-posner/413930233",
-          "spotify": "https://open.spotify.com/artist/4HwDnSGknwnSPJbN6dUZVs",
-          "confidence": 1.0,
-          "matched": "Abby Posner",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Pappy & Harriet's Presents:"
-      ],
-      "set_format": null,
-      "date": "2026-12-27",
-      "doors": "8:00 am",
-      "show_time": "8:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/dustbowl-revival-abby-posner-pappy-harriets-tickets/14442024?theme=PappyandHarriets",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketweb.com/event/dustbowl-revival-abby-posner-pappy-harriets-tickets/14442024?theme=PappyandHarriets",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -208,7 +164,7 @@
       "doors": "8:00 pm",
       "show_time": "9:00 pm",
       "ticket_link": "https://www.ticketweb.com/event/nye-black-crystal-pappy-harriets-tickets/14442044?theme=PappyandHarriets",
-      "ticket_status": "on sale",
+      "ticket_status": "sold out",
       "event_page": "https://www.ticketweb.com/event/nye-black-crystal-pappy-harriets-tickets/14442044?theme=PappyandHarriets",
       "room": null,
       "age_rating": "All Ages",
@@ -2584,26 +2540,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 65,
+      "music": 64,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 97,
-      "found": 83,
-      "exact": 80,
+      "unique_artists": 95,
+      "found": 81,
+      "exact": 78,
       "close": 2,
       "flagged": 1,
       "not_found": 14
     },
     "spotify": {
-      "unique_artists": 97,
-      "linked": 86,
+      "unique_artists": 95,
+      "linked": 84,
       "venue": 0,
-      "api": 86,
+      "api": 84,
       "feed": 0,
-      "shows_with_link": 56
+      "shows_with_link": 55
     }
   }
 }
