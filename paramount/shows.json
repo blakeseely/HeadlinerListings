@@ -37,73 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-29",
-  "count": 106,
+  "scraped_at": "2026-12-30",
+  "count": 104,
   "shows": [
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Beauty and The Beast",
-          "apple_music": "https://music.apple.com/us/artist/beauty-and-the-beast/6860346",
-          "spotify": "https://open.spotify.com/artist/3kWWBtNzJFtKA222gZz39d",
-          "confidence": 1.0,
-          "matched": "Beauty and the Beast",
-          "apple_label": null,
-          "spotify_label": "close match: Chorus - Beauty And the Beast",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-29",
-      "doors": "one hour prior",
-      "show_time": "1:00 pm",
-      "ticket_link": "https://www.stgpresents.org/events/beauty-and-the-beast/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/beauty-and-the-beast/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
-    },
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Beauty and The Beast",
-          "apple_music": "https://music.apple.com/us/artist/beauty-and-the-beast/6860346",
-          "spotify": "https://open.spotify.com/artist/3kWWBtNzJFtKA222gZz39d",
-          "confidence": 1.0,
-          "matched": "Beauty and the Beast",
-          "apple_label": null,
-          "spotify_label": "close match: Chorus - Beauty And the Beast",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-29",
-      "doors": "one hour prior",
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.stgpresents.org/events/beauty-and-the-beast/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/beauty-and-the-beast/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": "This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic."
-    },
     {
       "event_type": "other",
       "needs_review": false,
@@ -2413,7 +2349,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "May 2 &amp; 3, 2027",
+      "show_title": "May 2 & 3, 2027",
       "presenters": [],
       "set_format": null,
       "date": "2027-05-02",
@@ -2445,13 +2381,13 @@
       ],
       "support_artists": [
         {
-          "name": "Coco &amp; Clair Clair",
+          "name": "Coco & Clair Clair",
           "apple_music": "https://music.apple.com/us/artist/coco-clair-clair/1314781132",
           "spotify": "https://open.spotify.com/artist/5FkMS3KgG0cjiRm250NFTJ",
-          "confidence": 0.8,
+          "confidence": 1.0,
           "matched": "Coco & Clair Clair",
-          "apple_label": "close match: Coco & Clair Clair",
-          "spotify_label": "close match: Coco & Clair Clair",
+          "apple_label": null,
+          "spotify_label": null,
           "spotify_source": "api"
         }
       ],
@@ -3513,7 +3449,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "With Jonah Kagan &amp; Aaron Rowe",
+      "show_title": "With Jonah Kagan & Aaron Rowe",
       "presenters": [],
       "set_format": null,
       "date": "2027-09-17",
@@ -3566,14 +3502,14 @@
       "music": 51,
       "comedy": 4,
       "film": 0,
-      "other": 51
+      "other": 49
     },
     "apple_music": {
       "unique_artists": 67,
       "found": 48,
-      "exact": 39,
+      "exact": 40,
       "close": 1,
-      "flagged": 8,
+      "flagged": 7,
       "not_found": 19
     },
     "spotify": {
@@ -3582,7 +3518,7 @@
       "venue": 0,
       "api": 49,
       "feed": 0,
-      "shows_with_link": 81
+      "shows_with_link": 79
     }
   }
 }
