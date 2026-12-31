@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-30",
-  "count": 49,
+  "scraped_at": "2026-12-31",
+  "count": 50,
   "shows": [
     {
       "event_type": "music",
@@ -681,6 +681,40 @@
       "age_rating": null,
       "note": null,
       "description": "Destroyer (solo) show Indie mainstay Destroyer returns with Dan Bejar dancing with the world instead of fighting it. Expect the unforgettable Dan on display with sharpest lyrics wrapped in a night of grooves and tension you won't want to miss.",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
+          "name": "Vortxz",
+          "apple_music": "https://music.apple.com/us/artist/vortxz/1632336394",
+          "spotify": "https://open.spotify.com/artist/1IRl7g7pauvhROf85dKAP8",
+          "confidence": 1.0,
+          "matched": "Vortxz",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": false,
+      "show_title": null,
+      "presenters": [
+        "Cafe du Nord presents"
+      ],
+      "set_format": null,
+      "date": "2027-02-21",
+      "doors": "7:00 pm",
+      "show_time": "8:00 pm",
+      "ticket_link": "https://www.ticketweb.com/event/vortxz-cafe-du-nord-tickets/15120883?pl=cdn&REFID=clientsitewp",
+      "ticket_status": null,
+      "event_page": "https://cafedunord.com/shows/2027-02-21-vortxz",
+      "room": null,
+      "age_rating": "All ages",
+      "note": null,
+      "description": "Vortxz is bringing a new musical era to life with the Abismo Tour, taking their evolving sound and latest music to cities across the country. Fans can expect an exciting live experience that celebrates the project’s growth, new direction, and the music that continues to bring…",
       "artist_bio": null
     },
     {
@@ -1895,26 +1929,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 50,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 65,
-      "found": 62,
-      "exact": 59,
+      "unique_artists": 66,
+      "found": 63,
+      "exact": 60,
       "close": 1,
       "flagged": 2,
       "not_found": 3
     },
     "spotify": {
-      "unique_artists": 65,
-      "linked": 61,
+      "unique_artists": 66,
+      "linked": 62,
       "venue": 0,
-      "api": 61,
+      "api": 62,
       "feed": 0,
-      "shows_with_link": 47
+      "shows_with_link": 48
     }
   }
 }

@@ -37,8 +37,8 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-30",
-  "count": 51,
+  "scraped_at": "2026-12-31",
+  "count": 50,
   "shows": [
     {
       "event_type": "music",
@@ -76,26 +76,36 @@
     },
     {
       "event_type": "music",
-      "needs_review": false,
+      "needs_review": true,
       "headline_artists": [
         {
-          "name": "2nd Annual Dry January Fest",
+          "name": "NA Beverage Fest",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Dryjacket @ 39%)",
+          "spotify_label": "no confident match (closest: Nu Breed @ 42%)",
           "spotify_source": null
         },
         {
-          "name": "Matt Mitchel’s Band",
-          "apple_music": null,
+          "name": "30",
+          "apple_music": "https://music.apple.com/us/artist/30/1448521139",
           "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
+          "confidence": 1.0,
+          "matched": "30",
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Mat Mitchell @ 71%)",
+          "spotify_label": "no confident match (closest: BIG30 @ 57%)",
+          "spotify_source": null
+        },
+        {
+          "name": "NA products",
+          "apple_music": "https://music.apple.com/us/artist/da-product/286672509",
+          "spotify": null,
+          "confidence": 0.818,
+          "matched": "Da. Product",
+          "apple_label": "close match: Da. Product",
+          "spotify_label": "no confident match (closest: Human Nature Products @ 69%)",
           "spotify_source": null
         }
       ],
@@ -109,55 +119,11 @@
       "show_time": "11:00 am",
       "ticket_link": "https://www.etix.com/ticket/p/66495048/dry-january-portland-mcmenamins-crystal-ballroom",
       "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
+      "event_page": "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/",
       "room": null,
       "age_rating": "21 and over",
       "note": null,
-      "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and more for those experimenting with ‘California sobriety.’ Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Board games Live music Camp Crush * 2-4pm Matt Mitchell Music Co. * 4-6pm DRY JANUARY BEVERAGES McMenamins Handcrafted Sparkling Sparkling Ruby Citra Hop Water Sparkling Sunflower Citra Hop Water Sparky Sparkling Apple Cider Shrub Mocktails Hive Mind Dirty Soda Nui Nui No-jito Orange Dreamsicle Playful Pom Pom Coffee Drip coffee: Colombian Cold brew: Kenyan Beer & Cider Best Day Brewing Wild American Pilsner Kölsch Mexican-style Dark West Coast-style IPA Hazy IPA Endless Mango IPA 2 Towns Ciderhouse Cosmic Crisp Pacific Pineapple Schilling Cider Excelsior Ground Control Cherry Wine Varnum Vintners 2023 Pinot Noir 2024 Rocks Syrah 2024 Porch Zero.5 2024 Brut Rosé Zero 2025 White Gold Botanicals Humm Kombucha Blackberry Mango Passionfruit Sens Botanicals Bright Calm Golden Hour Night Garden Soft Bloom Ophelia’s Elixirs Passion Fruit Vanilla Shrub Syrup Mango Chamoy Shrub Syrup Marionberry Shrub Syrup Pineapple Lime Shrub Syrup Spiced Apple Shrub Syrup Energy Drinks Red Bull Various flavors Spirits & Mocktails Spirits Dhōs Gin Free Imposter Whiskey Imposter Rum Fluère Smoked Agave",
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Ninajirachi",
-          "apple_music": "https://music.apple.com/us/artist/ninajirachi/1210938233",
-          "spotify": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR",
-          "confidence": 1.0,
-          "matched": "Ninajirachi",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "iKeda",
-          "apple_music": "https://music.apple.com/us/artist/ikeda/1701635700",
-          "spotify": "https://open.spotify.com/artist/0xP5DJaYjqU3oTOPbP7Skt",
-          "confidence": 1.0,
-          "matched": "iKeda",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Showbox Presents"
-      ],
-      "set_format": null,
-      "date": "2027-01-05",
-      "doors": "6:30 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/79209096/ninajirachis-i-love-my-computer-and-it-loves-me-tour-portland-mcmenamins-crystal-ballroom",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
-      "room": null,
-      "age_rating": "All ages welcome",
-      "note": null,
-      "description": "Ninajirachi is raising the flag for a new generation of Australian artists on the international stage. From festival appearances at Coachella, Lollapalooza, Laneway, and Spilt Milk to sold-out headline shows on both sides of the Pacific, she has quickly become one of electronic music’s most electrifying new voices. With a sound and style “simultaneously garnering respect from the experimental underground and the mainstream” (Rolling Stone), Nina has been tapped by Nike, Sega, and even Ableton, who selected her to produce the official demo project for Ableton Live. Following the acclaim of 2024’s girl edm (disc 1), Ninajirachi entered 2025 with extraordinary momentum. Within the first six weeks of the year, she toured Australia with Porter Robinson, returned with Laneway Festival, and embarked on a sold-out US co-headline tour with PC Music’s umru. During this whirlwind period, she also released the anthemic ‘All I Am’, which soared to the top of triple j’s most-played list and marked her debut on the ARIA Singles Chart. A longtime’ fan-favourite from her live set, ‘All I Am’ offered the first glimpse of her debut album, I Love My Computer. Led by the singles ‘All I Am’, ‘iPod Touch’, ‘Fuck My Computer’, ‘Infohazard’, and ‘Delete’, I Love My Computer debuted at #1 on the ARIA Dance Albums Chart. Propelled by her fast-growing online community and a series of sold-out headline shows across Australia, New Zealand, and North America, the album became a cultural moment – earning an",
+      "description": "Whether you don’t drink alcohol or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such as NA wine, beer, cider, mocktails and more. Details 30+ NA beverages to sample Ticket includes unlimited tastings of most products & a commemorative glass Board games Live music Camp Crush * 2-4pm Matt Mitchell Music Co. * 4-6pm DRY JANUARY BEVERAGES McMenamins Handcrafted Sparkling Sparkling Ruby Citra Hop Water Sparkling Sunflower Citra Hop Water Sparky Sparkling Apple Cider Shrub Mocktails Hive Mind Dirty Soda Nui Nui No-jito Orange Dreamsicle Playful Pom Pom Coffee Drip coffee: Colombian Cold brew: Kenyan Beer & Cider Best Day Brewing Wild American Pilsner Kölsch Mexican-style Dark West Coast-style IPA Hazy IPA Endless Mango IPA 2 Towns Ciderhouse Cosmic Crisp Pacific Pineapple Schilling Cider Excelsior Ground Control Cherry Wine Varnum Vintners 2023 Pinot Noir 2024 Rocks Syrah 2024 Porch Zero.5 2024 Brut Rosé Zero 2025 White Gold Botanicals Humm Kombucha Blackberry Mango Passionfruit Sens Botanicals Bright Calm Golden Hour Night Garden Soft Bloom Ophelia’s Elixirs Passion Fruit Vanilla Shrub Syrup Mango Chamoy Shrub Syrup Marionberry Shrub Syrup Pineapple Lime Shrub Syrup Spiced Apple Shrub Syrup Energy Drinks Red Bull Various flavors Spirits & Mocktails Spirits Dhōs Gin Free Imposter Whiskey Imposter Rum Fluère Smoked Agave Mocktails Phony Negroni Classic Phony Negroni Espresso The Nightjar Made with",
       "artist_bio": null
     },
     {
@@ -554,7 +520,9 @@
       "support_artists": [],
       "multi_artist": false,
       "show_title": null,
-      "presenters": [],
+      "presenters": [
+        "TPR. Presents"
+      ],
       "set_format": null,
       "date": "2027-02-12",
       "doors": "5:30 pm",
@@ -1887,26 +1855,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 51,
+      "music": 50,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 65,
+      "unique_artists": 64,
       "found": 41,
-      "exact": 38,
+      "exact": 37,
       "close": 1,
-      "flagged": 2,
-      "not_found": 24
+      "flagged": 3,
+      "not_found": 23
     },
     "spotify": {
-      "unique_artists": 65,
-      "linked": 42,
+      "unique_artists": 64,
+      "linked": 40,
       "venue": 0,
-      "api": 42,
+      "api": 40,
       "feed": 0,
-      "shows_with_link": 36
+      "shows_with_link": 35
     }
   }
 }

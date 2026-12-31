@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-30",
-  "count": 93,
+  "scraped_at": "2026-12-31",
+  "count": 92,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Thievery Corporation",
-          "apple_music": "https://music.apple.com/us/artist/thievery-corporation/2726532",
-          "spotify": "https://open.spotify.com/artist/25KNo5GDS6ZpLkjasaecA3",
-          "confidence": 1.0,
-          "matched": "Thievery Corporation",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Alex Unger",
-          "apple_music": "https://music.apple.com/us/artist/alex-unger/1392128957",
-          "spotify": "https://open.spotify.com/artist/1z6fTKGc5Z5Hhx70B4sxR2",
-          "confidence": 1.0,
-          "matched": "Alex Unger",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-30",
-      "doors": "8:30 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1062,7 +1019,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Three Nights",
+      "show_title": "Two-Day Pass",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1070,7 +1027,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -1094,7 +1051,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "Two-Day Pass",
+      "show_title": "Three Nights",
       "presenters": [],
       "set_format": null,
       "date": "2027-02-10",
@@ -1102,7 +1059,7 @@
       "show_time": "8:00 pm",
       "ticket_link": null,
       "ticket_status": null,
-      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
+      "event_page": "https://www.theindependentsf.com/tm-event/two-gallants/",
       "room": null,
       "age_rating": null,
       "note": null,
@@ -3488,7 +3445,7 @@
   ],
   "stats": {
     "event_types": {
-      "music": 93,
+      "music": 92,
       "comedy": 0,
       "film": 0,
       "other": 0
@@ -3507,7 +3464,7 @@
       "venue": 88,
       "api": 22,
       "feed": 0,
-      "shows_with_link": 88
+      "shows_with_link": 87
     }
   }
 }

@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-30",
-  "count": 109,
+  "scraped_at": "2026-12-31",
+  "count": 108,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Steel Pulse",
-          "apple_music": "https://music.apple.com/us/artist/steel-pulse/77420",
-          "spotify": "https://open.spotify.com/artist/6UL7BodGc5iVmQGlMwHR0g",
-          "confidence": 1.0,
-          "matched": "Steel Pulse",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "Reggae Against Racism Tour",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-30",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382754?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "sold out",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -164,7 +132,7 @@
       ],
       "support_artists": [],
       "multi_artist": false,
-      "show_title": "A Tribute to No Doubt, Fooz Fighters",
+      "show_title": "A Tribute to No Doubt, Fooz Fighters - A Tribute to Foo Fighters",
       "presenters": [],
       "set_format": null,
       "date": "2027-01-01",
@@ -413,18 +381,18 @@
           "spotify_source": "api"
         },
         {
-          "name": "Claudia Russell",
-          "apple_music": "https://music.apple.com/us/artist/claudia-russell/39333802",
-          "spotify": "https://open.spotify.com/artist/1yPaOHTu8mBhI0ZCKp7jrQ",
+          "name": "Matt Silver",
+          "apple_music": "https://music.apple.com/us/artist/matt-silver/333977720",
+          "spotify": "https://open.spotify.com/artist/0Mgt2K3aFoXa2w2uU7Hbjl",
           "confidence": 1.0,
-          "matched": "Claudia Russell",
+          "matched": "Matt Silver",
           "apple_label": null,
-          "spotify_label": null,
+          "spotify_label": "close match: Matt Silverberg",
           "spotify_source": "api"
         }
       ],
       "multi_artist": true,
-      "show_title": null,
+      "show_title": "MC",
       "presenters": [],
       "set_format": null,
       "date": "2027-01-06",
@@ -4228,26 +4196,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 109,
+      "music": 108,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 154,
-      "found": 125,
-      "exact": 110,
+      "unique_artists": 153,
+      "found": 124,
+      "exact": 109,
       "close": 3,
       "flagged": 12,
       "not_found": 29
     },
     "spotify": {
-      "unique_artists": 154,
-      "linked": 126,
+      "unique_artists": 153,
+      "linked": 125,
       "venue": 0,
-      "api": 126,
+      "api": 125,
       "feed": 0,
-      "shows_with_link": 89
+      "shows_with_link": 88
     }
   }
 }

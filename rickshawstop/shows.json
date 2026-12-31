@@ -37,7 +37,7 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-30",
+  "scraped_at": "2026-12-31",
   "count": 55,
   "shows": [
     {
@@ -470,8 +470,19 @@
           "spotify_source": "api"
         }
       ],
-      "support_artists": [],
-      "multi_artist": false,
+      "support_artists": [
+        {
+          "name": "Bug Bus Piano",
+          "apple_music": "https://music.apple.com/us/artist/bug-bus-piano/1459850923",
+          "spotify": "https://open.spotify.com/artist/14NVhQaaXhn0ekSenNZ4c7",
+          "confidence": 1.0,
+          "matched": "Bug Bus Piano",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        }
+      ],
+      "multi_artist": true,
       "show_title": null,
       "presenters": [
         "Rickshaw Stop + KALW-FM + Live Nation co-present"
@@ -1978,18 +1989,18 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 69,
-      "found": 53,
-      "exact": 51,
+      "unique_artists": 70,
+      "found": 54,
+      "exact": 52,
       "close": 0,
       "flagged": 2,
       "not_found": 16
     },
     "spotify": {
-      "unique_artists": 69,
-      "linked": 54,
+      "unique_artists": 70,
+      "linked": 55,
       "venue": 0,
-      "api": 54,
+      "api": 55,
       "feed": 0,
       "shows_with_link": 43
     }

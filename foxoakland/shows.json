@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-30",
-  "count": 28,
+  "scraped_at": "2026-12-31",
+  "count": 27,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Primus",
-          "apple_music": "https://music.apple.com/us/artist/primus/105588",
-          "spotify": "https://open.spotify.com/artist/64mPnRMMeudAet0E62ypkx",
-          "confidence": 1.0,
-          "matched": "Primus",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Secret Chiefs 3",
-          "apple_music": "https://music.apple.com/us/artist/secret-chiefs-3/7373091",
-          "spotify": "https://open.spotify.com/artist/3H6yIZ1GLpc1WV51iuyZgp",
-          "confidence": 1.0,
-          "matched": "Secret Chiefs 3",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "Here Come The Grizz",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-30",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/primus-here-come-the-grizz-1230-oakland-california-12-30-2026/event/1C00653A00D4872A?camefrom=CFC_ANOTHERPLANET_web&brand=anotherplanet",
-      "ticket_status": "on sale",
-      "event_page": "https://thefoxoakland.com/events/primus-261230",
-      "room": null,
-      "age_rating": "all ages",
-      "note": null,
-      "description": null,
-      "artist_bio": "Following their electrifying run on the Sessanta tour alongside A Perfect Circle and Puscifer , Primus will return this summer with the Onward & Upward Tour —an expansive, coast-to-coast trek that marks an exciting new chapter for the band. The tour not only brings the trio’s signature blend of musical innovation back to stages nationwide, but also introduces fans to drummer John Hoffman , whose recent addition to the lineup brings a renewed sense of energy, experimentation, and groove to the legendary outfit. Kicking off July 5th in Paso Robles, CA , the Onward & Upward Tour will hit 24 cities across the U.S., making stops at iconic venues like Red Rocks Amphitheatre in Colorado , The Salt Shed in Chicago , The Rooftop at Pier 17 in New York , and The Greek Theatre in Los Angeles , before culminating in a celebratory two-night stand at Channel 24 in Sacramento on August 7th and 8th . Along the way, Primus will be joined by a pair of equally bold and idiosyncratic artists— Ty Segall an"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1120,26 +1077,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 24,
+      "music": 23,
       "comedy": 4,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 39,
-      "found": 37,
-      "exact": 35,
+      "unique_artists": 38,
+      "found": 36,
+      "exact": 34,
       "close": 1,
       "flagged": 1,
       "not_found": 2
     },
     "spotify": {
-      "unique_artists": 39,
-      "linked": 38,
+      "unique_artists": 38,
+      "linked": 37,
       "venue": 31,
-      "api": 7,
+      "api": 6,
       "feed": 0,
-      "shows_with_link": 27
+      "shows_with_link": 26
     }
   }
 }
