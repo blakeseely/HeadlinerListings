@@ -37,52 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 42,
+  "scraped_at": "2027-01-01",
+  "count": 41,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "New Year’s Eve Bollywood Dance Party",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Mayur Puri @ 22%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "DJ Prashant & Friends",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.552,
-          "matched": null,
-          "apple_label": "no confident match (closest: Prashant @ 55%)",
-          "spotify_label": "no confident match (closest: Prashanthini @ 61%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": "9:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/new-year-s-eve-bollywood-dance-party-w-dj-prashant-friends-31-dec",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -187,6 +144,16 @@
           "spotify": "https://open.spotify.com/artist/2ALkPNiRSfywSSif3F34Yi",
           "confidence": 1.0,
           "matched": "lilith",
+          "apple_label": null,
+          "spotify_label": null,
+          "spotify_source": "api"
+        },
+        {
+          "name": "Re-Buried",
+          "apple_music": "https://music.apple.com/us/artist/re-buried/1549607972",
+          "spotify": "https://open.spotify.com/artist/0gY7I2I1SHhpXKjf2XoSjK",
+          "confidence": 1.0,
+          "matched": "Re-buried",
           "apple_label": null,
           "spotify_label": null,
           "spotify_source": "api"
@@ -2064,24 +2031,24 @@
   ],
   "stats": {
     "event_types": {
-      "music": 42,
+      "music": 41,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 107,
-      "found": 89,
-      "exact": 87,
+      "unique_artists": 106,
+      "found": 90,
+      "exact": 88,
       "close": 0,
       "flagged": 2,
-      "not_found": 18
+      "not_found": 16
     },
     "spotify": {
-      "unique_artists": 107,
-      "linked": 88,
+      "unique_artists": 106,
+      "linked": 89,
       "venue": 0,
-      "api": 88,
+      "api": 89,
       "feed": 0,
       "shows_with_link": 33
     }

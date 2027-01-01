@@ -37,61 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 23,
+  "scraped_at": "2027-01-01",
+  "count": 22,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": true,
-      "headline_artists": [
-        {
-          "name": "Tribal Seeds",
-          "apple_music": "https://music.apple.com/us/artist/tribal-seeds/58044236",
-          "spotify": "https://open.spotify.com/artist/7jgZFR40bWjwOrRCOZFB02",
-          "confidence": 1.0,
-          "matched": "Tribal Seeds",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Dubbest",
-          "apple_music": "https://music.apple.com/us/artist/dubbest/386302721",
-          "spotify": "https://open.spotify.com/artist/7igkEiHkxzRAli5Embz21s",
-          "confidence": 1.0,
-          "matched": "Dubbest",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Eureka Sound",
-          "apple_music": "https://music.apple.com/us/artist/eureka-sound/1312004605",
-          "spotify": "https://open.spotify.com/artist/33rGX7FoBrOnAVlZ2TfgsS",
-          "confidence": 1.0,
-          "matched": "Eureka Sound",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": null,
-      "show_time": "8:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/tribal-seeds-dubbest-eureka-sound-the-sound-tickets/15035993?REFID=bupwebsite",
-      "ticket_status": "not on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -949,26 +897,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 23,
+      "music": 22,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 39,
-      "found": 33,
-      "exact": 31,
+      "unique_artists": 36,
+      "found": 30,
+      "exact": 28,
       "close": 1,
       "flagged": 1,
       "not_found": 6
     },
     "spotify": {
-      "unique_artists": 39,
-      "linked": 36,
+      "unique_artists": 36,
+      "linked": 33,
       "venue": 0,
-      "api": 36,
+      "api": 33,
       "feed": 0,
-      "shows_with_link": 21
+      "shows_with_link": 20
     }
   }
 }

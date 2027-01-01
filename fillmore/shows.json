@@ -37,62 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 33,
+  "scraped_at": "2027-01-01",
+  "count": 32,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Return of Jackie and Judy",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.345,
-          "matched": null,
-          "apple_label": "no confident match (closest: Count Basie and His Orchestra @ 34%)",
-          "spotify_label": "no confident match (closest: Julie Andrews @ 33%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Street Eaters",
-          "apple_music": "https://music.apple.com/us/artist/street-eaters/348422212",
-          "spotify": "https://open.spotify.com/artist/2vtoFRJjKBdGBYQSQMpKBr",
-          "confidence": 1.0,
-          "matched": "Street Eaters",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Nicole Aimee Schreiber",
-          "apple_music": "https://books.apple.com/us/author/nicole-aimee-schreiber/id975679960",
-          "spotify": "https://open.spotify.com/artist/4aV1LsnYSXp4k7DL3XbYAK",
-          "confidence": 1.0,
-          "matched": "NIcole Aimee Schreiber",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "New Year's Eve San Francisco",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketmaster.com/the-return-of-jackie-and-judy-san-francisco-california-12-31-2026/event/1C00655EA0BBBC8B",
-      "ticket_status": "on sale",
-      "event_page": "https://www.ticketmaster.com/the-return-of-jackie-and-judy-san-francisco-california-12-31-2026/event/1C00655EA0BBBC8B",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Doors 8:00pm / Show 9:00pm",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1300,26 +1247,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 32,
+      "music": 31,
       "comedy": 0,
       "film": 0,
       "other": 1
     },
     "apple_music": {
-      "unique_artists": 40,
-      "found": 34,
-      "exact": 31,
+      "unique_artists": 37,
+      "found": 32,
+      "exact": 29,
       "close": 0,
       "flagged": 3,
-      "not_found": 6
+      "not_found": 5
     },
     "spotify": {
-      "unique_artists": 40,
-      "linked": 35,
+      "unique_artists": 37,
+      "linked": 33,
       "venue": 0,
-      "api": 35,
+      "api": 33,
       "feed": 0,
-      "shows_with_link": 28
+      "shows_with_link": 27
     }
   }
 }

@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 45,
+  "scraped_at": "2027-01-01",
+  "count": 44,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Gasolina Reggaeton Party",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Tego Calderón @ 32%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": null,
-      "show_time": null,
-      "ticket_link": "https://www.ticketsqueeze.com/tickets/8427320/buy-tickets",
-      "ticket_status": null,
-      "event_page": "https://www.ticketsqueeze.com/tickets/8427320/buy-tickets",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Gasolina Reggaeton Party at Great American Music Hall on Thursday 31st December 2026 in San Francisco...",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1523,21 +1491,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 45,
+      "music": 44,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 44,
+      "unique_artists": 43,
       "found": 36,
       "exact": 35,
       "close": 0,
       "flagged": 1,
-      "not_found": 8
+      "not_found": 7
     },
     "spotify": {
-      "unique_artists": 44,
+      "unique_artists": 43,
       "linked": 37,
       "venue": 0,
       "api": 37,

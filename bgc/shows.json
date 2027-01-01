@@ -37,62 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 21,
+  "scraped_at": "2027-01-01",
+  "count": 20,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "ILLENIUM",
-          "apple_music": "https://music.apple.com/us/artist/illenium/645420096",
-          "spotify": "https://open.spotify.com/artist/45eNHdiiabvmbp4erw26rg",
-          "confidence": 1.0,
-          "matched": "ILLENIUM",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "venue"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Daniel Allan",
-          "apple_music": "https://music.apple.com/us/artist/daniel-allan/193197922",
-          "spotify": "https://open.spotify.com/artist/5JQ1XqKJ2Art01rF4tu1Ra",
-          "confidence": 1.0,
-          "matched": "Daniel Allan",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Benda",
-          "apple_music": "https://music.apple.com/us/artist/benda/80055906",
-          "spotify": "https://open.spotify.com/artist/0md3NIXueJZSFZ82HMu26M",
-          "confidence": 1.0,
-          "matched": "Benda",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": "7:00 pm",
-      "show_time": "8:00 pm",
-      "ticket_link": null,
-      "ticket_status": "sold out",
-      "event_page": "https://billgrahamcivic.com/events/illenium-261231",
-      "room": null,
-      "age_rating": "18+",
-      "note": null,
-      "description": null,
-      "artist_bio": "ILLENIUM is a GRAMMY®-nominated, multi-platinum artist, producer, and songwriter whose emotionally charged sound has built one of electronic music’s most passionate communities. Brick by brick and beat by beat, he’s created a world of catharsis and connection. In the process, he’s made history: selling out some of the world’s largest stadiums, topping charts, earning gold and platinum certifications, and amassing billions of streams. His music resonates with millions of fans across the globe for its intensity, intimacy, and ability to turn pain into something positive. At the heart of that connection lies a deeply personal story, one that defines ILLENIUM’s music as much as his message. After surviving a near-fatal heroin overdose in 2012, he embraced the phoenix as a symbol of rebirth—a reflection of his recovery and the healing power of music. The logo has since become a visual and spiritual emblem for both ILLENIUM and his fans, representing transformation, resilience, and the strength found in vulnerability. “Music has always saved me and helped me through any situation in life, whether it be struggle, loss, or another intense feeling,” he says. “I want my music to do the same for anybody who’s listening. I’m trying to give everyone an outlet to lose themselves and escape.” Born Nick Miller and based in Denver, ILLENIUM initially introduced himself back in 2013 with a series of momentum-building releases before breaking through with 2016’s “Ashes.” Fueled by a boundary-br"
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -976,26 +923,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 21,
+      "music": 20,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 44,
-      "found": 34,
-      "exact": 33,
+      "unique_artists": 42,
+      "found": 32,
+      "exact": 31,
       "close": 0,
       "flagged": 1,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 44,
-      "linked": 35,
+      "unique_artists": 42,
+      "linked": 33,
       "venue": 26,
-      "api": 9,
+      "api": 7,
       "feed": 0,
-      "shows_with_link": 12
+      "shows_with_link": 11
     }
   }
 }

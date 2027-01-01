@@ -37,43 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
+  "scraped_at": "2027-01-01",
   "count": 50,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "2000s New Year's Eve Y2K Ball",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Nelly @ 24%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "McMenamins and Dance Flashback Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": "9:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/50680894/2000s-new-years-eve-y2k-ball-portland-mcmenamins-crystal-ballroom",
-      "ticket_status": "on sale",
-      "event_page": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
-      "room": null,
-      "age_rating": "21 and over",
-      "note": null,
-      "description": "Dance Flashback presents the 2000s Y2k Ball, this New Years Eve at the Crystal Ballroom! Come ring in 2027 with a two floor, massive dance party. Midnight countdown, champagne, drink specials, photo station, mirror ball and special surprises will help us celebrate the new year with a bang. There’ll be all your favorite music videos of the 2000s on the big screen upstairs and all your favorite bangers of the 2010s, on five screens in Lola’s down below. Dance the night away and countdown to 2027 with us at this epic bash!",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": true,
@@ -420,6 +386,48 @@
       "needs_review": false,
       "headline_artists": [
         {
+          "name": "100% Green Crab",
+          "apple_music": null,
+          "spotify": null,
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "no confident match (closest: Green Lion Crew @ 53%)",
+          "spotify_source": null
+        },
+        {
+          "name": "Fisher Poets",
+          "apple_music": null,
+          "spotify": "https://open.spotify.com/artist/5bHa9C87fGaHC4hcMLalCE",
+          "confidence": 0.0,
+          "matched": null,
+          "apple_label": null,
+          "spotify_label": "close match: Fisher Pops",
+          "spotify_source": "api"
+        }
+      ],
+      "support_artists": [],
+      "multi_artist": true,
+      "show_title": null,
+      "presenters": [],
+      "set_format": null,
+      "date": "2027-02-02",
+      "doors": "4:00 pm",
+      "show_time": "5:30 pm",
+      "ticket_link": "https://www.etix.com/ticket/p/57468926/100green-crab-x-fisher-poets-portland-mcmenamins-crystal-ballroom",
+      "ticket_status": "on sale",
+      "event_page": "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/",
+      "room": null,
+      "age_rating": "All ages welcome",
+      "note": null,
+      "description": "An educational exploration in iconic downtown Portland Come enjoy some coastal vibes at the Crystal Ballroom! 100% Green Crab x Fisher Poets is a free, all-ages celebration of Oregon’s vibrant food, arts, and cultural communities, bringing a uniquely Portland twist to the “eat the invasives” movement. Guests will enjoy interactive art demonstrations, a green crab tasting, marine life touch tank, educational resources, and a lively Fisher Poets happy hour while connecting with local chefs, retailers, artists, and coastal harvesters. What’s a green crab and why should you care? European “five spine” green crabs are an invasive species that pose a major threat to fisheries and ecosystems in Oregon. On February 2, we invite you to gather at the historic McMenamins Crystal Ballroom in downtown Portland to discover how an invasive species can inspire culinary innovation, creative expression, and community connections. Join the Oregon Ocean Cluster, Sustainable Fishmonger, and GreenCrab.org to learn more! 4:00pm: Education hour 5:30pm: Fisher Poets take the stage RSVP Here",
+      "artist_bio": null
+    },
+    {
+      "event_type": "music",
+      "needs_review": false,
+      "headline_artists": [
+        {
           "name": "4th Annual Celebration of the 1968 Grateful Dead Concerts",
           "apple_music": null,
           "spotify": null,
@@ -499,7 +507,7 @@
       "room": null,
       "age_rating": "All ages welcome",
       "note": null,
-      "description": "We’re flinging open the doors and celebrating this birthday in wild style all across the Crystal Blocks! Join us for free live music at Crystal Ballroom and Ringlers Pub, drag performance at the Annex, tours, history presentation and more. Schedule: Crystal Ballroom Baz Moto * 1-3pm DJ Steve Bailey * 3-8pm Tours: Crystal Ballroom History & Art Tour * 10am * $15 Crystal Blocks Tour * Noon & 4pm * $15 Lola’s Room History presentation * 3pm & 5pm The Annex * 21 and over Drag performance * 2-4pm Buskers from Curbside Serenade * 5-8pm Ringlers Pub Live music * 4-6pm",
+      "description": "We’re flinging open the doors and celebrating this birthday in wild style all across the Crystal Blocks! Join us for free live music at Crystal Ballroom and Ringlers Pub, drag performance at the Annex, tours, history presentation and more. Schedule: Crystal Ballroom Baz Moto * 1-3pm ’90s & ’00s Dance Flashback * 3-8pm Tours: Crystal Ballroom History & Art Tour * 10am * $15 Crystal Blocks Tour * Noon & 4pm * $15 Lola’s Room History presentation * 3pm & 5pm The Annex * 21 and over Drag performance with T’Kara Campbell Starr * 2-4pm Buskers from Curbside Serenade * 5-8pm Ringlers Pub Live music * 4-6pm",
       "artist_bio": null
     },
     {
@@ -1861,20 +1869,20 @@
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 64,
+      "unique_artists": 65,
       "found": 41,
       "exact": 37,
       "close": 1,
       "flagged": 3,
-      "not_found": 23
+      "not_found": 24
     },
     "spotify": {
-      "unique_artists": 64,
-      "linked": 40,
+      "unique_artists": 65,
+      "linked": 41,
       "venue": 0,
-      "api": 40,
+      "api": 41,
       "feed": 0,
-      "shows_with_link": 35
+      "shows_with_link": 36
     }
   }
 }

@@ -37,64 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 22,
+  "scraped_at": "2027-01-01",
+  "count": 21,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Deltron 3030 performing \"Deltron 3030\"",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/2efzHZrUGhawnSOTpyAHOQ",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "close match: Deltron 3030",
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Souls of Mischief",
-          "apple_music": "https://music.apple.com/us/artist/souls-of-mischief/2319347",
-          "spotify": "https://open.spotify.com/artist/5Rzqmz1zAszembFHGZQuAt",
-          "confidence": 1.0,
-          "matched": "Souls of Mischief",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "DJ Prince Paul",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/2ledyuziz6YjLK5Dw483Oc",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "close match: DJ Paul",
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "NYE 2027",
-      "presenters": [
-        "Goldenvoice & KEXP Present"
-      ],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": "8:00 pm",
-      "show_time": "8:30 pm",
-      "ticket_link": "https://www.axs.com/events/1608390/deltron-3030-performing-deltron-3030-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
-      "ticket_status": "cancelled",
-      "event_page": "https://www.thewarfieldtheatre.com/events/detail/1608390",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": "Event Information If tickets in the accessible section are unavailable, please reach out to the venue for accommodations. Please note, orders in violation of the published ticket limit are subject to cancellation without notice. Ticket prices may fluctuate, at any time, based on demand. This event has a tiered pricing structure in the General Admission Floor area. All General Admission Floor tiers have the same access. Once a price level sells out it may no longer be visible or available for selection",
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1007,26 +952,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 22,
+      "music": 21,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 38,
-      "found": 31,
-      "exact": 29,
+      "unique_artists": 35,
+      "found": 30,
+      "exact": 28,
       "close": 1,
       "flagged": 1,
-      "not_found": 7
+      "not_found": 5
     },
     "spotify": {
-      "unique_artists": 38,
-      "linked": 33,
+      "unique_artists": 35,
+      "linked": 30,
       "venue": 0,
-      "api": 33,
+      "api": 30,
       "feed": 0,
-      "shows_with_link": 19
+      "shows_with_link": 18
     }
   }
 }

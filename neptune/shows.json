@@ -37,73 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 90,
+  "scraped_at": "2027-01-01",
+  "count": 88,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Lucy Darling’s New Year’s Extravaganza",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Lucy Dacus @ 33%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": null,
-      "show_time": "7:30 pm",
-      "ticket_link": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null,
-      "artist_bio": "This New Year's Eve, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling’s New Year’s Extravaganza. Every good New Year’s party is sure to include a toast, so find the nearest cocktail or five and prepare for an evening of unforgettable wonder, wit, and whimsy.Lucy is braving the chilly air to bring her signature charm, magic, and mischief from screen to stage for one fantastic final night of the year. After all, New Year’s Eve is the perfect opportunity to reflect on all the naughty decisions of our past, and look forward to even worse ones yet to come. Ring in the New Year a little extra fabulous with Lucy Darling’s New Year’s Extravaganza."
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Lucy Darling’s New Year’s Extravaganza",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Lucy Dacus @ 33%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": null,
-      "show_time": "10:30 pm",
-      "ticket_link": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
-      "ticket_status": "on sale",
-      "event_page": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null,
-      "artist_bio": "This New Year's Eve, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling’s New Year’s Extravaganza. Every good New Year’s party is sure to include a toast, so find the nearest cocktail or five and prepare for an evening of unforgettable wonder, wit, and whimsy.Lucy is braving the chilly air to bring her signature charm, magic, and mischief from screen to stage for one fantastic final night of the year. After all, New Year’s Eve is the perfect opportunity to reflect on all the naughty decisions of our past, and look forward to even worse ones yet to come. Ring in the New Year a little extra fabulous with Lucy Darling’s New Year’s Extravaganza."
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -3108,21 +3044,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 65,
+      "music": 63,
       "comedy": 22,
       "film": 0,
       "other": 3
     },
     "apple_music": {
-      "unique_artists": 91,
+      "unique_artists": 90,
       "found": 79,
       "exact": 67,
       "close": 3,
       "flagged": 9,
-      "not_found": 12
+      "not_found": 11
     },
     "spotify": {
-      "unique_artists": 91,
+      "unique_artists": 90,
       "linked": 74,
       "venue": 0,
       "api": 74,

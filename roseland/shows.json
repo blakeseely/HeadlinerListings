@@ -37,64 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 36,
+  "scraped_at": "2027-01-01",
+  "count": 35,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Bridge City Sinners",
-          "apple_music": "https://music.apple.com/us/artist/the-bridge-city-sinners/1271591127",
-          "spotify": "https://open.spotify.com/artist/67koLjNJIwd3at8sM8EAkt",
-          "confidence": 1.0,
-          "matched": "The Bridge City Sinners",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Riley Downing",
-          "apple_music": "https://music.apple.com/us/artist/riley-downing/575173876",
-          "spotify": "https://open.spotify.com/artist/1CUUaD4QTSHjEfrLohLaW6",
-          "confidence": 1.0,
-          "matched": "Riley Downing",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Roselit Bone",
-          "apple_music": "https://music.apple.com/us/artist/roselit-bone/942970557",
-          "spotify": "https://open.spotify.com/artist/37ycePIPQXwy6rXkjMLojU",
-          "confidence": 1.0,
-          "matched": "Roselit Bone",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [
-        "Mammoth NW Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/50811774/the-bridge-city-sinners-portland-roseland-theater?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
-      "room": null,
-      "age_rating": "All Ages",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1729,26 +1674,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 36,
+      "music": 35,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 72,
-      "found": 62,
-      "exact": 56,
+      "unique_artists": 69,
+      "found": 59,
+      "exact": 53,
       "close": 1,
       "flagged": 5,
       "not_found": 10
     },
     "spotify": {
-      "unique_artists": 72,
-      "linked": 65,
+      "unique_artists": 69,
+      "linked": 62,
       "venue": 0,
-      "api": 65,
+      "api": 62,
       "feed": 0,
-      "shows_with_link": 32
+      "shows_with_link": 31
     }
   }
 }

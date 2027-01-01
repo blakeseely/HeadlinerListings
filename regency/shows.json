@@ -37,43 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 35,
+  "scraped_at": "2027-01-01",
+  "count": 34,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "MOANY New Years Eve 2027",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Moony's Music Box @ 34%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [
-        "SocialSF Presents"
-      ],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://shop.axs.com/?c=axs&e=30567424547218634",
-      "ticket_status": "on sale",
-      "event_page": "https://theregencyballroom.com/events/detail?event_id=1718707",
-      "room": null,
-      "age_rating": "21 & Over",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1454,21 +1420,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 35,
+      "music": 34,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 56,
+      "unique_artists": 55,
       "found": 51,
       "exact": 51,
       "close": 0,
       "flagged": 0,
-      "not_found": 5
+      "not_found": 4
     },
     "spotify": {
-      "unique_artists": 56,
+      "unique_artists": 55,
       "linked": 51,
       "venue": 0,
       "api": 47,

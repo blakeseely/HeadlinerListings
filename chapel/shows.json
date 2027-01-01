@@ -37,82 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 49,
+  "scraped_at": "2027-01-01",
+  "count": 48,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Lemon Twigs",
-          "apple_music": "https://music.apple.com/us/artist/the-lemon-twigs/1007996749",
-          "spotify": "https://open.spotify.com/artist/7eYZSXnQVCODCVmTV8Hk2T",
-          "confidence": 1.0,
-          "matched": "The Lemon Twigs",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Tchotchke",
-          "apple_music": "https://music.apple.com/us/artist/tchotchke/1597904288",
-          "spotify": "https://open.spotify.com/artist/6DZl3jeTkvDHNspf3X9hKG",
-          "confidence": 1.0,
-          "matched": "Tchotchke",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        },
-        {
-          "name": "Candle",
-          "apple_music": "https://music.apple.com/us/artist/candle/63408371",
-          "spotify": "https://open.spotify.com/artist/3R6c2tWDBeYB1GncjLMn9n",
-          "confidence": 1.0,
-          "matched": "Candle",
-          "apple_label": null,
-          "spotify_label": "close match: Candlebox",
-          "spotify_source": "api"
-        },
-        {
-          "name": "DJ Matt Stout",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: DJ Smallz 732 @ 46%)",
-          "spotify_source": null
-        },
-        {
-          "name": "Visuals by Zack Rodell",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Zach Diamond @ 35%)",
-          "spotify_source": null
-        }
-      ],
-      "multi_artist": true,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": "8:00 pm",
-      "show_time": "9:00 pm",
-      "ticket_link": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
-      "ticket_status": "on sale",
-      "event_page": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -1974,26 +1901,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 49,
+      "music": 48,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 75,
-      "found": 62,
-      "exact": 57,
+      "unique_artists": 71,
+      "found": 59,
+      "exact": 54,
       "close": 3,
       "flagged": 2,
-      "not_found": 13
+      "not_found": 12
     },
     "spotify": {
-      "unique_artists": 75,
-      "linked": 61,
+      "unique_artists": 71,
+      "linked": 58,
       "venue": 0,
-      "api": 61,
+      "api": 58,
       "feed": 0,
-      "shows_with_link": 46
+      "shows_with_link": 45
     }
   }
 }

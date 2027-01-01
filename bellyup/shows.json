@@ -37,84 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2026-12-31",
-  "count": 108,
+  "scraped_at": "2027-01-01",
+  "count": 106,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "The Floozies",
-          "apple_music": "https://music.apple.com/us/artist/the-floozies/287904525",
-          "spotify": "https://open.spotify.com/artist/5czcqWtwZb5btfWWvWTmgZ",
-          "confidence": 1.0,
-          "matched": "The Floozies",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [
-        {
-          "name": "Kaipora & Bray Radbury",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/3IXNmZ5mxr0M1BzOuLfFgY",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "multi_artist": true,
-      "show_title": "NYE!",
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": null,
-      "show_time": "9:30 pm",
-      "ticket_link": "https://www.ticketweb.com/event/the-floozies-nye-belly-up-tickets/14369984?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": "Party into the New Year with The Floozies at the Belly Up! To help prevent fraud and protect against scammers, your tickets will be emailed to you via TicketWeb 72 hours before the show.",
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Atomic Groove NYE",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Atomic Guava @ 62%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2026-12-31",
-      "doors": null,
-      "show_time": "5:30 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4196,26 +4121,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 108,
+      "music": 106,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 153,
-      "found": 124,
-      "exact": 109,
+      "unique_artists": 150,
+      "found": 123,
+      "exact": 108,
       "close": 3,
       "flagged": 12,
-      "not_found": 29
+      "not_found": 27
     },
     "spotify": {
-      "unique_artists": 153,
-      "linked": 125,
+      "unique_artists": 150,
+      "linked": 123,
       "venue": 0,
-      "api": 125,
+      "api": 123,
       "feed": 0,
-      "shows_with_link": 88
+      "shows_with_link": 87
     }
   }
 }
