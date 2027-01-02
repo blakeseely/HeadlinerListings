@@ -37,73 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2027-01-01",
-  "count": 106,
+  "scraped_at": "2027-01-02",
+  "count": 104,
   "shows": [
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "No Duh",
-          "apple_music": "https://music.apple.com/us/artist/no-duh/793477155",
-          "spotify": "https://open.spotify.com/artist/7olKFLTio40Hkf0N95LrYF",
-          "confidence": 1.0,
-          "matched": "No Duh",
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": "A Tribute to No Doubt, Fooz Fighters - A Tribute to Foo Fighters",
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-01-01",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.ticketweb.com/event/no-duh-a-belly-up-tickets/14366524?REFID=bupwebsite&theme=bellyup",
-      "ticket_status": "on sale",
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Atomic Groove New Year's Day",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: Atomic Heart @ 50%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-01-01",
-      "doors": null,
-      "show_time": "5:30 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": null,
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -4121,26 +4057,26 @@
   ],
   "stats": {
     "event_types": {
-      "music": 106,
+      "music": 104,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 150,
-      "found": 123,
-      "exact": 108,
+      "unique_artists": 148,
+      "found": 122,
+      "exact": 107,
       "close": 3,
       "flagged": 12,
-      "not_found": 27
+      "not_found": 26
     },
     "spotify": {
-      "unique_artists": 150,
-      "linked": 123,
+      "unique_artists": 148,
+      "linked": 122,
       "venue": 0,
-      "api": 123,
+      "api": 122,
       "feed": 0,
-      "shows_with_link": 87
+      "shows_with_link": 86
     }
   }
 }

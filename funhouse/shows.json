@@ -37,53 +37,21 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2027-01-01",
-  "count": 36,
+  "scraped_at": "2027-01-02",
+  "count": 35,
   "shows": [
     {
       "event_type": "music",
       "needs_review": false,
       "headline_artists": [
         {
-          "name": "Lambert House Benefit: Accidental Stuntmen / Fetus Joe / FUCK YOU! / Head Plague",
+          "name": "Minor Keys / Seismic Shift / Blighter",
           "apple_music": null,
           "spotify": null,
           "confidence": 0.0,
           "matched": null,
           "apple_label": null,
-          "spotify_label": "no confident match (closest: Lamb of God @ 18%)",
-          "spotify_source": null
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-01-01",
-      "doors": "7:00 pm",
-      "show_time": "7:30 pm",
-      "ticket_link": null,
-      "ticket_status": null,
-      "event_page": "https://www.elcorazonseattle.com/shows/lambert-house-benefit-accidental-stuntman-fetus-joe-fuck-you-head-plague-01-jan",
-      "room": null,
-      "age_rating": null,
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
-    {
-      "event_type": "music",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Sick Moranis / Minor Keys / Seismic Shift / Blighter",
-          "apple_music": null,
-          "spotify": null,
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": "no confident match (closest: The Glitch Mob @ 18%)",
+          "spotify_label": "no confident match (closest: Session Victim @ 24%)",
           "spotify_source": null
         }
       ],
@@ -1641,21 +1609,21 @@
   ],
   "stats": {
     "event_types": {
-      "music": 36,
+      "music": 35,
       "comedy": 0,
       "film": 0,
       "other": 0
     },
     "apple_music": {
-      "unique_artists": 76,
+      "unique_artists": 75,
       "found": 57,
       "exact": 55,
       "close": 0,
       "flagged": 2,
-      "not_found": 19
+      "not_found": 18
     },
     "spotify": {
-      "unique_artists": 76,
+      "unique_artists": 75,
       "linked": 57,
       "venue": 0,
       "api": 57,

@@ -37,41 +37,9 @@
     "artist.spotify_label": "free_string",
     "artist.spotify_source": "controlled"
   },
-  "scraped_at": "2027-01-01",
-  "count": 57,
+  "scraped_at": "2027-01-02",
+  "count": 56,
   "shows": [
-    {
-      "event_type": "other",
-      "needs_review": false,
-      "headline_artists": [
-        {
-          "name": "Emo Nite at Holocene presented by Emo Nite LA",
-          "apple_music": null,
-          "spotify": "https://open.spotify.com/artist/5yLt3AwPEISSiNTpdDPbDU",
-          "confidence": 0.0,
-          "matched": null,
-          "apple_label": null,
-          "spotify_label": null,
-          "spotify_source": "api"
-        }
-      ],
-      "support_artists": [],
-      "multi_artist": false,
-      "show_title": null,
-      "presenters": [],
-      "set_format": null,
-      "date": "2027-01-01",
-      "doors": null,
-      "show_time": "9:00 pm",
-      "ticket_link": "https://www.etix.com/ticket/p/77185808/emo-nite-at-holocene-presented-by-emo-nite-la-21-event-portland-holocene?partner_id=100",
-      "ticket_status": "on sale",
-      "event_page": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event",
-      "room": null,
-      "age_rating": "21+",
-      "note": null,
-      "description": null,
-      "artist_bio": null
-    },
     {
       "event_type": "music",
       "needs_review": false,
@@ -2090,23 +2058,23 @@
       "music": 52,
       "comedy": 2,
       "film": 0,
-      "other": 3
+      "other": 2
     },
     "apple_music": {
-      "unique_artists": 71,
+      "unique_artists": 70,
       "found": 31,
       "exact": 29,
       "close": 0,
       "flagged": 2,
-      "not_found": 40
+      "not_found": 39
     },
     "spotify": {
-      "unique_artists": 71,
-      "linked": 30,
+      "unique_artists": 70,
+      "linked": 29,
       "venue": 0,
-      "api": 30,
+      "api": 29,
       "feed": 0,
-      "shows_with_link": 22
+      "shows_with_link": 21
     }
   }
 }
